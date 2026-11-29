@@ -1,0 +1,1171 @@
+[
+  {
+    "name": "natural-intro-idempotent",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": 3
+      },
+      {
+        "time": 1,
+        "expected": null
+      },
+      {
+        "undo": true,
+        "expected": 0
+      },
+      {
+        "time": 1,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "same-book-cross-track-union",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 8.5,
+        "expected": 12
+      },
+      {
+        "time": 10.5,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "manual-relisten",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "manual": 1
+      },
+      {
+        "time": 2,
+        "expected": null
+      },
+      {
+        "time": 8.1,
+        "expected": 12
+      }
+    ]
+  },
+  {
+    "name": "paused-and-sleep",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "playing": false,
+        "expected": null
+      },
+      {
+        "time": 0,
+        "blocked": true,
+        "expected": null
+      },
+      {
+        "time": 0,
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "name": "pending-not-approved",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 16,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "revision-mismatch",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "stale",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "version-mismatch",
+    "manifest": {
+      "version": 2,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "disabled",
+    "manifest": {
+      "version": 1,
+      "enabled": false,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "duration-mismatch",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 31,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "tail-1",
+          "start": 8,
+          "end": 10,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "head-2",
+          "start": 10,
+          "end": 12,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "candidate",
+          "start": 15,
+          "end": 18,
+          "kind": "intro",
+          "reviewStatus": "pending"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "range-invalid",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 31,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "whole-content-invalid",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 30,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "overlap-invalid",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "manual-v1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "start": 0,
+          "end": 3,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        },
+        {
+          "id": "other",
+          "start": 2,
+          "end": 4,
+          "kind": "intro",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "operations": [
+      {
+        "time": 0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "terminal outro remains inert until completion transaction exists",
+    "duration": 30,
+    "assetRevision": "synthetic-v1",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "duration": 30,
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "terminal-test",
+      "segments": [
+        {
+          "id": "terminal",
+          "start": 25,
+          "end": 30,
+          "kind": "outro",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    "operations": [
+      {
+        "time": 26,
+        "expected": null
+      },
+      {
+        "undo": true,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "explicit terminal completion and replay bypass",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "m1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "tail",
+          "kind": "outro",
+          "reviewStatus": "approved",
+          "start": 28,
+          "end": 30
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "allowCompletion": true,
+    "operations": [
+      {
+        "time": 28.3,
+        "expected": 30,
+        "complete": true
+      },
+      {
+        "time": 28.4,
+        "expected": null
+      },
+      {
+        "undo": true,
+        "expected": 28.3
+      },
+      {
+        "time": 28.5,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "pending becomes ready dynamically",
+    "manifest": {
+      "version": 1,
+      "enabled": false,
+      "state": "pending",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "m1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "allowCompletion": false,
+    "operations": [
+      {
+        "time": 1,
+        "expected": null
+      },
+      {
+        "update": {
+          "version": 1,
+          "enabled": true,
+          "state": "ready",
+          "assetRevision": "synthetic-v1",
+          "manifestRevision": "m1",
+          "duration": 30,
+          "segments": [
+            {
+              "id": "intro",
+              "kind": "intro",
+              "reviewStatus": "approved",
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      },
+      {
+        "time": 1.2,
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "name": "manual bypass survives revoke and new segment id",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "m1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "allowCompletion": false,
+    "operations": [
+      {
+        "manual": 1
+      },
+      {
+        "update": {
+          "version": 1,
+          "enabled": false,
+          "state": "ready",
+          "assetRevision": "synthetic-v1",
+          "manifestRevision": "m1",
+          "duration": 30,
+          "segments": [
+            {
+              "id": "intro",
+              "kind": "intro",
+              "reviewStatus": "approved",
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      },
+      {
+        "update": {
+          "version": 1,
+          "enabled": true,
+          "state": "ready",
+          "assetRevision": "synthetic-v1",
+          "manifestRevision": "m2",
+          "duration": 30,
+          "segments": [
+            {
+              "id": "new-id",
+              "kind": "intro",
+              "reviewStatus": "approved",
+              "start": 0,
+              "end": 4
+            }
+          ]
+        }
+      },
+      {
+        "time": 1.2,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "failed operation can retry",
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "m1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    },
+    "assetRevision": "synthetic-v1",
+    "duration": 30,
+    "allowCompletion": false,
+    "operations": [
+      {
+        "time": 1,
+        "expected": 3
+      },
+      {
+        "fail": true
+      },
+      {
+        "time": 1.2,
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "name": "manual seek during pending survives ready update",
+    "manifest": {
+      "version": 1,
+      "enabled": false,
+      "state": "pending",
+      "assetRevision": "synthetic-v1",
+      "manifestRevision": "m1",
+      "duration": 30,
+      "segments": [
+        {
+          "id": "intro",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    },
+    "duration": 30,
+    "assetRevision": "synthetic-v1",
+    "operations": [
+      {
+        "manual": 1
+      },
+      {
+        "update": {
+          "version": 1,
+          "enabled": true,
+          "state": "ready",
+          "assetRevision": "synthetic-v1",
+          "manifestRevision": "m1",
+          "duration": 30,
+          "segments": [
+            {
+              "id": "intro",
+              "kind": "intro",
+              "reviewStatus": "approved",
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      },
+      {
+        "time": 1.2,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "actual three-source AAC automatic book intro",
+    "assetRevision": "37062df268b4c8dbd94e5f52f29db3602982782331d063e0770f4477f8c2be1e",
+    "duration": 1100.537006,
+    "manifest": {
+      "version": 1,
+      "assetRevision": "37062df268b4c8dbd94e5f52f29db3602982782331d063e0770f4477f8c2be1e",
+      "duration": 1100.537006,
+      "enabled": true,
+      "state": "ready",
+      "manifestRevision": "eb8789c52d1238b2e94b1d6f669e4200116f5e651323a6959ca06daf2752d1b2",
+      "segments": [
+        {
+          "id": "802ba7d72b4a41445b71b3e9038921b76e0dc3ca99829741458c8692236e3503",
+          "start": 0,
+          "end": 22.5,
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "unitId": "13df41c74300a2b06c1f569c116c11276e174816fe2ff310850676ed1419e34d",
+          "unitVersion": "7439e5630c2e407eabdbca62aa0e4c7c896c3b68afd36bf7e142a4b55a941733",
+          "evidence": {
+            "patternId": "25f0fa9fe5347d0bfc60986b8e1bbeb6791b78401e24d17a89bb0c230f8f9c5e",
+            "detectorVersion": "joint-book-v3.4",
+            "support": 3,
+            "holdouts": 1,
+            "anchored": true,
+            "bodyWindowNegative": true,
+            "approval": "automatic-book-policy",
+            "personalCorrection": false
+          }
+        },
+        {
+          "id": "955174ef31191ddbd348c2a7ca3bd5f261035363e5a7973ce8b95dc5575ad0d3",
+          "start": 435.921995,
+          "end": 458.421995,
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "unitId": "3ab6615e0619f333bfd56101245f350e7b8643c8eeea68162e5f18f9e71847d6",
+          "unitVersion": "7439e5630c2e407eabdbca62aa0e4c7c896c3b68afd36bf7e142a4b55a941733",
+          "evidence": {
+            "patternId": "25f0fa9fe5347d0bfc60986b8e1bbeb6791b78401e24d17a89bb0c230f8f9c5e",
+            "detectorVersion": "joint-book-v3.4",
+            "support": 3,
+            "holdouts": 1,
+            "anchored": true,
+            "bodyWindowNegative": true,
+            "approval": "automatic-book-policy",
+            "personalCorrection": false
+          }
+        },
+        {
+          "id": "2313f264fbb00db9a3f143a84c7888476903c44c4ed26760c2b0affa8fd576eb",
+          "start": 777.777006,
+          "end": 800.277006,
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "unitId": "dc538b6b6da914e2f3fd5efdab71907e77eae4dd87fcda9897e31736259862b3",
+          "unitVersion": "7439e5630c2e407eabdbca62aa0e4c7c896c3b68afd36bf7e142a4b55a941733",
+          "evidence": {
+            "patternId": "25f0fa9fe5347d0bfc60986b8e1bbeb6791b78401e24d17a89bb0c230f8f9c5e",
+            "detectorVersion": "joint-book-v3.4",
+            "support": 3,
+            "holdouts": 1,
+            "anchored": true,
+            "bodyWindowNegative": true,
+            "approval": "automatic-book-policy",
+            "personalCorrection": false
+          }
+        }
+      ],
+      "origin": "automatic",
+      "automatic": {
+        "enabled": true,
+        "patternRevision": "9d837854befffd2e6745d82c6fb5fc5ae665b1ecd28132f0c4732be0e5c3cc90",
+        "evidencePolicy": "joint-book-v3.4"
+      }
+    },
+    "operations": [
+      {
+        "time": 0.1,
+        "blocked": true,
+        "expected": null
+      },
+      {
+        "time": 0.1,
+        "expected": 22.5
+      },
+      {
+        "undo": true,
+        "expected": 0.1
+      },
+      {
+        "time": 0.1,
+        "expected": null
+      },
+      {
+        "time": 436.021995,
+        "expected": 458.421995
+      }
+    ]
+  },
+  {
+    "name": "m4b-drift-exact-boundary-coalesce",
+    "assetRevision": "shenye-m4b-v2",
+    "duration": 80000.0,
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "shenye-m4b-v2",
+      "manifestRevision": "r-drift-1",
+      "duration": 80000.0,
+      "segments": [
+        {
+          "id": "ch48-outro",
+          "kind": "outro",
+          "reviewStatus": "approved",
+          "start": 40603.4,
+          "end": 40617.92
+        },
+        {
+          "id": "ch49-intro",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 40617.92,
+          "end": 40629.55
+        }
+      ]
+    },
+    "operations": [
+      {
+        "time": 40603.5,
+        "expected": 40629.55,
+        "expectedIds": [
+          "ch48-outro",
+          "ch49-intro"
+        ]
+      },
+      {
+        "time": 40618.1,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "m4b-drift-aac-frame-jitter-42ms-coalesce",
+    "assetRevision": "shenye-m4b-v2",
+    "duration": 80000.0,
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "shenye-m4b-v2",
+      "manifestRevision": "r-drift-2",
+      "duration": 80000.0,
+      "segments": [
+        {
+          "id": "ch25-outro",
+          "kind": "outro",
+          "reviewStatus": "approved",
+          "start": 21100.12,
+          "end": 21114.5
+        },
+        {
+          "id": "ch26-intro",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 21114.542,
+          "end": 21126.8
+        }
+      ]
+    },
+    "operations": [
+      {
+        "time": 21100.2,
+        "expected": 21126.8,
+        "expectedIds": [
+          "ch25-outro",
+          "ch26-intro"
+        ]
+      },
+      {
+        "time": 21115.0,
+        "expected": null
+      }
+    ]
+  },
+  {
+    "name": "m4b-drift-80ms-inclusive-coalesce",
+    "assetRevision": "shenye-m4b-v2",
+    "duration": 100.0,
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "shenye-m4b-v2",
+      "manifestRevision": "r-drift-3",
+      "duration": 100.0,
+      "segments": [
+        {
+          "id": "outro-k",
+          "kind": "outro",
+          "reviewStatus": "approved",
+          "start": 40.0,
+          "end": 50.0
+        },
+        {
+          "id": "intro-k1",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 50.08,
+          "end": 62.5
+        }
+      ]
+    },
+    "operations": [
+      {
+        "time": 40.1,
+        "expected": 62.5,
+        "expectedIds": [
+          "outro-k",
+          "intro-k1"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "m4b-drift-90ms-beyond-epsilon-stays-separate",
+    "assetRevision": "shenye-m4b-v2",
+    "duration": 100.0,
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "shenye-m4b-v2",
+      "manifestRevision": "r-drift-4",
+      "duration": 100.0,
+      "segments": [
+        {
+          "id": "outro-k",
+          "kind": "outro",
+          "reviewStatus": "approved",
+          "start": 40.0,
+          "end": 50.0
+        },
+        {
+          "id": "intro-k1",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 50.09,
+          "end": 62.5
+        }
+      ]
+    },
+    "operations": [
+      {
+        "time": 40.1,
+        "expected": 50.0,
+        "expectedIds": [
+          "outro-k"
+        ]
+      },
+      {
+        "time": 50.1,
+        "expected": 62.5,
+        "expectedIds": [
+          "intro-k1"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "m4b-drift-undo-restores-outro-entry",
+    "assetRevision": "shenye-m4b-v2",
+    "duration": 300000.0,
+    "manifest": {
+      "version": 1,
+      "enabled": true,
+      "state": "ready",
+      "assetRevision": "shenye-m4b-v2",
+      "manifestRevision": "r-drift-5",
+      "duration": 300000.0,
+      "segments": [
+        {
+          "id": "ch198-outro",
+          "kind": "outro",
+          "reviewStatus": "approved",
+          "start": 157597.8,
+          "end": 157607.195
+        },
+        {
+          "id": "ch1399-intro",
+          "kind": "intro",
+          "reviewStatus": "approved",
+          "start": 157607.2,
+          "end": 157627.1
+        }
+      ]
+    },
+    "operations": [
+      {
+        "time": 157598.0,
+        "expected": 157627.1,
+        "expectedIds": [
+          "ch198-outro",
+          "ch1399-intro"
+        ]
+      },
+      {
+        "undo": true,
+        "expected": 157598.0
+      },
+      {
+        "time": 157599.0,
+        "expected": null
+      },
+      {
+        "time": 157610.0,
+        "expected": null
+      }
+    ]
+  }
+]

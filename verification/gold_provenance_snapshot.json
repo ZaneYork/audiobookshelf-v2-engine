@@ -1,0 +1,25 @@
+{
+  "resultsDirExistedAtGoldAuditTime": false,
+  "files": {
+    "gold/gold-120.json": {
+      "sha256": "bd6da3efd5aa78335c328263fca223b5bb029423dfa2a608ec67d0725245db87",
+      "size": 179452,
+      "mtime": 1795540694.9543042
+    },
+    "gold/gold-holdout-40.json": {
+      "sha256": "9a4080edfeda383cf20310eb4ea6d34c224b9efadf41bc3be66af3542daafee4",
+      "size": 60229,
+      "mtime": 1795540694.9573731
+    },
+    "gold/evaluate.py": {
+      "sha256": "17cd740a36171c38a5f3d7c1e2378378f76b3a64decae01dd17692acc2324f2e",
+      "size": 24485,
+      "mtime": 1795541031.3780682
+    },
+    "gold/baseline-audit.json": {
+      "sha256": "9f045185d398fe3fecdd15bcf7e9fe5b3922f59e5025d39d4654bf7577d98aa9",
+      "size": 209329,
+      "mtime": 1795541054.5956056
+    }
+  }
+}

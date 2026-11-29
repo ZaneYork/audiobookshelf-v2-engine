@@ -1,0 +1,125 @@
+{
+  "verifiedAt": "2026-11-25T01:05:51.029Z",
+  "booksAuditedCount": 6,
+  "pageErrors": [],
+  "consoleErrors": [],
+  "mutatingRequests": [],
+  "detailsModalResult": {
+    "opened": true,
+    "hasTranscriptOrEvidence": true
+  },
+  "diffPreviewResult": {
+    "summaryText": "共命中 20 · 较当前 +新增 0 / -移除 0 · 未命中 0 · 冲突 0 预览结果与当前生效区间一致，无新增或移除章节。 第1集 · 片头 · 规则命中 0:00.0 → 0:21.2 第1集 · 片尾 · 规则命中 13:52.1 → 14:02.2 第2集 · 片头 · 规则命中 14:02.2 → 14:22.2 第2集 · 片尾 · 规则命",
+    "diffFirstVerified": true
+  },
+  "docChecks": {
+    "hasServerSha": true,
+    "hasAppSha": true,
+    "hasApkSha256": true,
+    "hasApkSize": true,
+    "hasPersistentCertSha256": true,
+    "hasAll4Screenshots": true
+  },
+  "v1BaselineUntouched": true,
+  "books": [
+    {
+      "id": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "title": "大魏读书人【仅10轨验收样本】",
+      "visibleRows": 10,
+      "subTabs": [
+        "章节结果 (10)",
+        "识别规则 (5)"
+      ],
+      "rulesHiddenOnOpen": true,
+      "sourceTags": [
+        "声学模板",
+        "智能识别"
+      ],
+      "nonePillsCount": 0,
+      "hasRawTemplateHash": false,
+      "hasDuplicateConfirmedLabels": false
+    },
+    {
+      "id": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "title": "宿命之环【仅10轨验收样本】",
+      "visibleRows": 10,
+      "subTabs": [
+        "章节结果 (10)",
+        "识别规则 (1)"
+      ],
+      "rulesHiddenOnOpen": true,
+      "sourceTags": [
+        "规则匹配",
+        "声学模板"
+      ],
+      "nonePillsCount": 12,
+      "hasRawTemplateHash": false,
+      "hasDuplicateConfirmedLabels": false
+    },
+    {
+      "id": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "title": "不让江山【仅10轨验收样本】",
+      "visibleRows": 10,
+      "subTabs": [
+        "章节结果 (10)",
+        "识别规则 (6)"
+      ],
+      "rulesHiddenOnOpen": true,
+      "sourceTags": [
+        "规则匹配",
+        "声学模板"
+      ],
+      "nonePillsCount": 1,
+      "hasRawTemplateHash": false,
+      "hasDuplicateConfirmedLabels": false
+    },
+    {
+      "id": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "title": "异常生物见闻录【仅10轨验收样本】",
+      "visibleRows": 10,
+      "subTabs": [
+        "章节结果 (10)",
+        "识别规则 (6)"
+      ],
+      "rulesHiddenOnOpen": true,
+      "sourceTags": [
+        "声学模板"
+      ],
+      "nonePillsCount": 0,
+      "hasRawTemplateHash": false,
+      "hasDuplicateConfirmedLabels": false
+    },
+    {
+      "id": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "title": "诡秘之主【原始完整M4B首尾两卷】",
+      "visibleRows": 20,
+      "subTabs": [
+        "章节结果 (405)",
+        "识别规则 (2)"
+      ],
+      "rulesHiddenOnOpen": true,
+      "sourceTags": [
+        "智能识别"
+      ],
+      "nonePillsCount": 1,
+      "hasRawTemplateHash": false,
+      "hasDuplicateConfirmedLabels": false
+    },
+    {
+      "id": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "title": "深夜书屋【原始完整M4B首尾两卷】",
+      "visibleRows": 20,
+      "subTabs": [
+        "章节结果 (366)",
+        "识别规则 (6)"
+      ],
+      "rulesHiddenOnOpen": true,
+      "sourceTags": [
+        "声学模板"
+      ],
+      "nonePillsCount": 0,
+      "hasRawTemplateHash": false,
+      "hasDuplicateConfirmedLabels": false
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "git": {
+    "branch": "feat/recognition-v2-20261124",
+    "headSha": "b6ea7f5048986a341af8eb3d95acdd4653652868",
+    "clean": true,
+    "statusPorcelain": "",
+    "externalSymlinks": []
+  },
+  "crossPlatformTests": {
+    "js": {
+      "exitCode": 0,
+      "output": "PASS: 26 shared boundary scenarios in JS (COALESCE_EPSILON=0.08s); malformed envelope is inert"
+    },
+    "swift": {
+      "exitCode": 0,
+      "output": "PASS: 26 shared boundary scenarios in Swift (COALESCE_EPSILON=0.08s)"
+    },
+    "kotlin": {
+      "exitCode": 0,
+      "gitCleanAfterRun": true
+    }
+  },
+  "apkSigning": {
+    "apkPath": "/Users/apple/Documents/abk/artifacts/audiobookshelf/recognition-v2-20261124-debug.apk",
+    "apkBytes": 18295704,
+    "apkSha256": "c286922e37a0525aac413a8f05765f272bf97a335115f118596b236ddba6768e",
+    "apksignerExitCode": 0,
+    "apksignerOutput": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: C=US, O=Android, CN=Android Debug\nSigner #1 certificate SHA-256 digest: 6bdf20457a76f00d970086290a2d866e9e632339d72ed7da1ae9940893db8bab\nSigner #1 certificate SHA-1 digest: 59ed4651d0f1bce1c072efc58bd162b81703384f\nSigner #1 certificate MD5 digest: 4039060283c05eeeaaf079dad25b487c\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 8fdc15faabc2c31f25f86fb38322fb94f408613b116e8fa272e1b77eeeab8f64\nSigner #1 public key SHA-1 digest: d3ec7aef327ef60a1724896480dce2bf86257d28\nSigner #1 public key MD5 digest: 6e323d9ff628aa021f5ca29a41b46d4e",
+    "matchesPersistentUserDebugKeystore": true,
+    "v1EphemeralKeystoreProvenanceVerified": {
+      "v1CertSha256InApk": true,
+      "researchDocConfirms7DayValidity": true,
+      "codexToolingSymlinkTargetDeleted": true
+    }
+  },
+  "apkBundledWebAssets": {
+    "distAssetCount": 195,
+    "apkPublicAssetCount": 198,
+    "mismatchedAgainstDist": [],
+    "capacitorRuntimeExtrasOnly": [
+      "cordova.js",
+      "cordova_plugins.js",
+      "plugins/cordova-plugin-screen-orientation/www/screenorientation.js"
+    ],
+    "staleWorktreeLeaks": [],
+    "v2TranslationsCompiledInBundle": true,
+    "nativeBoundaryPolicyInDex": true,
+    "adbBinary": "/opt/homebrew/share/android-commandlinetools/platform-tools/adb",
+    "adbDevicesOutput": "List of devices attached"
+  }
+}

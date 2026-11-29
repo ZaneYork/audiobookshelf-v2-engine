@@ -1,0 +1,380 @@
+{
+  "liveService": {
+    "healthcheckStatus": 200,
+    "listenerPid": 29602,
+    "processCommand": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/env/bin/node /Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/start-v2-abs-server.cjs --workspace /Users/apple/Documents/abk/worktrees/v2-recon-20261124 --env-root /Users/apple/Documents/abk/worktrees/v2-recon-20261124/env --private-data /Users/apple/Documents/abk/private-formal-abs --port 58956 --with-local-asr",
+    "processCwd": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124",
+    "runningFromV2Worktree": true,
+    "controlServiceStatus": {
+      "pid": 29602,
+      "url": "http://127.0.0.1:58956/audiobookshelf",
+      "workspace": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124",
+      "privateData": "/Users/apple/Documents/abk/private-formal-abs",
+      "launcher": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/start-v2-abs-server.cjs",
+      "mode": "v2",
+      "startedAt": 1795568268.266071,
+      "running": true,
+      "health": 200
+    }
+  },
+  "backupAndMetadataSlimming": {
+    "backupDir": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/pre-v2-backup",
+    "backupPermissions": "0o700",
+    "llmConfigPreserved": {
+      "liveExists": true,
+      "backupExists": true,
+      "cmpByteIdentical": true,
+      "sizeUnchangedVsPrePhase2": true,
+      "inodeUnchangedVsPrePhase2": true,
+      "secretReadOrLogged": false
+    },
+    "userPreferencesIdenticalToPreUpgrade": {
+      "auto-user-03aa7b345cb6442155fcd8fdfded296fc4b9c35f3ee74b082a78468d6dfd4005.json": true,
+      "auto-user-58fb01199e32692d9f8f9819acbbf85ec5e5f3e7b47d1dee69934a5c139e882c.json": true,
+      "auto-user-93b780278d0f570c367825521a8057aa9b5f01f1e2975fe06748ced072d7de39.json": true,
+      "auto-user-9acba5cc002824ce015523bc88ecc3d7ac08639943d2a76f57dfd3029a63da8c.json": true
+    },
+    "boundariesFileCountBefore": 4701,
+    "boundariesFileCountAfter": 45,
+    "reductionPct": 99.04
+  },
+  "live6BookAudit": {
+    "perBook": [
+      {
+        "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+        "title": "大魏读书人【仅10轨验收样本】",
+        "recognitionState": "complete",
+        "rulesCount": 5,
+        "engineVersion": "v2.0.0",
+        "present": 20,
+        "none": 0,
+        "unresolved": 0
+      },
+      {
+        "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+        "title": "宿命之环【仅10轨验收样本】",
+        "recognitionState": "complete",
+        "rulesCount": 1,
+        "engineVersion": "v2.0.0",
+        "present": 8,
+        "none": 12,
+        "unresolved": 0
+      },
+      {
+        "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+        "title": "不让江山【仅10轨验收样本】",
+        "recognitionState": "complete",
+        "rulesCount": 6,
+        "engineVersion": "v2.0.0",
+        "present": 19,
+        "none": 1,
+        "unresolved": 0
+      },
+      {
+        "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+        "title": "异常生物见闻录【仅10轨验收样本】",
+        "recognitionState": "complete",
+        "rulesCount": 6,
+        "engineVersion": "v2.0.0",
+        "present": 20,
+        "none": 0,
+        "unresolved": 0
+      },
+      {
+        "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+        "title": "诡秘之主【原始完整M4B首尾两卷】",
+        "recognitionState": "complete",
+        "rulesCount": 2,
+        "engineVersion": "v2.0.0",
+        "present": 9,
+        "none": 11,
+        "unresolved": 0
+      },
+      {
+        "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+        "title": "深夜书屋【原始完整M4B首尾两卷】",
+        "recognitionState": "complete",
+        "rulesCount": 6,
+        "engineVersion": "v2.0.0",
+        "present": 17,
+        "none": 3,
+        "unresolved": 0
+      }
+    ],
+    "overall": {
+      "totalEdges": 120,
+      "goldPresentCount": 93,
+      "goldNoneCount": 27,
+      "automaticResolved": 120,
+      "unresolvedCount": 0,
+      "automaticCoverage": 1.0,
+      "automaticCoveragePct": 100.0,
+      "confusion": {
+        "tpPresent": 93,
+        "fpPresent_falseSkip": 0,
+        "fnPresent_missedSkip": 0,
+        "tnNone": 27,
+        "unresolvedOnPresent": 0,
+        "unresolvedOnNone": 0
+      },
+      "precision": 1.0,
+      "strictSafePrecision": 1.0,
+      "recallResolved": 1.0,
+      "recallEndToEnd": 1.0,
+      "strictSafeRecallEndToEnd": 1.0,
+      "resolvedStatusAccuracy": 1.0,
+      "strictSafeResolvedAccuracy": 1.0,
+      "strictEndToEndAccuracy": 1.0,
+      "safelyExactPresentCount": 93,
+      "boundaryErrorEndpointSeconds": {
+        "count": 186,
+        "mean": 0.0334,
+        "p50": 0.0004,
+        "p95": 0.116,
+        "max": 0.251
+      },
+      "boundaryErrorEdgeMaxSeconds": {
+        "count": 93,
+        "mean": 0.0669,
+        "p50": 0.054,
+        "p95": 0.15,
+        "max": 0.251
+      },
+      "safety": {
+        "bodyTruncationCount": 0,
+        "bodyTruncationSeconds": 0,
+        "chapterAnnouncementTruncationCount": 0,
+        "chapterAnnouncementTruncationSeconds": 0,
+        "midSentenceCutCount": 0
+      },
+      "bgmEnvelope": {
+        "residualUnskippedBgmSecondsOnResolvedPresent": 3.8452,
+        "meanResidualUnskippedBgmPerResolvedPresent": 0.0413,
+        "introLeadingLeftoverSeconds": 0.0022,
+        "introTrailingLeftoverSeconds": 3.078,
+        "outroLeadingLeftoverSeconds": 0.765,
+        "outroTrailingLeftoverSeconds": 0.0,
+        "totalUnskippedCoreSecondsAcrossAllGoldPresent": 2.7622
+      }
+    },
+    "m4bCoalescing": [],
+    "playwrightPlayerCoalesceSummary": {
+      "at": "2026-11-25T00:00:35.343Z",
+      "origin": "http://127.0.0.1:58956/audiobookshelf",
+      "browserExecutable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+      "browserVersion": "158.0.8127.38",
+      "screenshotPath": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/live-ui-check.png",
+      "pageErrors": [],
+      "uiSummary": {
+        "language": "zh-cn",
+        "booksChecked": 6,
+        "selectedChaptersChecked": 60,
+        "selectedUnresolvedUnderFilter": 0,
+        "books": [
+          {
+            "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+            "title": "大魏读书人【仅10轨验收样本】",
+            "lang": "zh-cn",
+            "onlyUnresolvedLabel": "仅看待处理章节",
+            "runLabel": "已完成 · 20/20",
+            "totalChaptersInBook": 10,
+            "visibleRowsCount": 10,
+            "rulesLoadedCount": 5,
+            "selectedTotal": 10,
+            "selectedPresentOrNone": 10,
+            "onlyUnresolvedChecked": true,
+            "filteredTotalInBook": 0,
+            "filteredSelectedUnresolvedCount": 0
+          },
+          {
+            "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+            "title": "宿命之环【仅10轨验收样本】",
+            "lang": "zh-cn",
+            "onlyUnresolvedLabel": "仅看待处理章节",
+            "runLabel": "已完成 · 20/20",
+            "totalChaptersInBook": 10,
+            "visibleRowsCount": 10,
+            "rulesLoadedCount": 1,
+            "selectedTotal": 10,
+            "selectedPresentOrNone": 10,
+            "onlyUnresolvedChecked": true,
+            "filteredTotalInBook": 0,
+            "filteredSelectedUnresolvedCount": 0
+          },
+          {
+            "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+            "title": "不让江山【仅10轨验收样本】",
+            "lang": "zh-cn",
+            "onlyUnresolvedLabel": "仅看待处理章节",
+            "runLabel": "已完成 · 20/20",
+            "totalChaptersInBook": 10,
+            "visibleRowsCount": 10,
+            "rulesLoadedCount": 6,
+            "selectedTotal": 10,
+            "selectedPresentOrNone": 10,
+            "onlyUnresolvedChecked": true,
+            "filteredTotalInBook": 0,
+            "filteredSelectedUnresolvedCount": 0
+          },
+          {
+            "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+            "title": "异常生物见闻录【仅10轨验收样本】",
+            "lang": "zh-cn",
+            "onlyUnresolvedLabel": "仅看待处理章节",
+            "runLabel": "已完成 · 20/20",
+            "totalChaptersInBook": 10,
+            "visibleRowsCount": 10,
+            "rulesLoadedCount": 6,
+            "selectedTotal": 10,
+            "selectedPresentOrNone": 10,
+            "onlyUnresolvedChecked": true,
+            "filteredTotalInBook": 0,
+            "filteredSelectedUnresolvedCount": 0
+          },
+          {
+            "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+            "title": "诡秘之主【原始完整M4B首尾两卷】",
+            "lang": "zh-cn",
+            "onlyUnresolvedLabel": "仅看待处理章节",
+            "runLabel": "已完成 · 20/20",
+            "totalChaptersInBook": 405,
+            "visibleRowsCount": 20,
+            "rulesLoadedCount": 2,
+            "selectedTotal": 10,
+            "selectedPresentOrNone": 10,
+            "onlyUnresolvedChecked": true,
+            "filteredTotalInBook": 395,
+            "filteredSelectedUnresolvedCount": 0
+          },
+          {
+            "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+            "title": "深夜书屋【原始完整M4B首尾两卷】",
+            "lang": "zh-cn",
+            "onlyUnresolvedLabel": "仅看待处理章节",
+            "runLabel": "已完成 · 20/20",
+            "totalChaptersInBook": 366,
+            "visibleRowsCount": 20,
+            "rulesLoadedCount": 6,
+            "selectedTotal": 10,
+            "selectedPresentOrNone": 10,
+            "onlyUnresolvedChecked": true,
+            "filteredTotalInBook": 356,
+            "filteredSelectedUnresolvedCount": 0
+          }
+        ]
+      },
+      "playerVerification": {
+        "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+        "bookTitle": "大魏读书人【仅10轨验收样本】",
+        "introSkip": {
+          "isHlsTranscode": false,
+          "currentTimeAfterSkip": 21.17,
+          "lastBoundarySkip": {
+            "from": 0,
+            "target": 21.17,
+            "ids": [
+              "v2-seg-c3dbcf3051b0fb25be9319845d131d78"
+            ],
+            "manifestRevision": "53b6d28b9f859345a5a213ece7f0453f359bc9bf050ec1dac64ad40a7ac00889",
+            "complete": false
+          },
+          "undoButtonText": "撤销跳过",
+          "afterUndoCurrentTime": 0
+        },
+        "coalescedOutroToNextIntro": {
+          "pair": {
+            "outro": {
+              "id": "v2-seg-7fa39699cfba2ecb95bf1f0561d6ffe4",
+              "chapterId": "476c187170499456dca4bafe3148958e0796aa7dd491b5c0a2d9e6b9f25d7165",
+              "chapterVersion": "77219e0228ff846516e28dd419eedfc907e3fef59da5aa21f293955487f7e176",
+              "unitId": "9f8e950dd20e0e3cc7c347a2182cd3f1ce07cb58eda746377deddcd7c7df2f48",
+              "unitVersion": "77219e0228ff846516e28dd419eedfc907e3fef59da5aa21f293955487f7e176",
+              "kind": "outro",
+              "start": 832.093,
+              "end": 842.193,
+              "reviewStatus": "approved",
+              "ruleId": "tmpl-out-872d71b90942",
+              "ruleVersion": 1,
+              "evidence": {
+                "route": "v2-recognition",
+                "tier": "L1-acoustic",
+                "reason": "l1-full-outro-template",
+                "ruleId": "tmpl-out-872d71b90942",
+                "approval": "v2-automatic-safe",
+                "l1ClusterId": "tmpl-out-872d71b90942",
+                "l1Similarity": 0.9245,
+                "ruleVersion": 1,
+                "anchor": [
+                  832.093,
+                  842.193
+                ],
+                "extensionReasons": [
+                  "l1-full-outro-template"
+                ]
+              }
+            },
+            "nextIntro": {
+              "id": "v2-seg-0fa90d06a23366af75025710b7576091",
+              "chapterId": "a97d6cf7fb0d62ff416996a8d22bfdf2314ca46d7e5dd9334de48a707630e6f8",
+              "chapterVersion": "77219e0228ff846516e28dd419eedfc907e3fef59da5aa21f293955487f7e176",
+              "unitId": "8e08521e1333b22850aebbf52c75e69a7510381bb673968ef7fd258d708adb28",
+              "unitVersion": "77219e0228ff846516e28dd419eedfc907e3fef59da5aa21f293955487f7e176",
+              "kind": "intro",
+              "start": 842.193,
+              "end": 862.163,
+              "reviewStatus": "approved",
+              "ruleId": "tmpl-int-340e7f4a5763",
+              "ruleVersion": 1,
+              "evidence": {
+                "route": "v2-recognition",
+                "tier": "L1-acoustic",
+                "reason": "l1-full-acoustic-template",
+                "ruleId": "tmpl-int-340e7f4a5763",
+                "approval": "v2-automatic-safe",
+                "l1ClusterId": "tmpl-int-340e7f4a5763",
+                "l1Similarity": 0.9999,
+                "ruleVersion": 1,
+                "anchor": [
+                  842.193,
+                  862.163
+                ],
+                "extensionReasons": [
+                  "l1-full-acoustic-template"
+                ]
+              }
+            },
+            "gapSeconds": 0
+          },
+          "preOutroSeekTime": 831.293,
+          "currentTrackIndex": 1,
+          "currentTimeAfterCoalescedJump": 862.163,
+          "lastBoundarySkip": {
+            "from": 832.310398,
+            "target": 862.163,
+            "ids": [
+              "v2-seg-7fa39699cfba2ecb95bf1f0561d6ffe4",
+              "v2-seg-0fa90d06a23366af75025710b7576091"
+            ],
+            "manifestRevision": "53b6d28b9f859345a5a213ece7f0453f359bc9bf050ec1dac64ad40a7ac00889",
+            "complete": false
+          },
+          "afterUndo": {
+            "currentTrackIndex": 0,
+            "currentTimeAfterUndo": 832.334,
+            "lastBoundarySkipCleared": true,
+            "sub80msGapPolicyCheck": {
+              "from": 985.1,
+              "target": 1018.5,
+              "ids": [
+                "m4b-outro",
+                "m4b-next-intro"
+              ],
+              "manifestRevision": "sub80-rev",
+              "complete": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

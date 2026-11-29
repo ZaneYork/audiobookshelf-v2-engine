@@ -1,0 +1,288 @@
+{
+  "auditVersion": "phase2-e2e-delivery-audit-1.0",
+  "auditedAt": "2026-11-25T00:10:11.646823+00:00",
+  "verdict": "PASS",
+  "checklist": {
+    "1_bridgeAndServer": {
+      "serverRepo": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/server",
+      "branch": "feat/recognition-v2-20261124",
+      "headSha": "7c4328c4e619c620bd36098e38886ac79da810f6",
+      "gitClean": true,
+      "zeroExternalSymlinks": true,
+      "zeroStaleWorktreePathLeaksInClientDistAndDistServer": true,
+      "serverNpmTest": "607 passing (12s), 0 failing",
+      "bridgePythonWorkerTests": "bridge/test_worker.py 5/5 PASS + negativeTexts WordSpan regression verified",
+      "independentFreshZeroSeedHttpRecognition": {
+        "script": "verification/audit_phase2_server.cjs",
+        "allowPhase1CacheSeed": false,
+        "testItem": "verifier-fresh-live-su-ming-3ch (3 real tracks of 宿命之环: 001, 002 with tagline, 009 none)",
+        "wallSeconds": 27.13,
+        "counts": {
+          "present": 2,
+          "none": 4,
+          "manual": 0,
+          "unresolved": 0,
+          "conflict": 0
+        },
+        "predictedSegmentsRel": [
+          [
+            0.0,
+            20.302
+          ],
+          [
+            0.0,
+            15.662
+          ]
+        ],
+        "assistEndpointVerified": true
+      },
+      "independentSingleEdgeManualLearningAndUndoHttp": {
+        "putSaveStatus": 200,
+        "ch1ManualRange": [
+          0.0,
+          6.0
+        ],
+        "ch2PropagatedRange": [
+          30.0,
+          36.1
+        ],
+        "putUnreviewStatus": 200,
+        "remainingSegmentsAfterUndo": 0
+      },
+      "compactStorageVerified": {
+        "isolatedTwoBookFileCount": 8,
+        "liveSixBookBoundariesDirFileCount": 45,
+        "previousV1FileCount": 4701,
+        "reductionPct": 99.04
+      },
+      "passed": true
+    },
+    "2_appAndApk": {
+      "appRepo": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/app",
+      "branch": "feat/recognition-v2-20261124",
+      "headSha": "b6ea7f5048986a341af8eb3d95acdd4653652868",
+      "gitClean": true,
+      "zeroExternalSymlinks": true,
+      "crossPlatformBoundaryPolicy008Tests": {
+        "serverWebJs": "24/24 + 26/26 PASS",
+        "appWebJs": "26/26 PASS (COALESCE_EPSILON=0.08s)",
+        "androidKotlinJUnit": "5/5 PASS (:app:testDebugUnitTest --rerun-tasks, 26 shared vectors)",
+        "iosSwift": "26/26 PASS (swiftc native runner, COALESCE_EPSILON=0.08s)"
+      },
+      "apkArtifact": {
+        "path": "/Users/apple/Documents/abk/artifacts/audiobookshelf/recognition-v2-20261124-debug.apk",
+        "bytes": 18295704,
+        "sha256": "c286922e37a0525aac413a8f05765f272bf97a335115f118596b236ddba6768e",
+        "apksignerVerified": true,
+        "certificateDN": "C=US, O=Android, CN=Android Debug",
+        "certificateSHA256": "6bdf20457a76f00d970086290a2d866e9e632339d72ed7da1ae9940893db8bab",
+        "keystore": "/Users/apple/.android/debug.keystore (valid through 2055-09-11, per coordinator #27)",
+        "v1TemporaryKeystoreProvenanceVerified": {
+          "v1CertSha256InApk": true,
+          "researchDocConfirms7DayValidity": true,
+          "codexToolingSymlinkTargetDeleted": true
+        },
+        "bundledWebAssetsVerified": 195,
+        "mismatchedWebAssetsAgainstDist": 0,
+        "stalePathLeaksInApk": 0,
+        "v2TranslationsInApk": true,
+        "nativeBoundaryPolicyInDex": true,
+        "emulatorAndDeviceStatus": "AVD drivesage-api36 installed locally; 0 active adb devices booted (`adb devices` empty), covered by fresh JUnit `:app:testDebugUnitTest` + native Swift + headless Chrome Playwright player verification."
+      },
+      "passed": true
+    },
+    "3_liveServiceBackupReadbackAndDocs": {
+      "liveService": {
+        "healthcheckStatus": 200,
+        "listenerPid": 7708,
+        "processCommand": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/env/bin/node /Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/start-v2-abs-server.cjs --workspace /Users/apple/Documents/abk/worktrees/v2-recon-20261124 --env-root /Users/apple/Documents/abk/worktrees/v2-recon-20261124/env --private-data /Users/apple/Documents/abk/private-formal-abs --port 58956 --with-local-asr",
+        "processCwd": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124",
+        "runningFromV2Worktree": true,
+        "controlServiceStatus": {
+          "pid": 7708,
+          "url": "http://127.0.0.1:58956/audiobookshelf",
+          "workspace": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124",
+          "privateData": "/Users/apple/Documents/abk/private-formal-abs",
+          "launcher": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/start-v2-abs-server.cjs",
+          "mode": "v2",
+          "startedAt": 1795565243.517094,
+          "running": true,
+          "health": 200
+        }
+      },
+      "backupAndSecretPreservation": {
+        "backupDir": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/pre-v2-backup",
+        "backupPermissions": "0o700",
+        "llmConfigPreserved": {
+          "liveExists": true,
+          "backupExists": true,
+          "cmpByteIdentical": true,
+          "sizeUnchangedVsPrePhase2": true,
+          "inodeUnchangedVsPrePhase2": true,
+          "secretReadOrLogged": false
+        },
+        "userPreferencesIdenticalToPreUpgrade": {
+          "auto-user-03aa7b345cb6442155fcd8fdfded296fc4b9c35f3ee74b082a78468d6dfd4005.json": true,
+          "auto-user-58fb01199e32692d9f8f9819acbbf85ec5e5f3e7b47d1dee69934a5c139e882c.json": true,
+          "auto-user-93b780278d0f570c367825521a8057aa9b5f01f1e2975fe06748ced072d7de39.json": true,
+          "auto-user-9acba5cc002824ce015523bc88ecc3d7ac08639943d2a76f57dfd3029a63da8c.json": true
+        },
+        "boundariesFileCountBefore": 4701,
+        "boundariesFileCountAfter": 45,
+        "reductionPct": 99.04
+      },
+      "live6BookGold120Evaluation": {
+        "totalEdges": 120,
+        "goldPresentCount": 93,
+        "goldNoneCount": 27,
+        "automaticResolved": 120,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 93,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 27,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 93,
+        "boundaryErrorEndpointSeconds": {
+          "count": 186,
+          "mean": 0.0334,
+          "p50": 0.0004,
+          "p95": 0.116,
+          "max": 0.251
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 93,
+          "mean": 0.0669,
+          "p50": 0.054,
+          "p95": 0.15,
+          "max": 0.251
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 3.8452,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.0413,
+          "introLeadingLeftoverSeconds": 0.0022,
+          "introTrailingLeftoverSeconds": 3.078,
+          "outroLeadingLeftoverSeconds": 0.765,
+          "outroTrailingLeftoverSeconds": 0.0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 2.7622
+        }
+      },
+      "perBookLiveSummary": [
+        {
+          "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+          "title": "大魏读书人【仅10轨验收样本】",
+          "recognitionState": "complete",
+          "rulesCount": 5,
+          "engineVersion": "v2.0.0",
+          "present": 20,
+          "none": 0,
+          "unresolved": 0
+        },
+        {
+          "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+          "title": "宿命之环【仅10轨验收样本】",
+          "recognitionState": "complete",
+          "rulesCount": 1,
+          "engineVersion": "v2.0.0",
+          "present": 8,
+          "none": 12,
+          "unresolved": 0
+        },
+        {
+          "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+          "title": "不让江山【仅10轨验收样本】",
+          "recognitionState": "complete",
+          "rulesCount": 6,
+          "engineVersion": "v2.0.0",
+          "present": 19,
+          "none": 1,
+          "unresolved": 0
+        },
+        {
+          "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+          "title": "异常生物见闻录【仅10轨验收样本】",
+          "recognitionState": "complete",
+          "rulesCount": 6,
+          "engineVersion": "v2.0.0",
+          "present": 20,
+          "none": 0,
+          "unresolved": 0
+        },
+        {
+          "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+          "title": "诡秘之主【原始完整M4B首尾两卷】",
+          "recognitionState": "complete",
+          "rulesCount": 2,
+          "engineVersion": "v2.0.0",
+          "present": 9,
+          "none": 11,
+          "unresolved": 0
+        },
+        {
+          "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+          "title": "深夜书屋【原始完整M4B首尾两卷】",
+          "recognitionState": "complete",
+          "rulesCount": 6,
+          "engineVersion": "v2.0.0",
+          "present": 17,
+          "none": 3,
+          "unresolved": 0
+        }
+      ],
+      "playwrightZhCnUiAndWebPlayerCoalesce": {
+        "screenshot": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/live-ui-check.png",
+        "playerCoalesceEvidence": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/live-player-coalesce-check.json",
+        "pageErrors": 0,
+        "unresolvedUnderFilterAcross60SelectedChapters": 0,
+        "directPlayIntroSkipAndUndoVerified": true,
+        "crossChapterCoalescedJumpAndUndoVerified": true
+      },
+      "deliveryDocsVerified": {
+        "deliveryDoc": "/Users/apple/Documents/abk/docs/Audiobookshelf/recognition-v2-20261124.md",
+        "deliveryDocSha256": "51ec11789b869925746ff4a2fbf8626c0910b5df613c34b7134911b9a3874da4",
+        "readmeBannerUpdated": true,
+        "matchesMeasuredFacts": true
+      },
+      "readOnlyBaselineWorktreesClean": {
+        "recognitionFinal20261012ServerClean": true,
+        "recognitionFinal20261012AppClean": true
+      },
+      "passed": true
+    }
+  },
+  "phase2VerifierFixLoops": [
+    {
+      "reportSeq": 30,
+      "resolvedSeq": 31,
+      "summary": "Caught TypeError in bridge/v2_boundary_worker.py:737 (_collect_negative_streams passing unexpected norm_char/syllables kwargs to WordSpan when negativeTexts >= 12 chars); fixed and regression-tested in bridge/test_worker.py."
+    },
+    {
+      "reportSeq": 35,
+      "resolvedSeqs": [
+        36,
+        37
+      ],
+      "summary": "Caught uncaught ReferenceError (`clearTimeout(timer)` vs `clearTimeout(entry.timer)`) on stdin EPIPE callback in V2BoundaryBridge.js:447 + 3 Holdout-40/test-count discrepancies in docs/Audiobookshelf/recognition-v2-20261124.md; fixed in server commit 7c4328c, :58956 restarted (PID 7708), and delivery doc aligned 100%."
+    }
+  ]
+}

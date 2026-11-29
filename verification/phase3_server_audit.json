@@ -1,0 +1,32 @@
+{
+  "git": {
+    "branch": "feat/recognition-v2-20261124",
+    "headSha": "c68d8ff6405d73d678acba026041328ce6a516e3",
+    "clean": true,
+    "statusPorcelain": "",
+    "externalSymlinks": []
+  },
+  "mochaSuite": {
+    "exitCode": 0,
+    "passingLine": "607 passing (12s)",
+    "failingLines": []
+  },
+  "clientDist": {
+    "fileCount": 281,
+    "staleWorktreeLeaks": [],
+    "phase3MarkersCompiled": {
+      "BoundaryPersonalSkipToggle": true,
+      "BoundaryTabChapters": true,
+      "BoundaryTabRules": true,
+      "BoundaryBtnFineTune": true,
+      "BoundarySourceAcoustic": true,
+      "BoundarySaveAndSync": true,
+      "bv2-subtabs": true,
+      "bv2-inline-editor": true,
+      "ar2-card": true,
+      "showEditModalOnTab": true
+    },
+    "allPhase3MarkersPresent": true,
+    "gitCleanAfterMocha": true
+  }
+}

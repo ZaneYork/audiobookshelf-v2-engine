@@ -1,0 +1,22 @@
+# Nested sibling repositories (managed in their own GitHub forks)
+server/
+app/
+
+# Local runtime environments, models, and build artifacts
+env/
+deploy/
+.runtime-cache/
+**/.runtime-cache/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+*.pyc
+
+# Large precomputed feature/ASR caches
+acoustic/cache/
+asr/cache/
+
+# OS metadata
+.DS_Store
+**/.DS_Store

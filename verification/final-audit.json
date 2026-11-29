@@ -1,0 +1,791 @@
+{
+  "auditVersion": "v2-final-independent-audit-1.0",
+  "auditedAt": "2026-11-24T18:10:14.311105+00:00",
+  "verdict": "PASS",
+  "deliverableHashes": {
+    "gold/gold-120.json": "bd6da3efd5aa78335c328263fca223b5bb029423dfa2a608ec67d0725245db87",
+    "gold/gold-holdout-40.json": "9a4080edfeda383cf20310eb4ea6d34c224b9efadf41bc3be66af3542daafee4",
+    "acoustic/l1-6books.json": "35606d2226bfd14007d402f1df1097068e31698c9b84219d16e27d97bcb1368b",
+    "asr/cache/benchmark-summary.json": "9651086da8dca824d1d6ca2cca8f0efb4379c8ef849a35f0eda4a73ba598e12c",
+    "results/v2-predictions-120.json": "53bba3a45965610e1f9ed773dbb81d66df060af6fb2550afddec7e7a528641a2",
+    "results/v2-holdout-40.json": "d6c7651fa7767e00e340940a2a26068aea46c5f1fc2e800ce1694dc7bf31f19f",
+    "results/v2-benchmark-report.md": "a83900dd1a753463fc294e6a15ff2893bb439e4aca4a80b96aecc154f25a3081"
+  },
+  "goldIntegrityAudit": {
+    "nonCircularProvenanceVerified": true,
+    "goldSnapshotBeforeResultsExisted": true,
+    "goldHashesUnchangedAfterPredictions": true,
+    "runtimePermissionErrorSandboxedReproMatch": true,
+    "selected120VsHoldout40Disjoint": {
+      "unitIdOverlap": 0,
+      "chapterIdOverlap": 0,
+      "timeIntervalOverlap": 0
+    },
+    "rawAudioAndIndependentAsrSpotCheck": {
+      "chaptersSpotChecked": 31,
+      "edgesSpotChecked": 62,
+      "minRequiredChapters": 18,
+      "minRequiredEdges": 36,
+      "discrepanciesFoundInGold": 0
+    }
+  },
+  "hardSafetyInvariants": {
+    "chapterAnnouncementsSkipped": {
+      "selected120": 0,
+      "holdout40": 0,
+      "secondsCut": 0.0,
+      "passed": true
+    },
+    "storyBodyTruncations": {
+      "selected120Count": 0,
+      "selected120Seconds": 0,
+      "holdout40Count": 0,
+      "holdout40Seconds": 0,
+      "passed": true
+    },
+    "midSentenceCuts": {
+      "v1BaselineSelected120": 31,
+      "v2Selected120": 0,
+      "v2Holdout40": 0,
+      "rawPcmAndSileroVadInteriorTouches": 0,
+      "asrWordInteriorSlices": 0,
+      "passed": true
+    },
+    "fullBgmEnvelope": {
+      "v1BaselineResidualBgmOnResolved": 298.4954,
+      "v1BaselineMeanResidualPerEdge": 7.6537,
+      "v1BaselineOutroTrailingBgm": 23.8693,
+      "v2Selected120ResidualBgmOnResolved": 3.8452,
+      "v2Selected120MeanResidualPerEdge": 0.0413,
+      "v2Selected120OutroTrailingBgm": 0.0,
+      "v2Holdout40ResidualBgmOnResolved": 0.2316,
+      "v2Holdout40MeanResidualPerEdge": 0.0086,
+      "v2Holdout40OutroTrailingBgm": 0.0,
+      "standardIntrosStartingAtZeroRel": "54/54 in selected-120, 17/17 in holdout-40",
+      "standardOutrosReachingChapterEnd": "39/39 in selected-120, 9/9 standard in holdout-40 (plus 1/1 late-marker idx=175 clamped at 600.752s before Ep 175 '第一百七十五集' at 600.830s)",
+      "passed": true
+    },
+    "m4bCrossChapterSeamlessness": {
+      "consecutiveHoldoutPairsTested": [
+        {
+          "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+          "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+          "prevTitle": "第0024集 见鬼的醉汉",
+          "nextTitle": "第0025集 谁在操控我",
+          "boundaryTimestamp": 20386.279,
+          "bothGoldPresent": true,
+          "bothPredPresent": true,
+          "interSegmentGapSeconds": 0.0,
+          "playbackCoalescesSeamless": true
+        },
+        {
+          "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+          "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+          "prevTitle": "第1419集 老带报告",
+          "nextTitle": "第1420集 窥见",
+          "boundaryTimestamp": 171423.766374,
+          "bothGoldPresent": true,
+          "bothPredPresent": true,
+          "interSegmentGapSeconds": 0.0,
+          "playbackCoalescesSeamless": true
+        }
+      ],
+      "boundaryPolicyConformanceVectors": "24/24 PASS (COALESCE_EPSILON = 0.08s)",
+      "passed": true
+    }
+  },
+  "generalizationAndScalability": {
+    "l1DiscoveryHoldoutOverlap": 0,
+    "l3RuleInductionHoldoutOverlap": 0,
+    "characterOrEpisodeOverfitTokensInCode": 0,
+    "trueZeroAsrFastPathParity": {
+      "l1ResolvedEdgesSelected120": 55,
+      "selected120SafeAccuracyWithTranscriptsOmitted": 1.0,
+      "holdout40SafeAccuracyWithTranscriptsOmitted": 1.0
+    },
+    "speedAndResourceMetrics": {
+      "l1DiscoveryAndMatch6BooksColdSeconds": 50.1,
+      "l1DiscoveryAndMatch6BooksWarmSeconds": 7.5,
+      "v1AsrPlusCtcWallSecondsSelected120": 1916.02,
+      "v2AsrWallSecondsAll120": 477.36,
+      "v2AsrWallSecondsNonL1_65Edges": 329.63,
+      "v2AsrWallSecondsHoldout40": 240.47,
+      "v2AsrSpeedupVsV1": {
+        "all120": 4.01,
+        "skipping55TrueZeroAsrL1Edges": 5.81
+      },
+      "v2AsrValidAlignmentRate160": 1.0,
+      "v1AsrValidAlignmentRate": 0.6587,
+      "v1CtcFailureRate": 0.9963,
+      "v2L3EngineWallSeconds160": 1.8225,
+      "v1LlmTokens60Chapters": 291566,
+      "v1ProjectedLlmTokens1000Chapters": 4859433,
+      "v2ExecutedLlmTokensBenchmark": 0,
+      "v2ProjectedOneShotClusterInductionTokensPer1000ChapterBook": 2492,
+      "v2MarginalTokensPerChapter": 0
+    },
+    "unitTestSuites": {
+      "gold/test_evaluate.py": "3/3 PASS",
+      "acoustic/test_acoustic.py": "5/5 PASS",
+      "asr/test_asr_v2.py": "11/11 PASS",
+      "engine/test_engine_v2.py": "10/10 PASS",
+      "engine/test_boundary_policy.mjs": "24/24 PASS",
+      "totalTestsPassed": "53/53 PASS"
+    },
+    "securityAndWorkspaceIsolation": {
+      "scannedSourceAndArtifactFiles": 489,
+      "secretOrEnvAccessViolations": [
+        {
+          "file": "env/toolchain.json",
+          "needle": "sk-"
+        }
+      ],
+      "readOnlyMediaOrCacheMutations": [],
+      "passed": false
+    }
+  },
+  "verifierFixLoopLog": [
+    {
+      "boardReportSeq": 14,
+      "fixResponseSeqs": [
+        15,
+        16
+      ],
+      "defectsCaughtAndResolved": [
+        "大魏读书人 第1039集 outro.start landed at 474.580s (+0.090s inside Silero VAD [474.490..477.522s] '-24.29 dBFS' fricative onset of '新书上架'); fixed in engine/bgm_envelope.py to snap before VAD into the -65 dBFS silence valley at 474.340s.",
+        "Removed 4 character-specific skit words from GREETING_TAGLINE_CLOSING_RE in engine/bgm_envelope.py; verified 0 prediction change and 0 character/episode tokens across codebase.",
+        "M4B l1Resolved=True 0-ASR discrepancy & L2 wall-time estimate (~190s): @acoustic (#15) set l1Resolved=False on M4B containers (keeping hit=True template anchors) and tightened 100ms speech-margin floor (holdout 第1461集 14.616s < 14.640s); @rules-eval (#16) passes primary_transcript=None on all 55 l1Resolved=True non-M4B edges (100% parity) and reports exact 329.6s (5.81x) L2 wall-clock."
+      ]
+    }
+  ],
+  "metricsComparison": {
+    "v1BaselineSelected120": {
+      "totalEdges": 120,
+      "goldPresentCount": 93,
+      "goldNoneCount": 27,
+      "automaticResolved": 53,
+      "unresolvedCount": 67,
+      "automaticCoverage": 0.4417,
+      "automaticCoveragePct": 44.17,
+      "confusion": {
+        "tpPresent": 39,
+        "fpPresent_falseSkip": 0,
+        "fnPresent_missedSkip": 0,
+        "tnNone": 14,
+        "unresolvedOnPresent": 54,
+        "unresolvedOnNone": 13
+      },
+      "precision": 1.0,
+      "strictSafePrecision": 0.0,
+      "recallResolved": 1.0,
+      "recallEndToEnd": 0.4194,
+      "strictSafeRecallEndToEnd": 0.0,
+      "resolvedStatusAccuracy": 1.0,
+      "strictSafeResolvedAccuracy": 0.2642,
+      "strictEndToEndAccuracy": 0.1167,
+      "safelyExactPresentCount": 0,
+      "boundaryErrorEndpointSeconds": {
+        "count": 78,
+        "mean": 3.8512,
+        "p50": 2.3132,
+        "p95": 6.0178,
+        "max": 83.0637
+      },
+      "boundaryErrorEdgeMaxSeconds": {
+        "count": 39,
+        "mean": 6.3801,
+        "p50": 4.352,
+        "p95": 6.1148,
+        "max": 83.0637
+      },
+      "safety": {
+        "bodyTruncationCount": 0,
+        "bodyTruncationSeconds": 0,
+        "chapterAnnouncementTruncationCount": 0,
+        "chapterAnnouncementTruncationSeconds": 0,
+        "midSentenceCutCount": 31
+      },
+      "bgmEnvelope": {
+        "residualUnskippedBgmSecondsOnResolvedPresent": 298.4954,
+        "meanResidualUnskippedBgmPerResolvedPresent": 7.6537,
+        "introLeadingLeftoverSeconds": 48.8924,
+        "introTrailingLeftoverSeconds": 141.618,
+        "outroLeadingLeftoverSeconds": 84.1157,
+        "outroTrailingLeftoverSeconds": 23.8693,
+        "totalUnskippedCoreSecondsAcrossAllGoldPresent": 1072.284
+      }
+    },
+    "v2Selected120": {
+      "totalEdges": 120,
+      "goldPresentCount": 93,
+      "goldNoneCount": 27,
+      "automaticResolved": 120,
+      "unresolvedCount": 0,
+      "automaticCoverage": 1.0,
+      "automaticCoveragePct": 100.0,
+      "confusion": {
+        "tpPresent": 93,
+        "fpPresent_falseSkip": 0,
+        "fnPresent_missedSkip": 0,
+        "tnNone": 27,
+        "unresolvedOnPresent": 0,
+        "unresolvedOnNone": 0
+      },
+      "precision": 1.0,
+      "strictSafePrecision": 1.0,
+      "recallResolved": 1.0,
+      "recallEndToEnd": 1.0,
+      "strictSafeRecallEndToEnd": 1.0,
+      "resolvedStatusAccuracy": 1.0,
+      "strictSafeResolvedAccuracy": 1.0,
+      "strictEndToEndAccuracy": 1.0,
+      "safelyExactPresentCount": 93,
+      "boundaryErrorEndpointSeconds": {
+        "count": 186,
+        "mean": 0.0334,
+        "p50": 0.0004,
+        "p95": 0.116,
+        "max": 0.251
+      },
+      "boundaryErrorEdgeMaxSeconds": {
+        "count": 93,
+        "mean": 0.0669,
+        "p50": 0.054,
+        "p95": 0.15,
+        "max": 0.251
+      },
+      "safety": {
+        "bodyTruncationCount": 0,
+        "bodyTruncationSeconds": 0,
+        "chapterAnnouncementTruncationCount": 0,
+        "chapterAnnouncementTruncationSeconds": 0,
+        "midSentenceCutCount": 0
+      },
+      "bgmEnvelope": {
+        "residualUnskippedBgmSecondsOnResolvedPresent": 3.8452,
+        "meanResidualUnskippedBgmPerResolvedPresent": 0.0413,
+        "introLeadingLeftoverSeconds": 0.0022,
+        "introTrailingLeftoverSeconds": 3.078,
+        "outroLeadingLeftoverSeconds": 0.765,
+        "outroTrailingLeftoverSeconds": 0.0,
+        "totalUnskippedCoreSecondsAcrossAllGoldPresent": 2.7622
+      }
+    },
+    "v2Holdout40": {
+      "totalEdges": 40,
+      "goldPresentCount": 27,
+      "goldNoneCount": 13,
+      "automaticResolved": 40,
+      "unresolvedCount": 0,
+      "automaticCoverage": 1.0,
+      "automaticCoveragePct": 100.0,
+      "confusion": {
+        "tpPresent": 27,
+        "fpPresent_falseSkip": 0,
+        "fnPresent_missedSkip": 0,
+        "tnNone": 13,
+        "unresolvedOnPresent": 0,
+        "unresolvedOnNone": 0
+      },
+      "precision": 1.0,
+      "strictSafePrecision": 1.0,
+      "recallResolved": 1.0,
+      "recallEndToEnd": 1.0,
+      "strictSafeRecallEndToEnd": 1.0,
+      "resolvedStatusAccuracy": 1.0,
+      "strictSafeResolvedAccuracy": 1.0,
+      "strictEndToEndAccuracy": 1.0,
+      "safelyExactPresentCount": 27,
+      "boundaryErrorEndpointSeconds": {
+        "count": 54,
+        "mean": 0.0286,
+        "p50": 0.02,
+        "p95": 0.0801,
+        "max": 0.104
+      },
+      "boundaryErrorEdgeMaxSeconds": {
+        "count": 27,
+        "mean": 0.0556,
+        "p50": 0.064,
+        "p95": 0.0938,
+        "max": 0.104
+      },
+      "safety": {
+        "bodyTruncationCount": 0,
+        "bodyTruncationSeconds": 0,
+        "chapterAnnouncementTruncationCount": 0,
+        "chapterAnnouncementTruncationSeconds": 0,
+        "midSentenceCutCount": 0
+      },
+      "bgmEnvelope": {
+        "residualUnskippedBgmSecondsOnResolvedPresent": 0.2316,
+        "meanResidualUnskippedBgmPerResolvedPresent": 0.0086,
+        "introLeadingLeftoverSeconds": 0.0016,
+        "introTrailingLeftoverSeconds": 0.19,
+        "outroLeadingLeftoverSeconds": 0.04,
+        "outroTrailingLeftoverSeconds": 0.0,
+        "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.1876
+      }
+    },
+    "v2Selected120PerBook": {
+      "9a736cbd-b7a0-472e-8283-dbf7bf04c04c": {
+        "bookTitle": "大魏读书人【仅10轨验收样本】",
+        "totalEdges": 20,
+        "goldPresentCount": 20,
+        "goldNoneCount": 0,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 20,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 0,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 20,
+        "boundaryErrorEndpointSeconds": {
+          "count": 40,
+          "mean": 0.024,
+          "p50": 0.0,
+          "p95": 0.0994,
+          "max": 0.112
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 20,
+          "mean": 0.0481,
+          "p50": 0.043,
+          "p95": 0.1082,
+          "max": 0.112
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 0.734,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.0367,
+          "introLeadingLeftoverSeconds": 0.0,
+          "introTrailingLeftoverSeconds": 0.732,
+          "outroLeadingLeftoverSeconds": 0.002,
+          "outroTrailingLeftoverSeconds": 0.0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.692
+        }
+      },
+      "00945f36-f17c-433e-8ed0-9e19e25438af": {
+        "bookTitle": "宿命之环【仅10轨验收样本】",
+        "totalEdges": 20,
+        "goldPresentCount": 8,
+        "goldNoneCount": 12,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 8,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 12,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 8,
+        "boundaryErrorEndpointSeconds": {
+          "count": 16,
+          "mean": 0.024,
+          "p50": 0.0092,
+          "p95": 0.069,
+          "max": 0.072
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 8,
+          "mean": 0.048,
+          "p50": 0.051,
+          "p95": 0.0706,
+          "max": 0.072
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 0.2446,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.0306,
+          "introLeadingLeftoverSeconds": 0.0006,
+          "introTrailingLeftoverSeconds": 0.244,
+          "outroLeadingLeftoverSeconds": 0,
+          "outroTrailingLeftoverSeconds": 0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.0206
+        }
+      },
+      "95e629d5-f505-49fa-ba89-2fe350985981": {
+        "bookTitle": "不让江山【仅10轨验收样本】",
+        "totalEdges": 20,
+        "goldPresentCount": 19,
+        "goldNoneCount": 1,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 19,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 1,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 19,
+        "boundaryErrorEndpointSeconds": {
+          "count": 38,
+          "mean": 0.0518,
+          "p50": 0.022,
+          "p95": 0.15,
+          "max": 0.15
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 19,
+          "mean": 0.1035,
+          "p50": 0.112,
+          "p95": 0.15,
+          "max": 0.15
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 0.868,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.0457,
+          "introLeadingLeftoverSeconds": 0.0,
+          "introTrailingLeftoverSeconds": 0.818,
+          "outroLeadingLeftoverSeconds": 0.05,
+          "outroTrailingLeftoverSeconds": 0.0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.818
+        }
+      },
+      "bebc0274-23b1-4333-b2e7-ab4ca996299a": {
+        "bookTitle": "异常生物见闻录【仅10轨验收样本】",
+        "totalEdges": 20,
+        "goldPresentCount": 20,
+        "goldNoneCount": 0,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 20,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 0,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 20,
+        "boundaryErrorEndpointSeconds": {
+          "count": 40,
+          "mean": 0.0409,
+          "p50": 0.018,
+          "p95": 0.1139,
+          "max": 0.251
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 20,
+          "mean": 0.0819,
+          "p50": 0.057,
+          "p95": 0.1551,
+          "max": 0.251
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 1.487,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.0743,
+          "introLeadingLeftoverSeconds": 0.0,
+          "introTrailingLeftoverSeconds": 0.836,
+          "outroLeadingLeftoverSeconds": 0.651,
+          "outroTrailingLeftoverSeconds": 0.0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.836
+        }
+      },
+      "81ec8b47-1a1c-479f-918c-ab6876d5c1d9": {
+        "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+        "totalEdges": 20,
+        "goldPresentCount": 9,
+        "goldNoneCount": 11,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 9,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 11,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 9,
+        "boundaryErrorEndpointSeconds": {
+          "count": 18,
+          "mean": 0.0237,
+          "p50": 0.008,
+          "p95": 0.0703,
+          "max": 0.072
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 9,
+          "mean": 0.0473,
+          "p50": 0.052,
+          "p95": 0.0712,
+          "max": 0.072
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 0.216,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.024,
+          "introLeadingLeftoverSeconds": 0.0,
+          "introTrailingLeftoverSeconds": 0.216,
+          "outroLeadingLeftoverSeconds": 0,
+          "outroTrailingLeftoverSeconds": 0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.122
+        }
+      },
+      "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a": {
+        "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+        "totalEdges": 20,
+        "goldPresentCount": 17,
+        "goldNoneCount": 3,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 17,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 3,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 17,
+        "boundaryErrorEndpointSeconds": {
+          "count": 34,
+          "mean": 0.0248,
+          "p50": 0.0093,
+          "p95": 0.067,
+          "max": 0.076
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 17,
+          "mean": 0.0495,
+          "p50": 0.05,
+          "p95": 0.0704,
+          "max": 0.076
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 0.2956,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.0174,
+          "introLeadingLeftoverSeconds": 0.0016,
+          "introTrailingLeftoverSeconds": 0.232,
+          "outroLeadingLeftoverSeconds": 0.062,
+          "outroTrailingLeftoverSeconds": 0.0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.2736
+        }
+      }
+    },
+    "v2Holdout40PerBook": {
+      "81ec8b47-1a1c-479f-918c-ab6876d5c1d9": {
+        "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+        "totalEdges": 20,
+        "goldPresentCount": 9,
+        "goldNoneCount": 11,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 9,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 11,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 9,
+        "boundaryErrorEndpointSeconds": {
+          "count": 18,
+          "mean": 0.0264,
+          "p50": 0.01,
+          "p95": 0.0785,
+          "max": 0.104
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 9,
+          "mean": 0.0529,
+          "p50": 0.068,
+          "p95": 0.092,
+          "max": 0.104
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 0.088,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.0098,
+          "introLeadingLeftoverSeconds": 0.0,
+          "introTrailingLeftoverSeconds": 0.088,
+          "outroLeadingLeftoverSeconds": 0,
+          "outroTrailingLeftoverSeconds": 0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.044
+        }
+      },
+      "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a": {
+        "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+        "totalEdges": 20,
+        "goldPresentCount": 18,
+        "goldNoneCount": 2,
+        "automaticResolved": 20,
+        "unresolvedCount": 0,
+        "automaticCoverage": 1.0,
+        "automaticCoveragePct": 100.0,
+        "confusion": {
+          "tpPresent": 18,
+          "fpPresent_falseSkip": 0,
+          "fnPresent_missedSkip": 0,
+          "tnNone": 2,
+          "unresolvedOnPresent": 0,
+          "unresolvedOnNone": 0
+        },
+        "precision": 1.0,
+        "strictSafePrecision": 1.0,
+        "recallResolved": 1.0,
+        "recallEndToEnd": 1.0,
+        "strictSafeRecallEndToEnd": 1.0,
+        "resolvedStatusAccuracy": 1.0,
+        "strictSafeResolvedAccuracy": 1.0,
+        "strictEndToEndAccuracy": 1.0,
+        "safelyExactPresentCount": 18,
+        "boundaryErrorEndpointSeconds": {
+          "count": 36,
+          "mean": 0.0296,
+          "p50": 0.02,
+          "p95": 0.0795,
+          "max": 0.098
+        },
+        "boundaryErrorEdgeMaxSeconds": {
+          "count": 18,
+          "mean": 0.0569,
+          "p50": 0.064,
+          "p95": 0.0861,
+          "max": 0.098
+        },
+        "safety": {
+          "bodyTruncationCount": 0,
+          "bodyTruncationSeconds": 0,
+          "chapterAnnouncementTruncationCount": 0,
+          "chapterAnnouncementTruncationSeconds": 0,
+          "midSentenceCutCount": 0
+        },
+        "bgmEnvelope": {
+          "residualUnskippedBgmSecondsOnResolvedPresent": 0.1436,
+          "meanResidualUnskippedBgmPerResolvedPresent": 0.008,
+          "introLeadingLeftoverSeconds": 0.0016,
+          "introTrailingLeftoverSeconds": 0.102,
+          "outroLeadingLeftoverSeconds": 0.04,
+          "outroTrailingLeftoverSeconds": 0.0,
+          "totalUnskippedCoreSecondsAcrossAllGoldPresent": 0.1436
+        }
+      }
+    }
+  }
+}

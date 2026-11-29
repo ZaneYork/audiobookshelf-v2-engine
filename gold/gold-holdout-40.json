@@ -1,0 +1,2254 @@
+{
+  "datasetName": "gold-holdout-40",
+  "version": 2,
+  "coordinateSystem": "global-book-seconds",
+  "boundaryToleranceSeconds": 0.35,
+  "provenance": "independent-audio-rms-vad-paraformer-verified-v2",
+  "totalEdges": 40,
+  "edges": [
+    {
+      "unitId": "9749e801ff5598c716636d467dbb02030bb06532438ce283fa331f7807ca388a",
+      "chapterId": "f46b0a53fb0db38cdba06a402d050d8c5ba34b2746f11529a57309e1d596fd74",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 15,
+      "title": "诡秘之主0016-再次上门",
+      "kind": "intro",
+      "chapterStart": 10138.967,
+      "chapterEnd": 10841.35,
+      "chapterDuration": 702.383,
+      "truthStatus": "present",
+      "coreRange": [
+        10138.967,
+        10151.347
+      ],
+      "fullRange": [
+        10138.967,
+        10160.397
+      ],
+      "bodyProtectedZone": [
+        10160.547,
+        10829.207
+      ],
+      "protectedIntervals": [
+        [
+          10160.547,
+          10829.207
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        10160.547,
+        10161.637
+      ],
+      "utteranceSpans": [
+        [
+          10142.467,
+          10151.047
+        ],
+        [
+          10151.647,
+          10152.677
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        12.38
+      ],
+      "fullRangeRel": [
+        0.0,
+        21.43
+      ],
+      "bodyProtectedZoneRel": [
+        21.58,
+        690.24
+      ],
+      "chapterAnnouncementSpanRel": [
+        21.58,
+        22.67
+      ],
+      "utteranceSpansRel": [
+        [
+          3.5,
+          12.08
+        ],
+        [
+          12.68,
+          13.71
+        ]
+      ],
+      "notes": "Studio intro + \"赞美女神\" before 第十六集 at 21.58s"
+    },
+    {
+      "unitId": "9749e801ff5598c716636d467dbb02030bb06532438ce283fa331f7807ca388a",
+      "chapterId": "f46b0a53fb0db38cdba06a402d050d8c5ba34b2746f11529a57309e1d596fd74",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 15,
+      "title": "诡秘之主0016-再次上门",
+      "kind": "outro",
+      "chapterStart": 10138.967,
+      "chapterEnd": 10841.35,
+      "chapterDuration": 702.383,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        10160.547,
+        10829.207
+      ],
+      "protectedIntervals": [
+        [
+          10160.547,
+          10829.207
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        21.58,
+        690.24
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "1f3d45319c2c59d798cf3254061a68288ebc179a85fcb333614b57966933c739",
+      "chapterId": "181078487a6010f12d9ebb920460cc36b001dc576eaa3352df75d4232dd9f6c9",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 35,
+      "title": "诡秘之主0036-终于出手了？",
+      "kind": "intro",
+      "chapterStart": 23607.62,
+      "chapterEnd": 24167.061,
+      "chapterDuration": 559.441,
+      "truthStatus": "present",
+      "coreRange": [
+        23607.62,
+        23628.41
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        23628.56,
+        24154.31
+      ],
+      "protectedIntervals": [
+        [
+          23628.56,
+          24154.31
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        23628.56,
+        23629.84
+      ],
+      "utteranceSpans": [
+        [
+          23611.44,
+          23620.72
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        20.79
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        20.94,
+        546.69
+      ],
+      "chapterAnnouncementSpanRel": [
+        20.94,
+        22.22
+      ],
+      "utteranceSpansRel": [
+        [
+          3.82,
+          13.1
+        ]
+      ],
+      "notes": "Single-sentence studio intro (\"收听由喜马拉雅...诡秘之主会带来好运\") + BGM before 第三十六集 at 20.94s"
+    },
+    {
+      "unitId": "1f3d45319c2c59d798cf3254061a68288ebc179a85fcb333614b57966933c739",
+      "chapterId": "181078487a6010f12d9ebb920460cc36b001dc576eaa3352df75d4232dd9f6c9",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 35,
+      "title": "诡秘之主0036-终于出手了？",
+      "kind": "outro",
+      "chapterStart": 23607.62,
+      "chapterEnd": 24167.061,
+      "chapterDuration": 559.441,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        23628.56,
+        24154.31
+      ],
+      "protectedIntervals": [
+        [
+          23628.56,
+          24154.31
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        20.94,
+        546.69
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "6189f2176b02388eaf24a472dcf5c43be1c82091a9f493f6d7fb8cd92fef0e8c",
+      "chapterId": "18ce64d5aabe1cbc9607b52b13c7a5f2304d16a368c69292b57c7b505ef7373c",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 80,
+      "title": "诡秘之主0081-亵渎石板",
+      "kind": "intro",
+      "chapterStart": 50948.573,
+      "chapterEnd": 51527.844,
+      "chapterDuration": 579.271,
+      "truthStatus": "present",
+      "coreRange": [
+        50948.573,
+        50960.823
+      ],
+      "fullRange": [
+        50948.573,
+        50969.583
+      ],
+      "bodyProtectedZone": [
+        50969.733,
+        51519.093
+      ],
+      "protectedIntervals": [
+        [
+          50969.733,
+          51519.093
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        50969.733,
+        50970.923
+      ],
+      "utteranceSpans": [
+        [
+          50951.943,
+          50960.523
+        ],
+        [
+          50961.123,
+          50962.153
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        12.25
+      ],
+      "fullRangeRel": [
+        0.0,
+        21.01
+      ],
+      "bodyProtectedZoneRel": [
+        21.16,
+        570.52
+      ],
+      "chapterAnnouncementSpanRel": [
+        21.16,
+        22.35
+      ],
+      "utteranceSpansRel": [
+        [
+          3.37,
+          11.95
+        ],
+        [
+          12.55,
+          13.58
+        ]
+      ],
+      "notes": "Studio intro + \"赞美女神\" before 第八十一集 at 21.16s"
+    },
+    {
+      "unitId": "6189f2176b02388eaf24a472dcf5c43be1c82091a9f493f6d7fb8cd92fef0e8c",
+      "chapterId": "18ce64d5aabe1cbc9607b52b13c7a5f2304d16a368c69292b57c7b505ef7373c",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 80,
+      "title": "诡秘之主0081-亵渎石板",
+      "kind": "outro",
+      "chapterStart": 50948.573,
+      "chapterEnd": 51527.844,
+      "chapterDuration": 579.271,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        50969.733,
+        51519.093
+      ],
+      "protectedIntervals": [
+        [
+          50969.733,
+          51519.093
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        21.16,
+        570.52
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "a566d47112ef6509e88a3663eb6425f609e1087492a6aa76e56fc2d6c789fd42",
+      "chapterId": "4ed43879a71d8610c4b1583bb62cdd2a08fc5083c642c30bbf0ff00680587e81",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 130,
+      "title": "诡秘之主0131-赞叹",
+      "kind": "intro",
+      "chapterStart": 80158.167,
+      "chapterEnd": 80693.924,
+      "chapterDuration": 535.757,
+      "truthStatus": "present",
+      "coreRange": [
+        80158.167,
+        80175.307
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        80175.457,
+        80683.567
+      ],
+      "protectedIntervals": [
+        [
+          80175.457,
+          80683.567
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        80175.457,
+        80176.897
+      ],
+      "utteranceSpans": [
+        [
+          80163.037,
+          80171.427
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        17.14
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        17.29,
+        525.4
+      ],
+      "chapterAnnouncementSpanRel": [
+        17.29,
+        18.73
+      ],
+      "utteranceSpansRel": [
+        [
+          4.87,
+          13.26
+        ]
+      ],
+      "notes": "Studio intro + BGM before 第一百三十一集 at 17.29s"
+    },
+    {
+      "unitId": "a566d47112ef6509e88a3663eb6425f609e1087492a6aa76e56fc2d6c789fd42",
+      "chapterId": "4ed43879a71d8610c4b1583bb62cdd2a08fc5083c642c30bbf0ff00680587e81",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 130,
+      "title": "诡秘之主0131-赞叹",
+      "kind": "outro",
+      "chapterStart": 80158.167,
+      "chapterEnd": 80693.924,
+      "chapterDuration": 535.757,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        80175.457,
+        80683.567
+      ],
+      "protectedIntervals": [
+        [
+          80175.457,
+          80683.567
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        17.29,
+        525.4
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "de28df580daf9d3164a198199ab6945f1a52975524160ff6f92c10db989f123e",
+      "chapterId": "7affc2b093cf288c6dbfa4123107832751056fd1d7fe1c9423cda4438c5a1e36",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 180,
+      "title": "诡秘之主0181-失控者（二）",
+      "kind": "intro",
+      "chapterStart": 107285.49,
+      "chapterEnd": 107765.473,
+      "chapterDuration": 479.983,
+      "truthStatus": "present",
+      "coreRange": [
+        107285.49,
+        107297.55
+      ],
+      "fullRange": [
+        107285.49,
+        107304.43
+      ],
+      "bodyProtectedZone": [
+        107304.58,
+        107754.48
+      ],
+      "protectedIntervals": [
+        [
+          107304.58,
+          107754.48
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        107304.58,
+        107305.96
+      ],
+      "utteranceSpans": [
+        [
+          107288.67,
+          107297.25
+        ],
+        [
+          107297.85,
+          107298.88
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        12.06
+      ],
+      "fullRangeRel": [
+        0.0,
+        18.94
+      ],
+      "bodyProtectedZoneRel": [
+        19.09,
+        468.99
+      ],
+      "chapterAnnouncementSpanRel": [
+        19.09,
+        20.47
+      ],
+      "utteranceSpansRel": [
+        [
+          3.18,
+          11.76
+        ],
+        [
+          12.36,
+          13.39
+        ]
+      ],
+      "notes": "Studio intro + \"赞美女神\" before 第一百八十一集 at 19.09s"
+    },
+    {
+      "unitId": "de28df580daf9d3164a198199ab6945f1a52975524160ff6f92c10db989f123e",
+      "chapterId": "7affc2b093cf288c6dbfa4123107832751056fd1d7fe1c9423cda4438c5a1e36",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 180,
+      "title": "诡秘之主0181-失控者（二）",
+      "kind": "outro",
+      "chapterStart": 107285.49,
+      "chapterEnd": 107765.473,
+      "chapterDuration": 479.983,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        107304.58,
+        107754.48
+      ],
+      "protectedIntervals": [
+        [
+          107304.58,
+          107754.48
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        19.09,
+        468.99
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "a22f7802b5077b7558e65b0cb46d5edd1a8da62a112d71cec837b6307eee4f2a",
+      "chapterId": "0001f9b9b02889b57b1655ba7798b1e0ff5131f31daae197d229f511a8a71e93",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 225,
+      "title": "诡秘之主1882-迫切感",
+      "kind": "intro",
+      "chapterStart": 131279.892,
+      "chapterEnd": 131848.25,
+      "chapterDuration": 568.358,
+      "truthStatus": "present",
+      "coreRange": [
+        131279.892,
+        131300.292
+      ],
+      "fullRange": [
+        131279.892,
+        131318.442
+      ],
+      "bodyProtectedZone": [
+        131318.592,
+        131832.872
+      ],
+      "protectedIntervals": [
+        [
+          131318.592,
+          131832.872
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        131318.592,
+        131320.772
+      ],
+      "utteranceSpans": [
+        [
+          131286.752,
+          131298.912
+        ],
+        [
+          131301.592,
+          131309.162
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        20.4
+      ],
+      "fullRangeRel": [
+        0.0,
+        38.55
+      ],
+      "bodyProtectedZoneRel": [
+        38.7,
+        552.98
+      ],
+      "chapterAnnouncementSpanRel": [
+        38.7,
+        40.88
+      ],
+      "utteranceSpansRel": [
+        [
+          6.86,
+          19.02
+        ],
+        [
+          21.7,
+          29.27
+        ]
+      ],
+      "notes": "Studio intro + character line (\"不我不是天使...祝你好梦\") before 第一千八百八十二集 at 38.70s"
+    },
+    {
+      "unitId": "a22f7802b5077b7558e65b0cb46d5edd1a8da62a112d71cec837b6307eee4f2a",
+      "chapterId": "0001f9b9b02889b57b1655ba7798b1e0ff5131f31daae197d229f511a8a71e93",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 225,
+      "title": "诡秘之主1882-迫切感",
+      "kind": "outro",
+      "chapterStart": 131279.892,
+      "chapterEnd": 131848.25,
+      "chapterDuration": 568.358,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        131318.592,
+        131832.872
+      ],
+      "protectedIntervals": [
+        [
+          131318.592,
+          131832.872
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        38.7,
+        552.98
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "affa47a47684bb8bda57d76296210e3b52a49d79ca26bbdc2ed5483157b56ab6",
+      "chapterId": "31d4cb0803ff7c4c7e4f875269d6a29f265229d318dab124541d00343e9d2770",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 270,
+      "title": "诡秘之主1927-使者",
+      "kind": "intro",
+      "chapterStart": 154578.711,
+      "chapterEnd": 155056,
+      "chapterDuration": 477.289,
+      "truthStatus": "present",
+      "coreRange": [
+        154578.711,
+        154591.711
+      ],
+      "fullRange": [
+        154578.711,
+        154598.641
+      ],
+      "bodyProtectedZone": [
+        154598.791,
+        155044.011
+      ],
+      "protectedIntervals": [
+        [
+          154598.791,
+          155044.011
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        154598.791,
+        154600.651
+      ],
+      "utteranceSpans": [
+        [
+          154582.371,
+          154591.431
+        ],
+        [
+          154591.971,
+          154594.151
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        13.0
+      ],
+      "fullRangeRel": [
+        0.0,
+        19.93
+      ],
+      "bodyProtectedZoneRel": [
+        20.08,
+        465.3
+      ],
+      "chapterAnnouncementSpanRel": [
+        20.08,
+        21.94
+      ],
+      "utteranceSpansRel": [
+        [
+          3.66,
+          12.72
+        ],
+        [
+          13.26,
+          15.44
+        ]
+      ],
+      "notes": "Studio intro + character line (\"强力就是喜欢的理由\") before 第一千九百二十七集 at 20.08s"
+    },
+    {
+      "unitId": "affa47a47684bb8bda57d76296210e3b52a49d79ca26bbdc2ed5483157b56ab6",
+      "chapterId": "31d4cb0803ff7c4c7e4f875269d6a29f265229d318dab124541d00343e9d2770",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 270,
+      "title": "诡秘之主1927-使者",
+      "kind": "outro",
+      "chapterStart": 154578.711,
+      "chapterEnd": 155056,
+      "chapterDuration": 477.289,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        154598.791,
+        155044.011
+      ],
+      "protectedIntervals": [
+        [
+          154598.791,
+          155044.011
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        20.08,
+        465.3
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "8d2a1be1662893bb509000a9128bcb2d6f3fd2b46a45501fdf783ca3ee301904",
+      "chapterId": "c3c8a2445fea5801cedb5bf558e8fd91502bdb14493338c5952b377d99a92e75",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 315,
+      "title": "诡秘之主1972-梦中",
+      "kind": "intro",
+      "chapterStart": 178083.823,
+      "chapterEnd": 178571.886,
+      "chapterDuration": 488.063,
+      "truthStatus": "present",
+      "coreRange": [
+        178083.823,
+        178103.973
+      ],
+      "fullRange": [
+        178083.823,
+        178122.053
+      ],
+      "bodyProtectedZone": [
+        178122.203,
+        178553.463
+      ],
+      "protectedIntervals": [
+        [
+          178122.203,
+          178553.463
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        178122.203,
+        178124.133
+      ],
+      "utteranceSpans": [
+        [
+          178090.523,
+          178102.683
+        ],
+        [
+          178105.283,
+          178113.083
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        20.15
+      ],
+      "fullRangeRel": [
+        0.0,
+        38.23
+      ],
+      "bodyProtectedZoneRel": [
+        38.38,
+        469.64
+      ],
+      "chapterAnnouncementSpanRel": [
+        38.38,
+        40.31
+      ],
+      "utteranceSpansRel": [
+        [
+          6.7,
+          18.86
+        ],
+        [
+          21.46,
+          29.26
+        ]
+      ],
+      "notes": "Studio intro + character line (\"不我不是天使...祝你好梦\") before 第一千九百七十二集 at 38.38s"
+    },
+    {
+      "unitId": "8d2a1be1662893bb509000a9128bcb2d6f3fd2b46a45501fdf783ca3ee301904",
+      "chapterId": "c3c8a2445fea5801cedb5bf558e8fd91502bdb14493338c5952b377d99a92e75",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 315,
+      "title": "诡秘之主1972-梦中",
+      "kind": "outro",
+      "chapterStart": 178083.823,
+      "chapterEnd": 178571.886,
+      "chapterDuration": 488.063,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        178122.203,
+        178553.463
+      ],
+      "protectedIntervals": [
+        [
+          178122.203,
+          178553.463
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        38.38,
+        469.64
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "319b207360923be89c2be57b61875393b430a1d9ddbae0f34f1ce9fcd31dd012",
+      "chapterId": "9dde8ad677395bfb91ff74b3e4e8379170e2d79033e769ebb2673dc873a93809",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 390,
+      "title": "诡秘之主2047-去面对",
+      "kind": "intro",
+      "chapterStart": 216112.68,
+      "chapterEnd": 216651.038,
+      "chapterDuration": 538.358,
+      "truthStatus": "present",
+      "coreRange": [
+        216112.68,
+        216136.0
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        216136.15,
+        216631.76
+      ],
+      "protectedIntervals": [
+        [
+          216136.15,
+          216631.76
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        216136.15,
+        216138.07
+      ],
+      "utteranceSpans": [
+        [
+          216115.45,
+          216128.66
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        23.32
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        23.47,
+        519.08
+      ],
+      "chapterAnnouncementSpanRel": [
+        23.47,
+        25.39
+      ],
+      "utteranceSpansRel": [
+        [
+          2.77,
+          15.98
+        ]
+      ],
+      "notes": "Single-sentence character+studio intro (\"弗兰克不要让蘑菇说话更不要试图让他们复述由喜马拉雅...诡秘之主\") before 第两千零四十七集 at 23.47s"
+    },
+    {
+      "unitId": "319b207360923be89c2be57b61875393b430a1d9ddbae0f34f1ce9fcd31dd012",
+      "chapterId": "9dde8ad677395bfb91ff74b3e4e8379170e2d79033e769ebb2673dc873a93809",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 390,
+      "title": "诡秘之主2047-去面对",
+      "kind": "outro",
+      "chapterStart": 216112.68,
+      "chapterEnd": 216651.038,
+      "chapterDuration": 538.358,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        216136.15,
+        216631.76
+      ],
+      "protectedIntervals": [
+        [
+          216136.15,
+          216631.76
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        23.47,
+        519.08
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "No spoken studio outro (ends on story narrative + brief dramatic scene music fade)."
+    },
+    {
+      "unitId": "60729f16e01b0ecd293b8548ffa96d2b79adb519518823dcaa7d9d334e75ca3c",
+      "chapterId": "46285323e800a0bf0d077879bbc8259c55c93111766926dd4a4e79d36141436e",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 396,
+      "title": "诡秘之主0000-世界观主题音乐《神战遗迹》",
+      "kind": "intro",
+      "chapterStart": 219608.019,
+      "chapterEnd": 219718.803,
+      "chapterDuration": 110.784,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        219608.019,
+        219718.803
+      ],
+      "protectedIntervals": [
+        [
+          219608.019,
+          219718.803
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        0.0,
+        110.784
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "Bonus theme music track (pure instrumental, no studio intro/outro): entire track is content."
+    },
+    {
+      "unitId": "60729f16e01b0ecd293b8548ffa96d2b79adb519518823dcaa7d9d334e75ca3c",
+      "chapterId": "46285323e800a0bf0d077879bbc8259c55c93111766926dd4a4e79d36141436e",
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "bookTitle": "诡秘之主【原始完整M4B首尾两卷】",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterIndex": 396,
+      "title": "诡秘之主0000-世界观主题音乐《神战遗迹》",
+      "kind": "outro",
+      "chapterStart": 219608.019,
+      "chapterEnd": 219718.803,
+      "chapterDuration": 110.784,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        219608.019,
+        219718.803
+      ],
+      "protectedIntervals": [
+        [
+          219608.019,
+          219718.803
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        0.0,
+        110.784
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "Bonus theme music track (pure instrumental, no studio intro/outro): entire track is content."
+    },
+    {
+      "unitId": "4a980c3798d09e2872c55da73cf0a00047bb4865449006f9bee5e8c2cdc2e1ff",
+      "chapterId": "4df333fdd6740270f5d711a86b17b434859f0ac29494378e592d48662bb4e8e8",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 25,
+      "title": "第0024集 见鬼的醉汉",
+      "kind": "intro",
+      "chapterStart": 19751.771,
+      "chapterEnd": 20386.279,
+      "chapterDuration": 634.508,
+      "truthStatus": "present",
+      "coreRange": [
+        19751.771,
+        19772.111
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        19772.261,
+        20368.161
+      ],
+      "protectedIntervals": [
+        [
+          19772.261,
+          20368.161
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        19772.261,
+        19773.611
+      ],
+      "utteranceSpans": [
+        [
+          19751.771,
+          19767.571
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        20.34
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        20.49,
+        616.39
+      ],
+      "chapterAnnouncementSpanRel": [
+        20.49,
+        21.84
+      ],
+      "utteranceSpansRel": [
+        [
+          0.0,
+          15.8
+        ]
+      ],
+      "notes": "M4B drifted studio intro (started -1.81s in Ep 23 tail) + BGM [0..20.34s] before \"第二十四集\" at 20.49s."
+    },
+    {
+      "unitId": "4a980c3798d09e2872c55da73cf0a00047bb4865449006f9bee5e8c2cdc2e1ff",
+      "chapterId": "4df333fdd6740270f5d711a86b17b434859f0ac29494378e592d48662bb4e8e8",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 25,
+      "title": "第0024集 见鬼的醉汉",
+      "kind": "outro",
+      "chapterStart": 19751.771,
+      "chapterEnd": 20386.279,
+      "chapterDuration": 634.508,
+      "truthStatus": "present",
+      "coreRange": [
+        20371.581,
+        20386.279
+      ],
+      "fullRange": [
+        20370.171,
+        20386.279
+      ],
+      "bodyProtectedZone": [
+        19772.261,
+        20368.161
+      ],
+      "protectedIntervals": [
+        [
+          19772.261,
+          20368.161
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          20371.731,
+          20378.131
+        ],
+        [
+          20384.401,
+          20386.279
+        ]
+      ],
+      "coreRangeRel": [
+        619.81,
+        634.508
+      ],
+      "fullRangeRel": [
+        618.4,
+        634.508
+      ],
+      "bodyProtectedZoneRel": [
+        20.49,
+        616.39
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          619.96,
+          626.36
+        ],
+        [
+          632.63,
+          634.508
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + M4B drifted start of Ep 25 studio intro [632.63..634.508s] coalescing seamlessly with Ep 25 intro at 20386.279s."
+    },
+    {
+      "unitId": "3d07bf9c0c2bb0a0c3761515aa2e843009d6eaaa67297306e2a11cb0df7b7202",
+      "chapterId": "d1f958ab5c4da5c609787502221759af54f0a1b81e8ecabf19fa6963ddf4cebc",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 26,
+      "title": "第0025集 谁在操控我",
+      "kind": "intro",
+      "chapterStart": 20386.279,
+      "chapterEnd": 21504.877,
+      "chapterDuration": 1118.598,
+      "truthStatus": "present",
+      "coreRange": [
+        20386.279,
+        20406.559
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        20406.709,
+        21485.049
+      ],
+      "protectedIntervals": [
+        [
+          20406.709,
+          21485.049
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        20406.709,
+        20408.019
+      ],
+      "utteranceSpans": [
+        [
+          20386.279,
+          20402.069
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        20.28
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        20.43,
+        1098.77
+      ],
+      "chapterAnnouncementSpanRel": [
+        20.43,
+        21.74
+      ],
+      "utteranceSpansRel": [
+        [
+          0.0,
+          15.79
+        ]
+      ],
+      "notes": "Continuation of Ep 25 studio intro across 20386.279s [0..20.28s] before \"第二十五集\" at 20.43s."
+    },
+    {
+      "unitId": "3d07bf9c0c2bb0a0c3761515aa2e843009d6eaaa67297306e2a11cb0df7b7202",
+      "chapterId": "d1f958ab5c4da5c609787502221759af54f0a1b81e8ecabf19fa6963ddf4cebc",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 26,
+      "title": "第0025集 谁在操控我",
+      "kind": "outro",
+      "chapterStart": 20386.279,
+      "chapterEnd": 21504.877,
+      "chapterDuration": 1118.598,
+      "truthStatus": "present",
+      "coreRange": [
+        21490.109,
+        21504.877
+      ],
+      "fullRange": [
+        21488.679,
+        21504.877
+      ],
+      "bodyProtectedZone": [
+        20406.709,
+        21485.049
+      ],
+      "protectedIntervals": [
+        [
+          20406.709,
+          21485.049
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          21490.259,
+          21496.639
+        ],
+        [
+          21502.839,
+          21504.877
+        ]
+      ],
+      "coreRangeRel": [
+        1103.83,
+        1118.598
+      ],
+      "fullRangeRel": [
+        1102.4,
+        1118.598
+      ],
+      "bodyProtectedZoneRel": [
+        20.43,
+        1098.77
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          1103.98,
+          1110.36
+        ],
+        [
+          1116.56,
+          1118.598
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + M4B drifted start of Ep 26 studio intro [1116.56..1118.598s] split at chapter.end."
+    },
+    {
+      "unitId": "5e677f3e9b17571be8c889ed1f3bd71e9d0c44e50a078094e8c85213690a1bcb",
+      "chapterId": "dfcef0a2ba213c320908e9a89666d44ddf0d34d78c6f3ee2e68482c2e0785899",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 75,
+      "title": "第0074集 女孩怎么了",
+      "kind": "intro",
+      "chapterStart": 60184.308,
+      "chapterEnd": 60927.393,
+      "chapterDuration": 743.085,
+      "truthStatus": "present",
+      "coreRange": [
+        60184.308,
+        60196.358
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        60196.508,
+        60900.178
+      ],
+      "protectedIntervals": [
+        [
+          60196.508,
+          60900.178
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        60196.508,
+        60198.048
+      ],
+      "utteranceSpans": [
+        [
+          60184.308,
+          60192.158
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        12.05
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        12.2,
+        715.87
+      ],
+      "chapterAnnouncementSpanRel": [
+        12.2,
+        13.74
+      ],
+      "utteranceSpansRel": [
+        [
+          0.0,
+          7.85
+        ]
+      ],
+      "notes": "M4B drifted studio intro (\"作者纯洁滴小龙...欢迎订阅\") + BGM [0..12.05s] before \"第七十四集\" at 12.20s."
+    },
+    {
+      "unitId": "5e677f3e9b17571be8c889ed1f3bd71e9d0c44e50a078094e8c85213690a1bcb",
+      "chapterId": "dfcef0a2ba213c320908e9a89666d44ddf0d34d78c6f3ee2e68482c2e0785899",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 75,
+      "title": "第0074集 女孩怎么了",
+      "kind": "outro",
+      "chapterStart": 60184.308,
+      "chapterEnd": 60927.393,
+      "chapterDuration": 743.085,
+      "truthStatus": "present",
+      "coreRange": [
+        60904.628,
+        60927.393
+      ],
+      "fullRange": [
+        60903.208,
+        60927.393
+      ],
+      "bodyProtectedZone": [
+        60196.508,
+        60900.178
+      ],
+      "protectedIntervals": [
+        [
+          60196.508,
+          60900.178
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          60904.778,
+          60911.188
+        ],
+        [
+          60917.358,
+          60927.393
+        ]
+      ],
+      "coreRangeRel": [
+        720.32,
+        743.085
+      ],
+      "fullRangeRel": [
+        718.9,
+        743.085
+      ],
+      "bodyProtectedZoneRel": [
+        12.2,
+        715.87
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          720.47,
+          726.88
+        ],
+        [
+          733.05,
+          743.085
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + M4B drifted start of Ep 75 studio intro [733.05..743.085s] split at chapter.end."
+    },
+    {
+      "unitId": "a529f9273d87fd8d4e44b33bd28ef41caf7bed4b32b27895b3a61afeeae71556",
+      "chapterId": "3fea7ac970845dd07391a274153667445a8b229ed559fa2dbb327bee591f8801",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 125,
+      "title": "第0124集 不属于活人的杀戮",
+      "kind": "intro",
+      "chapterStart": 97219.898,
+      "chapterEnd": 98090.228,
+      "chapterDuration": 870.33,
+      "truthStatus": "present",
+      "coreRange": [
+        97219.898,
+        97224.078
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        97224.228,
+        98055.328
+      ],
+      "protectedIntervals": [
+        [
+          97224.228,
+          98055.328
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        97224.228,
+        97225.798
+      ],
+      "utteranceSpans": [],
+      "coreRangeRel": [
+        0.0,
+        4.18
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        4.33,
+        835.43
+      ],
+      "chapterAnnouncementSpanRel": [
+        4.33,
+        5.9
+      ],
+      "utteranceSpansRel": [],
+      "notes": "M4B studio intro speech ended at -0.36s in Ep 123 tail, leaving trailing studio intro BGM [0..4.18s] before \"第一百二十四集\" at 4.33s."
+    },
+    {
+      "unitId": "a529f9273d87fd8d4e44b33bd28ef41caf7bed4b32b27895b3a61afeeae71556",
+      "chapterId": "3fea7ac970845dd07391a274153667445a8b229ed559fa2dbb327bee591f8801",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 125,
+      "title": "第0124集 不属于活人的杀戮",
+      "kind": "outro",
+      "chapterStart": 97219.898,
+      "chapterEnd": 98090.228,
+      "chapterDuration": 870.33,
+      "truthStatus": "present",
+      "coreRange": [
+        98059.428,
+        98090.228
+      ],
+      "fullRange": [
+        98057.998,
+        98090.228
+      ],
+      "bodyProtectedZone": [
+        97224.228,
+        98055.328
+      ],
+      "protectedIntervals": [
+        [
+          97224.228,
+          98055.328
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          98059.578,
+          98065.988
+        ],
+        [
+          98072.128,
+          98089.708
+        ]
+      ],
+      "coreRangeRel": [
+        839.53,
+        870.33
+      ],
+      "fullRangeRel": [
+        838.1,
+        870.33
+      ],
+      "bodyProtectedZoneRel": [
+        4.33,
+        835.43
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          839.68,
+          846.09
+        ],
+        [
+          852.23,
+          869.81
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + Ep 125 studio intro [852.23..869.81s] + BGM to chapter.end (870.330s)."
+    },
+    {
+      "unitId": "645b6552f39a411746ce8ab675dc278dd0cc9993df3646fcc1dd686b194024fa",
+      "chapterId": "c7d44ecf35367f98d68718ebd6b06de84f9784ff1d6fddd8135fd2f9bf9b3404",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 175,
+      "title": "第0174集 体贴的老板",
+      "kind": "intro",
+      "chapterStart": 136920.962,
+      "chapterEnd": 137525.842,
+      "chapterDuration": 604.88,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        136920.962,
+        137482.562
+      ],
+      "protectedIntervals": [
+        [
+          136920.962,
+          137482.562
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        0.0,
+        561.6
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [],
+      "notes": "M4B marker drifted +4.3s late: \"第一百七十四集\" was at -4.34s in Ep 173 tail and story sentence [-0.66..3.61s] spans 0.00s."
+    },
+    {
+      "unitId": "645b6552f39a411746ce8ab675dc278dd0cc9993df3646fcc1dd686b194024fa",
+      "chapterId": "c7d44ecf35367f98d68718ebd6b06de84f9784ff1d6fddd8135fd2f9bf9b3404",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 175,
+      "title": "第0174集 体贴的老板",
+      "kind": "outro",
+      "chapterStart": 136920.962,
+      "chapterEnd": 137525.842,
+      "chapterDuration": 604.88,
+      "truthStatus": "present",
+      "coreRange": [
+        137486.952,
+        137521.642
+      ],
+      "fullRange": [
+        137485.562,
+        137521.642
+      ],
+      "bodyProtectedZone": [
+        136920.962,
+        137482.562
+      ],
+      "protectedIntervals": [
+        [
+          136920.962,
+          137482.562
+        ],
+        [
+          137521.792,
+          137525.842
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        137521.792,
+        137523.562
+      ],
+      "utteranceSpans": [
+        [
+          137487.102,
+          137493.502
+        ],
+        [
+          137499.652,
+          137517.262
+        ]
+      ],
+      "coreRangeRel": [
+        565.99,
+        600.68
+      ],
+      "fullRangeRel": [
+        564.6,
+        600.68
+      ],
+      "bodyProtectedZoneRel": [
+        0.0,
+        561.6
+      ],
+      "chapterAnnouncementSpanRel": [
+        600.83,
+        602.6
+      ],
+      "utteranceSpansRel": [
+        [
+          566.14,
+          572.54
+        ],
+        [
+          578.69,
+          596.3
+        ]
+      ],
+      "notes": "CRITICAL M4B LATE-MARKER CASE: Ep 174 outro + Ep 175 studio intro run [566.14..596.30s], then Ep 175 chapter announcement \"第一百七十五集\" [600.83..602.60s] and story [604.06..604.880s] start BEFORE chapter.end! Must stop at ~600.68s and NEVER truncate [600.83..604.880s]."
+    },
+    {
+      "unitId": "9ec1360684ee114b8d00b08b322f79489fff7fa5c1142b255908182ed11d550d",
+      "chapterId": "7c1ab95d25e3aeb7e2bea211db10b60d2136f055d64e646614966d86dec4494e",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 220,
+      "title": "第1419集 老带报告",
+      "kind": "intro",
+      "chapterStart": 170784.706374,
+      "chapterEnd": 171423.766374,
+      "chapterDuration": 639.06,
+      "truthStatus": "present",
+      "coreRange": [
+        170784.706,
+        170806.236
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        170806.386,
+        171405.376
+      ],
+      "protectedIntervals": [
+        [
+          170806.386,
+          171405.376
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        170806.386,
+        170808.686
+      ],
+      "utteranceSpans": [
+        [
+          170784.706,
+          170801.246
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        21.53
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        21.68,
+        620.67
+      ],
+      "chapterAnnouncementSpanRel": [
+        21.68,
+        23.98
+      ],
+      "utteranceSpansRel": [
+        [
+          0.0,
+          16.54
+        ]
+      ],
+      "notes": "M4B drifted studio intro (started -1.04s) + BGM [0..21.53s] before \"第一千四百一十九集\" at 21.68s."
+    },
+    {
+      "unitId": "9ec1360684ee114b8d00b08b322f79489fff7fa5c1142b255908182ed11d550d",
+      "chapterId": "7c1ab95d25e3aeb7e2bea211db10b60d2136f055d64e646614966d86dec4494e",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 220,
+      "title": "第1419集 老带报告",
+      "kind": "outro",
+      "chapterStart": 170784.706374,
+      "chapterEnd": 171423.766374,
+      "chapterDuration": 639.06,
+      "truthStatus": "present",
+      "coreRange": [
+        171409.956,
+        171423.766
+      ],
+      "fullRange": [
+        171408.506,
+        171423.766
+      ],
+      "bodyProtectedZone": [
+        170806.386,
+        171405.376
+      ],
+      "protectedIntervals": [
+        [
+          170806.386,
+          171405.376
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          171410.106,
+          171416.516
+        ],
+        [
+          171422.656,
+          171423.766
+        ]
+      ],
+      "coreRangeRel": [
+        625.25,
+        639.06
+      ],
+      "fullRangeRel": [
+        623.8,
+        639.06
+      ],
+      "bodyProtectedZoneRel": [
+        21.68,
+        620.67
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          625.4,
+          631.81
+        ],
+        [
+          637.95,
+          639.06
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + M4B drifted start of Ep 1420 studio intro [637.95..639.060s] coalescing seamlessly with idx 221 intro at 171423.766s."
+    },
+    {
+      "unitId": "5ee925cede5390131f18e5a44c43db65140943a188237bffcdeeafde543f42f2",
+      "chapterId": "bac369f77ef1c3651262f63d75efac617f1bc490ece60f99d2e46df1e0e2c7df",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 221,
+      "title": "第1420集 窥见",
+      "kind": "intro",
+      "chapterStart": 171423.766374,
+      "chapterEnd": 171955.689374,
+      "chapterDuration": 531.923,
+      "truthStatus": "present",
+      "coreRange": [
+        171423.766,
+        171444.946
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        171445.096,
+        171936.006
+      ],
+      "protectedIntervals": [
+        [
+          171445.096,
+          171936.006
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        171445.096,
+        171446.986
+      ],
+      "utteranceSpans": [
+        [
+          171423.766,
+          171440.296
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        21.18
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        21.33,
+        512.24
+      ],
+      "chapterAnnouncementSpanRel": [
+        21.33,
+        23.22
+      ],
+      "utteranceSpansRel": [
+        [
+          0.0,
+          16.53
+        ]
+      ],
+      "notes": "Continuation of Ep 1420 studio intro across 171423.766s [0..21.18s] before \"一千四百二十集\" at 21.33s."
+    },
+    {
+      "unitId": "5ee925cede5390131f18e5a44c43db65140943a188237bffcdeeafde543f42f2",
+      "chapterId": "bac369f77ef1c3651262f63d75efac617f1bc490ece60f99d2e46df1e0e2c7df",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 221,
+      "title": "第1420集 窥见",
+      "kind": "outro",
+      "chapterStart": 171423.766374,
+      "chapterEnd": 171955.689374,
+      "chapterDuration": 531.923,
+      "truthStatus": "present",
+      "coreRange": [
+        171941.696,
+        171955.689
+      ],
+      "fullRange": [
+        171940.266,
+        171955.689
+      ],
+      "bodyProtectedZone": [
+        171445.096,
+        171936.006
+      ],
+      "protectedIntervals": [
+        [
+          171445.096,
+          171936.006
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          171941.846,
+          171948.246
+        ],
+        [
+          171954.326,
+          171955.689
+        ]
+      ],
+      "coreRangeRel": [
+        517.93,
+        531.923
+      ],
+      "fullRangeRel": [
+        516.5,
+        531.923
+      ],
+      "bodyProtectedZoneRel": [
+        21.33,
+        512.24
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          518.08,
+          524.48
+        ],
+        [
+          530.56,
+          531.923
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + M4B drifted start of Ep 1421 studio intro [530.56..531.923s] split at chapter.end."
+    },
+    {
+      "unitId": "a7e1c24a58eca6993eb12816a055deb0ae4c05afede21ddd7a6a6253c56d8a87",
+      "chapterId": "93aeec60effb434b0b921ab26f8f5d524df7ec14e6638b5d545806983731a490",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 262,
+      "title": "第1461集 被发现了吗",
+      "kind": "intro",
+      "chapterStart": 198970.853374,
+      "chapterEnd": 199638.380374,
+      "chapterDuration": 667.527,
+      "truthStatus": "present",
+      "coreRange": [
+        198970.853,
+        198985.343
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        198985.493,
+        199612.983
+      ],
+      "protectedIntervals": [
+        [
+          198985.493,
+          199612.983
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        198985.493,
+        198987.573
+      ],
+      "utteranceSpans": [
+        [
+          198970.853,
+          198980.753
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        14.49
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        14.64,
+        642.13
+      ],
+      "chapterAnnouncementSpanRel": [
+        14.64,
+        16.72
+      ],
+      "utteranceSpansRel": [
+        [
+          0.0,
+          9.9
+        ]
+      ],
+      "notes": "M4B drifted studio intro (\"...深夜书屋 作者...欢迎订阅\") + BGM [0..14.49s] before \"第一千四百六十一集\" at 14.64s."
+    },
+    {
+      "unitId": "a7e1c24a58eca6993eb12816a055deb0ae4c05afede21ddd7a6a6253c56d8a87",
+      "chapterId": "93aeec60effb434b0b921ab26f8f5d524df7ec14e6638b5d545806983731a490",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 262,
+      "title": "第1461集 被发现了吗",
+      "kind": "outro",
+      "chapterStart": 198970.853374,
+      "chapterEnd": 199638.380374,
+      "chapterDuration": 667.527,
+      "truthStatus": "present",
+      "coreRange": [
+        199617.823,
+        199638.38
+      ],
+      "fullRange": [
+        199616.353,
+        199638.38
+      ],
+      "bodyProtectedZone": [
+        198985.493,
+        199612.983
+      ],
+      "protectedIntervals": [
+        [
+          198985.493,
+          199612.983
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          199617.973,
+          199624.373
+        ],
+        [
+          199630.453,
+          199638.38
+        ]
+      ],
+      "coreRangeRel": [
+        646.97,
+        667.527
+      ],
+      "fullRangeRel": [
+        645.5,
+        667.527
+      ],
+      "bodyProtectedZoneRel": [
+        14.64,
+        642.13
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          647.12,
+          653.52
+        ],
+        [
+          659.6,
+          667.527
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + M4B drifted start of Ep 1462 studio intro [659.60..667.527s] split at chapter.end."
+    },
+    {
+      "unitId": "fc34f328f2e9bf94284cd8f646d7b2aba82de3529a97288d4601f93edfac4158",
+      "chapterId": "0d146703de04821932e90caf3a679104107ca2de1c471c5ffb8c101aa6f35856",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 304,
+      "title": "第1503集 三选一",
+      "kind": "intro",
+      "chapterStart": 224667.305374,
+      "chapterEnd": 225318.811374,
+      "chapterDuration": 651.506,
+      "truthStatus": "present",
+      "coreRange": [
+        224667.305,
+        224675.555
+      ],
+      "fullRange": null,
+      "bodyProtectedZone": [
+        224675.705,
+        225286.055
+      ],
+      "protectedIntervals": [
+        [
+          224675.705,
+          225286.055
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        224675.705,
+        224677.755
+      ],
+      "utteranceSpans": [
+        [
+          224667.305,
+          224670.305
+        ]
+      ],
+      "coreRangeRel": [
+        0.0,
+        8.25
+      ],
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        8.4,
+        618.75
+      ],
+      "chapterAnnouncementSpanRel": [
+        8.4,
+        10.45
+      ],
+      "utteranceSpansRel": [
+        [
+          0.0,
+          3.0
+        ]
+      ],
+      "notes": "M4B drifted studio intro (\"后期制作梵兮 欢迎订阅\") + BGM [0..8.25s] before \"第一千五百零三集\" at 8.40s."
+    },
+    {
+      "unitId": "fc34f328f2e9bf94284cd8f646d7b2aba82de3529a97288d4601f93edfac4158",
+      "chapterId": "0d146703de04821932e90caf3a679104107ca2de1c471c5ffb8c101aa6f35856",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 304,
+      "title": "第1503集 三选一",
+      "kind": "outro",
+      "chapterStart": 224667.305374,
+      "chapterEnd": 225318.811374,
+      "chapterDuration": 651.506,
+      "truthStatus": "present",
+      "coreRange": [
+        225291.435,
+        225318.811
+      ],
+      "fullRange": [
+        225290.005,
+        225318.811
+      ],
+      "bodyProtectedZone": [
+        224675.705,
+        225286.055
+      ],
+      "protectedIntervals": [
+        [
+          224675.705,
+          225286.055
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          225291.585,
+          225297.995
+        ],
+        [
+          225303.975,
+          225318.811
+        ]
+      ],
+      "coreRangeRel": [
+        624.13,
+        651.506
+      ],
+      "fullRangeRel": [
+        622.7,
+        651.506
+      ],
+      "bodyProtectedZoneRel": [
+        8.4,
+        618.75
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          624.28,
+          630.69
+        ],
+        [
+          636.67,
+          651.506
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + M4B drifted Ep 1504 studio intro [636.67..651.506s] split at chapter.end."
+    },
+    {
+      "unitId": "529e12e81e8e8528fb25c43998a3a2d2a169aee97eaa5b132dae490bebcab2bd",
+      "chapterId": "aec0fc24356625f4ae02a12f7a6cf00eaa0a167bfe777130191e6a16ae2b5096",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 345,
+      "title": "第1544集 一溃千里",
+      "kind": "intro",
+      "chapterStart": 250505.268374,
+      "chapterEnd": 250910.874374,
+      "chapterDuration": 405.606,
+      "truthStatus": "none",
+      "coreRange": null,
+      "fullRange": null,
+      "bodyProtectedZone": [
+        250506.308,
+        250870.248
+      ],
+      "protectedIntervals": [
+        [
+          250506.308,
+          250870.248
+        ]
+      ],
+      "chapterAnnouncementSpan": [
+        250506.308,
+        250508.518
+      ],
+      "utteranceSpans": [],
+      "coreRangeRel": null,
+      "fullRangeRel": null,
+      "bodyProtectedZoneRel": [
+        1.04,
+        364.98
+      ],
+      "chapterAnnouncementSpanRel": [
+        1.04,
+        3.25
+      ],
+      "utteranceSpansRel": [],
+      "notes": "M4B studio intro + BGM faded out to -58..-90 dB silence BEFORE 0.00s (in Ep 1543 tail); \"第一千五百四十四集\" begins at 1.04s."
+    },
+    {
+      "unitId": "529e12e81e8e8528fb25c43998a3a2d2a169aee97eaa5b132dae490bebcab2bd",
+      "chapterId": "aec0fc24356625f4ae02a12f7a6cf00eaa0a167bfe777130191e6a16ae2b5096",
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "bookTitle": "深夜书屋【原始完整M4B首尾两卷】",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterIndex": 345,
+      "title": "第1544集 一溃千里",
+      "kind": "outro",
+      "chapterStart": 250505.268374,
+      "chapterEnd": 250910.874374,
+      "chapterDuration": 405.606,
+      "truthStatus": "present",
+      "coreRange": [
+        250876.878,
+        250910.874
+      ],
+      "fullRange": [
+        250875.468,
+        250910.874
+      ],
+      "bodyProtectedZone": [
+        250506.308,
+        250870.248
+      ],
+      "protectedIntervals": [
+        [
+          250506.308,
+          250870.248
+        ]
+      ],
+      "chapterAnnouncementSpan": null,
+      "utteranceSpans": [
+        [
+          250877.028,
+          250883.428
+        ],
+        [
+          250889.478,
+          250907.088
+        ]
+      ],
+      "coreRangeRel": [
+        371.61,
+        405.606
+      ],
+      "fullRangeRel": [
+        370.2,
+        405.606
+      ],
+      "bodyProtectedZoneRel": [
+        1.04,
+        364.98
+      ],
+      "chapterAnnouncementSpanRel": null,
+      "utteranceSpansRel": [
+        [
+          371.76,
+          378.16
+        ],
+        [
+          384.21,
+          401.82
+        ]
+      ],
+      "notes": "Outro \"本集播讲完毕...\" + entire Ep 1545 studio intro [384.21..401.82s] + BGM fade to chapter.end (405.606s)."
+    }
+  ]
+}

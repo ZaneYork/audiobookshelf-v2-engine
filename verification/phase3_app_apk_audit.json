@@ -1,0 +1,86 @@
+{
+  "git": {
+    "branch": "feat/recognition-v2-20261124",
+    "headSha": "846a71dbe0355d2521930729a39c8a5057e06c76",
+    "clean": true,
+    "statusPorcelain": "",
+    "externalSymlinks": []
+  },
+  "uiSyncParity": {
+    "components": {
+      "components/boundaries/Review.vue": {
+        "serverClientSha256": "8f9c24adf27c73a84ea55de81c3f4e6276e484178a26a0916381292520f249c6",
+        "appSha256": "8f9c24adf27c73a84ea55de81c3f4e6276e484178a26a0916381292520f249c6",
+        "byteIdentical": true
+      },
+      "components/boundaries/AlbumRules.vue": {
+        "serverClientSha256": "e04255d56fb778b2b5fafc2f5d8112a8e0244880c3f1f493439c3dcc5b3babfc",
+        "appSha256": "e04255d56fb778b2b5fafc2f5d8112a8e0244880c3f1f493439c3dcc5b3babfc",
+        "byteIdentical": true
+      }
+    },
+    "i18n": {
+      "zh-cn.json": {
+        "serverBoundaryKeyCount": 267,
+        "appTotalKeyCount": 655,
+        "mismatchedOrMissingBoundaryKeys": [],
+        "allServerBoundaryKeysIdenticalInApp": true
+      },
+      "en-us.json": {
+        "serverBoundaryKeyCount": 267,
+        "appTotalKeyCount": 655,
+        "mismatchedOrMissingBoundaryKeys": [],
+        "allServerBoundaryKeysIdenticalInApp": true
+      }
+    }
+  },
+  "crossPlatformTests": {
+    "js": {
+      "exitCode": 0,
+      "output": "PASS: 26 shared boundary scenarios in JS (COALESCE_EPSILON=0.08s); malformed envelope is inert"
+    },
+    "swift": {
+      "exitCode": 0,
+      "output": "PASS: 26 shared boundary scenarios in Swift (COALESCE_EPSILON=0.08s)"
+    },
+    "kotlin": {
+      "exitCode": 0,
+      "gitCleanAfterRun": true
+    }
+  },
+  "apkSigning": {
+    "apkPath": "/Users/apple/Documents/abk/artifacts/audiobookshelf/recognition-v2-20261124-debug.apk",
+    "apkBytes": 18322340,
+    "apkSha256": "aa4a6381fcfe178df3c969368ce93439452ce806c948fecb726a8d620b26b14b",
+    "apksignerExitCode": 0,
+    "apksignerOutput": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: C=US, O=Android, CN=Android Debug\nSigner #1 certificate SHA-256 digest: 6bdf20457a76f00d970086290a2d866e9e632339d72ed7da1ae9940893db8bab\nSigner #1 certificate SHA-1 digest: 59ed4651d0f1bce1c072efc58bd162b81703384f\nSigner #1 certificate MD5 digest: 4039060283c05eeeaaf079dad25b487c\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 8fdc15faabc2c31f25f86fb38322fb94f408613b116e8fa272e1b77eeeab8f64\nSigner #1 public key SHA-1 digest: d3ec7aef327ef60a1724896480dce2bf86257d28\nSigner #1 public key MD5 digest: 6e323d9ff628aa021f5ca29a41b46d4e",
+    "matchesPersistentUserDebugKeystore": true
+  },
+  "apkBundledWebAssets": {
+    "distAssetCount": 195,
+    "apkPublicAssetCount": 198,
+    "mismatchedDistVsApk": [],
+    "mismatchedDistVsAndroidAssets": [],
+    "mismatchedDistVsIosPublic": [],
+    "capacitorRuntimeExtrasOnly": [
+      "cordova.js",
+      "cordova_plugins.js",
+      "plugins/cordova-plugin-screen-orientation/www/screenorientation.js"
+    ],
+    "staleWorktreeLeaks": [],
+    "phase3MarkersCompiledInApk": {
+      "BoundaryPersonalSkipToggle": true,
+      "BoundaryTabChapters": true,
+      "BoundaryTabRules": true,
+      "BoundaryBtnFineTune": true,
+      "BoundarySourceAcoustic": true,
+      "BoundarySaveAndSync": true,
+      "bv2-subtabs": true,
+      "bv2-inline-editor": true,
+      "ar2-card": true
+    },
+    "allPhase3MarkersPresent": true,
+    "nativeBoundaryPolicyInDex": true,
+    "envApkVerificationMatches": true
+  }
+}

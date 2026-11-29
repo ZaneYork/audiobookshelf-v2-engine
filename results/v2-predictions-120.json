@@ -1,0 +1,3336 @@
+{
+  "version": 1,
+  "engineVersion": "v2.0.0",
+  "split": "selected-120",
+  "coordinateSystem": "book-absolute",
+  "frozenAt": "2026-11-24T18:06:06.324275+00:00",
+  "engineWallSeconds": 0.7621,
+  "summary": {
+    "totalEdges": 120,
+    "trueZeroAsrL1Edges": 55,
+    "l2TranscribedEdges": 65,
+    "measuredL2WallSecondsOnUnresolvedByL1": 329.63,
+    "statusCounts": {
+      "present": 93,
+      "none": 27
+    },
+    "tierCounts": {
+      "L1-acoustic": 55,
+      "L1+L2+L3-hybrid": 4,
+      "L2+L3-tail-promo": 2,
+      "L2+L3-anchor": 16,
+      "L3-none-detector": 22,
+      "L1+L2+L3-m4b": 16,
+      "L3-music-track-guard": 2,
+      "L2+L3-m4b-drift-none": 3
+    },
+    "externalLlmCalls": 0
+  },
+  "rows": [
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "9f8e950dd20e0e3cc7c347a2182cd3f1ce07cb58eda746377deddcd7c7df2f48",
+      "chapterId": "476c187170499456dca4bafe3148958e0796aa7dd491b5c0a2d9e6b9f25d7165",
+      "title": "第1集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 0.0,
+      "chapterEnd": 842.193,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 0.0,
+        "end": 21.17
+      },
+      "start": 0.0,
+      "end": 21.17,
+      "coreRange": [
+        0.0,
+        21.17
+      ],
+      "fullRange": [
+        0.0,
+        21.17
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9997
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "9f8e950dd20e0e3cc7c347a2182cd3f1ce07cb58eda746377deddcd7c7df2f48",
+      "chapterId": "476c187170499456dca4bafe3148958e0796aa7dd491b5c0a2d9e6b9f25d7165",
+      "title": "第1集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 0.0,
+      "chapterEnd": 842.193,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 832.093,
+        "end": 842.193
+      },
+      "start": 832.093,
+      "end": 842.193,
+      "coreRange": [
+        832.093,
+        842.193
+      ],
+      "fullRange": [
+        832.093,
+        842.193
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9245
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "8e08521e1333b22850aebbf52c75e69a7510381bb673968ef7fd258d708adb28",
+      "chapterId": "a97d6cf7fb0d62ff416996a8d22bfdf2314ca46d7e5dd9334de48a707630e6f8",
+      "title": "第2集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 842.193,
+      "chapterEnd": 1667.902,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 842.193,
+        "end": 862.163
+      },
+      "start": 842.193,
+      "end": 862.163,
+      "coreRange": [
+        842.193,
+        862.163
+      ],
+      "fullRange": [
+        842.193,
+        862.163
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9999
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "8e08521e1333b22850aebbf52c75e69a7510381bb673968ef7fd258d708adb28",
+      "chapterId": "a97d6cf7fb0d62ff416996a8d22bfdf2314ca46d7e5dd9334de48a707630e6f8",
+      "title": "第2集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 842.193,
+      "chapterEnd": 1667.902,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 1657.803,
+        "end": 1667.902
+      },
+      "start": 1657.803,
+      "end": 1667.902,
+      "coreRange": [
+        1657.803,
+        1667.902
+      ],
+      "fullRange": [
+        1657.803,
+        1667.902
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9222
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "ed7c2616ab1924255404cd0050c6816edb6ea17f989831c166dd4e08209d960c",
+      "chapterId": "e565766dfac14d1fd2e0afd67255510a9125d7eb9427fbda0ac6356a5749f78d",
+      "title": "第3集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 1667.902,
+      "chapterEnd": 2429.69,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 1667.902,
+        "end": 1687.972
+      },
+      "start": 1667.902,
+      "end": 1687.972,
+      "coreRange": [
+        1667.902,
+        1687.972
+      ],
+      "fullRange": [
+        1667.902,
+        1687.972
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9998
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "ed7c2616ab1924255404cd0050c6816edb6ea17f989831c166dd4e08209d960c",
+      "chapterId": "e565766dfac14d1fd2e0afd67255510a9125d7eb9427fbda0ac6356a5749f78d",
+      "title": "第3集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 1667.902,
+      "chapterEnd": 2429.69,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 2419.59,
+        "end": 2429.69
+      },
+      "start": 2419.59,
+      "end": 2429.69,
+      "coreRange": [
+        2419.59,
+        2429.69
+      ],
+      "fullRange": [
+        2419.59,
+        2429.69
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9124
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "d5e969aba23e6c8f12c36184c5915a6f157a2bfbf3beef39c5d76bd1c03be22a",
+      "chapterId": "5da7cd005099e05129381759eec48df3eff4b17ef186e2eee62b983c79bda7e6",
+      "title": "第260集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 2429.69,
+      "chapterEnd": 3108.5,
+      "status": "present",
+      "tier": "L1+L2+L3-hybrid",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-promo-before-chapter",
+      "range": {
+        "start": 2429.69,
+        "end": 2463.144
+      },
+      "start": 2429.69,
+      "end": 2463.144,
+      "coreRange": [
+        2429.69,
+        2443.274
+      ],
+      "fullRange": [
+        2429.69,
+        2463.144
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-00af23a070aa50d3e12c",
+        "chapterMarkerProtected": {
+          "text": "第二百六十集",
+          "onset": 2463.443
+        }
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "d5e969aba23e6c8f12c36184c5915a6f157a2bfbf3beef39c5d76bd1c03be22a",
+      "chapterId": "5da7cd005099e05129381759eec48df3eff4b17ef186e2eee62b983c79bda7e6",
+      "title": "第260集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 2429.69,
+      "chapterEnd": 3108.5,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 3098.4,
+        "end": 3108.5
+      },
+      "start": 3098.4,
+      "end": 3108.5,
+      "coreRange": [
+        3098.4,
+        3108.5
+      ],
+      "fullRange": [
+        3098.4,
+        3108.5
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9324
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "87484296f56c03db01e14250932e4c1fc0175c91dd329d8b999f8dd24ae6e5d5",
+      "chapterId": "dc5261da1675874acddac0d42150f0592c607ddb5a001125d26fc614e3996e35",
+      "title": "第416集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 3108.5,
+      "chapterEnd": 3655.958,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 3108.5,
+        "end": 3129.07
+      },
+      "start": 3108.5,
+      "end": 3129.07,
+      "coreRange": [
+        3108.5,
+        3129.07
+      ],
+      "fullRange": [
+        3108.5,
+        3129.07
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9988
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "87484296f56c03db01e14250932e4c1fc0175c91dd329d8b999f8dd24ae6e5d5",
+      "chapterId": "dc5261da1675874acddac0d42150f0592c607ddb5a001125d26fc614e3996e35",
+      "title": "第416集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 3108.5,
+      "chapterEnd": 3655.958,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 3645.759,
+        "end": 3655.958
+      },
+      "start": 3645.759,
+      "end": 3655.958,
+      "coreRange": [
+        3645.759,
+        3655.958
+      ],
+      "fullRange": [
+        3645.759,
+        3655.958
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9323
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "a6d258de2a511254c04424a27e5b51dc302b3249ed806195a5b0530d3e90f188",
+      "chapterId": "3aa27ca83c56c2d880884898729a3fc2a296d7c217c6100a7ecee564a461e982",
+      "title": "第520集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 3655.958,
+      "chapterEnd": 4201.64,
+      "status": "present",
+      "tier": "L1+L2+L3-hybrid",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-promo-before-chapter",
+      "range": {
+        "start": 3655.958,
+        "end": 3698.468
+      },
+      "start": 3655.958,
+      "end": 3698.468,
+      "coreRange": [
+        3655.958,
+        3668.714
+      ],
+      "fullRange": [
+        3655.958,
+        3698.468
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-00af23a070aa50d3e12c",
+        "chapterMarkerProtected": {
+          "text": "第五百二十集",
+          "onset": 3698.708
+        }
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "a6d258de2a511254c04424a27e5b51dc302b3249ed806195a5b0530d3e90f188",
+      "chapterId": "3aa27ca83c56c2d880884898729a3fc2a296d7c217c6100a7ecee564a461e982",
+      "title": "第520集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 3655.958,
+      "chapterEnd": 4201.64,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 4191.54,
+        "end": 4201.64
+      },
+      "start": 4191.54,
+      "end": 4201.64,
+      "coreRange": [
+        4191.54,
+        4201.64
+      ],
+      "fullRange": [
+        4191.54,
+        4201.64
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9211
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "30fb4ce560b8bdfa9cbe9d10024dc422f6b1afe4061aeb3362bc7500b8aaa366",
+      "chapterId": "9895b2c083f4b31c963051e24ade503cc5af72dd426f3e30eca85bb931e04fa1",
+      "title": "第521集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 4201.64,
+      "chapterEnd": 4689.691,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 4201.64,
+        "end": 4223.41
+      },
+      "start": 4201.64,
+      "end": 4223.41,
+      "coreRange": [
+        4201.64,
+        4223.41
+      ],
+      "fullRange": [
+        4201.64,
+        4223.41
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9998
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "30fb4ce560b8bdfa9cbe9d10024dc422f6b1afe4061aeb3362bc7500b8aaa366",
+      "chapterId": "9895b2c083f4b31c963051e24ade503cc5af72dd426f3e30eca85bb931e04fa1",
+      "title": "第521集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 4201.64,
+      "chapterEnd": 4689.691,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 4679.492,
+        "end": 4689.691
+      },
+      "start": 4679.492,
+      "end": 4689.691,
+      "coreRange": [
+        4679.492,
+        4689.691
+      ],
+      "fullRange": [
+        4679.492,
+        4689.691
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9337
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "16668e17470e236f038d5fcd28689317d73576ab44dd0fa0dd6ad36d69487799",
+      "chapterId": "96b1de406a77ead693b8f922f5f040ad83000e64d18f6671f6d4ec2170ccb52f",
+      "title": "第780集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 4689.691,
+      "chapterEnd": 5240.88,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 4689.691,
+        "end": 4710.161
+      },
+      "start": 4689.691,
+      "end": 4710.161,
+      "coreRange": [
+        4689.691,
+        4710.161
+      ],
+      "fullRange": [
+        4689.691,
+        4710.161
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9997
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "16668e17470e236f038d5fcd28689317d73576ab44dd0fa0dd6ad36d69487799",
+      "chapterId": "96b1de406a77ead693b8f922f5f040ad83000e64d18f6671f6d4ec2170ccb52f",
+      "title": "第780集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 4689.691,
+      "chapterEnd": 5240.88,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 5230.781,
+        "end": 5240.88
+      },
+      "start": 5230.781,
+      "end": 5240.88,
+      "coreRange": [
+        5230.781,
+        5240.88
+      ],
+      "fullRange": [
+        5230.781,
+        5240.88
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.923
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "9e5397dd649ff0bbff739fb6e3b7310553a57b24e76b15e7b968edab44a5eabb",
+      "chapterId": "9ef292d39ee791cf5cc458a5c2cc92fbb87a5e55376048c633ce14df7912dd12",
+      "title": "第1038集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 5240.88,
+      "chapterEnd": 5701.11,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 5240.88,
+        "end": 5261.25
+      },
+      "start": 5240.88,
+      "end": 5261.25,
+      "coreRange": [
+        5240.88,
+        5261.25
+      ],
+      "fullRange": [
+        5240.88,
+        5261.25
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9998
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "9e5397dd649ff0bbff739fb6e3b7310553a57b24e76b15e7b968edab44a5eabb",
+      "chapterId": "9ef292d39ee791cf5cc458a5c2cc92fbb87a5e55376048c633ce14df7912dd12",
+      "title": "第1038集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 5240.88,
+      "chapterEnd": 5701.11,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 5691.01,
+        "end": 5701.11
+      },
+      "start": 5691.01,
+      "end": 5701.11,
+      "coreRange": [
+        5691.01,
+        5701.11
+      ],
+      "fullRange": [
+        5691.01,
+        5701.11
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-872d71b90942",
+        "l1Similarity": 0.9323
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "bd3cb4a21c64ac47a7a6c68ff4ca66eb2cf678ce63635ed310598a362e82f95a",
+      "chapterId": "5217c222160d1daa3e5b1249e03a3d4ea88363478c54092e18af5378113f651b",
+      "title": "第1039集",
+      "kind": "intro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 5701.11,
+      "chapterEnd": 6244.54,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 5701.11,
+        "end": 5721.58
+      },
+      "start": 5701.11,
+      "end": 5721.58,
+      "coreRange": [
+        5701.11,
+        5721.58
+      ],
+      "fullRange": [
+        5701.11,
+        5721.58
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-340e7f4a5763",
+        "l1Similarity": 0.9997
+      }
+    },
+    {
+      "bookId": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+      "unitId": "bd3cb4a21c64ac47a7a6c68ff4ca66eb2cf678ce63635ed310598a362e82f95a",
+      "chapterId": "5217c222160d1daa3e5b1249e03a3d4ea88363478c54092e18af5378113f651b",
+      "title": "第1039集",
+      "kind": "outro",
+      "assetRevision": "923c06345ee0466e01d704c1920017fa34bf89f448e9cf4e9457b38e628a2d2b",
+      "chapterStart": 5701.11,
+      "chapterEnd": 6244.54,
+      "status": "present",
+      "tier": "L2+L3-tail-promo",
+      "reason": "standalone-tail-book-promo-to-chapter-end",
+      "range": {
+        "start": 6175.45,
+        "end": 6244.54
+      },
+      "start": 6175.45,
+      "end": 6244.54,
+      "coreRange": [
+        6175.45,
+        6244.54
+      ],
+      "fullRange": [
+        6175.45,
+        6244.54
+      ]
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "abc1a1dcf0334f8a052b07627db709cb8548c9a52e0bb351394776b5e89f0614",
+      "chapterId": "3d854b293a911c5d1c64edbb7a9622f65cf8edbd3b320469133e846e1da7a098",
+      "title": "001-483587",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 0.0,
+      "chapterEnd": 720.7232,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 0.0,
+        "end": 20.302
+      },
+      "start": 0.0,
+      "end": 20.302,
+      "coreRange": [
+        0.0,
+        12.526
+      ],
+      "fullRange": [
+        0.0,
+        20.302
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第一集",
+          "onset": 20.482
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "abc1a1dcf0334f8a052b07627db709cb8548c9a52e0bb351394776b5e89f0614",
+      "chapterId": "3d854b293a911c5d1c64edbb7a9622f65cf8edbd3b320469133e846e1da7a098",
+      "title": "001-483587",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 0.0,
+      "chapterEnd": 720.7232,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "772b53d17011a01354e47295aaf32693a03e7de55b3bc65912b64b2bc213c1ab",
+      "chapterId": "c0a4a34474411173983d7f10e8fe09f82606adcb922f23b196469243f0e97a02",
+      "title": "002-483277",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 720.7232,
+      "chapterEnd": 1318.0624,
+      "status": "present",
+      "tier": "L1+L2+L3-hybrid",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 720.7232,
+        "end": 736.385
+      },
+      "start": 720.7232,
+      "end": 736.385,
+      "coreRange": [
+        720.7232,
+        728.989
+      ],
+      "fullRange": [
+        720.7232,
+        736.385
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第二集",
+          "onset": 736.565
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "772b53d17011a01354e47295aaf32693a03e7de55b3bc65912b64b2bc213c1ab",
+      "chapterId": "c0a4a34474411173983d7f10e8fe09f82606adcb922f23b196469243f0e97a02",
+      "title": "002-483277",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 720.7232,
+      "chapterEnd": 1318.0624,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "bc4a7bba3558ef8f6e2dd72df3667784ce3e3e8e57bc180563ac84fe161b178d",
+      "chapterId": "c298e51c2494471334e8281ea7641acca11c5987d94fbfd34eb53e61bc2bca5f",
+      "title": "003-482906",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 1318.0624,
+      "chapterEnd": 2092.5696,
+      "status": "present",
+      "tier": "L1+L2+L3-hybrid",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 1318.0624,
+        "end": 1333.756
+      },
+      "start": 1318.0624,
+      "end": 1333.756,
+      "coreRange": [
+        1318.0624,
+        1326.404
+      ],
+      "fullRange": [
+        1318.0624,
+        1333.756
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第三集",
+          "onset": 1333.936
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "bc4a7bba3558ef8f6e2dd72df3667784ce3e3e8e57bc180563ac84fe161b178d",
+      "chapterId": "c298e51c2494471334e8281ea7641acca11c5987d94fbfd34eb53e61bc2bca5f",
+      "title": "003-482906",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 1318.0624,
+      "chapterEnd": 2092.5696,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "f75d964709c686d43c6d16c3c1b182e1e860024bc5db4ade2eda22c2ed552e7a",
+      "chapterId": "6e07f9266758555540d4dc5f83ebbcfd510e8ae802cf92e396da55c8aa38bde2",
+      "title": "004-483475",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 2092.5696,
+      "chapterEnd": 2810.7456,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 2092.57,
+        "end": 2113.29
+      },
+      "start": 2092.57,
+      "end": 2113.29,
+      "coreRange": [
+        2092.57,
+        2100.652
+      ],
+      "fullRange": [
+        2092.57,
+        2113.29
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第二百二十八集",
+          "onset": 2113.44
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "f75d964709c686d43c6d16c3c1b182e1e860024bc5db4ade2eda22c2ed552e7a",
+      "chapterId": "6e07f9266758555540d4dc5f83ebbcfd510e8ae802cf92e396da55c8aa38bde2",
+      "title": "004-483475",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 2092.5696,
+      "chapterEnd": 2810.7456,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "7a271ee7469819bbeb7c3213cdc91638fcf3ab60418f3afbbcca3faba4f23f61",
+      "chapterId": "70a3946c6ecc89236d695bbe57ee2c6ddc51f1ae6970ff068873a0fa7dd1b654",
+      "title": "005-483501",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 2810.7456,
+      "chapterEnd": 3510.6576,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 2810.746,
+        "end": 2833.834
+      },
+      "start": 2810.746,
+      "end": 2833.834,
+      "coreRange": [
+        2810.746,
+        2821.772
+      ],
+      "fullRange": [
+        2810.746,
+        2833.834
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第三百六十二集",
+          "onset": 2833.984
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "7a271ee7469819bbeb7c3213cdc91638fcf3ab60418f3afbbcca3faba4f23f61",
+      "chapterId": "70a3946c6ecc89236d695bbe57ee2c6ddc51f1ae6970ff068873a0fa7dd1b654",
+      "title": "005-483501",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 2810.7456,
+      "chapterEnd": 3510.6576,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "f9911c036be101c664a21388d3abb36f9d58c1672f483c6a3a0e2049601297c7",
+      "chapterId": "fff57d6f919bcca34753c414efd6a3555e569c3557d9f652f960560065027ac7",
+      "title": "006-483639",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 3510.6576,
+      "chapterEnd": 4209.5616,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 3510.658,
+        "end": 3537.97
+      },
+      "start": 3510.658,
+      "end": 3537.97,
+      "coreRange": [
+        3510.658,
+        3523.268
+      ],
+      "fullRange": [
+        3510.658,
+        3537.97
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第四百五十六集",
+          "onset": 3538.12
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "f9911c036be101c664a21388d3abb36f9d58c1672f483c6a3a0e2049601297c7",
+      "chapterId": "fff57d6f919bcca34753c414efd6a3555e569c3557d9f652f960560065027ac7",
+      "title": "006-483639",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 3510.6576,
+      "chapterEnd": 4209.5616,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "7338922a4306491f8f4ed3682a784a7345ffdb45fe4913c72406c4ba7df394e9",
+      "chapterId": "317137d087f235b4bf6c7dc751e163e74c5e8d13cc9676b4075832236ff13d3d",
+      "title": "007-483995",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 4209.5616,
+      "chapterEnd": 4886.9376,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 4209.562,
+        "end": 4229.77
+      },
+      "start": 4209.562,
+      "end": 4229.77,
+      "coreRange": [
+        4209.562,
+        4219.18
+      ],
+      "fullRange": [
+        4209.562,
+        4229.77
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第四百五十七集",
+          "onset": 4229.92
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "7338922a4306491f8f4ed3682a784a7345ffdb45fe4913c72406c4ba7df394e9",
+      "chapterId": "317137d087f235b4bf6c7dc751e163e74c5e8d13cc9676b4075832236ff13d3d",
+      "title": "007-483995",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 4209.5616,
+      "chapterEnd": 4886.9376,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "731c8b753db4182c467de0bdd1c8dd4c776b01b4b178ea285c456ad8221fd90e",
+      "chapterId": "dfb9dfcad72481ed593e94ca4eb2696de5a83e48424bd67b04984dddbd9b6734",
+      "title": "008-483549",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 4886.9376,
+      "chapterEnd": 5631.79311,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 4886.938,
+        "end": 4907.21
+      },
+      "start": 4886.938,
+      "end": 4907.21,
+      "coreRange": [
+        4886.938,
+        4895.484
+      ],
+      "fullRange": [
+        4886.938,
+        4907.21
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "ruleId": "rule-10bcf2e72af88b7bbdba",
+        "chapterMarkerProtected": {
+          "text": "第六百八十九集",
+          "onset": 4907.36
+        }
+      }
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "731c8b753db4182c467de0bdd1c8dd4c776b01b4b178ea285c456ad8221fd90e",
+      "chapterId": "dfb9dfcad72481ed593e94ca4eb2696de5a83e48424bd67b04984dddbd9b6734",
+      "title": "008-483549",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 4886.9376,
+      "chapterEnd": 5631.79311,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "04d5048e4b6449e1b0ef6f6802d030d902cbeb9b2137a6587dd532ffcdd9e08d",
+      "chapterId": "d9ae8d3bfc112d0cf3790a606f827a6ca6a047d45db34858673dd870844d13ee",
+      "title": "009-483574",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 5631.79311,
+      "chapterEnd": 6324.246988,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "starts-directly-with-chapter-marker:第九百二十一集"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "04d5048e4b6449e1b0ef6f6802d030d902cbeb9b2137a6587dd532ffcdd9e08d",
+      "chapterId": "d9ae8d3bfc112d0cf3790a606f827a6ca6a047d45db34858673dd870844d13ee",
+      "title": "009-483574",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 5631.79311,
+      "chapterEnd": 6324.246988,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "4b6422ec0fae0fba7aadb9284bd91f63e34e9ab65ca62ab72ceb8046b1d6245d",
+      "chapterId": "824957f5bb9c9089f07607c01b74a95dba245dedab5a4d47dbe913558730f189",
+      "title": "010-483282",
+      "kind": "intro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 6324.246988,
+      "chapterEnd": 7034.411886,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "starts-directly-with-chapter-marker:第九百二十二集"
+    },
+    {
+      "bookId": "00945f36-f17c-433e-8ed0-9e19e25438af",
+      "unitId": "4b6422ec0fae0fba7aadb9284bd91f63e34e9ab65ca62ab72ceb8046b1d6245d",
+      "chapterId": "824957f5bb9c9089f07607c01b74a95dba245dedab5a4d47dbe913558730f189",
+      "title": "010-483282",
+      "kind": "outro",
+      "assetRevision": "094c9d1de4f003ffb1d5b2bc997cce0190d36ffc6504c0b1adff1cb95d1bdb41",
+      "chapterStart": 6324.246988,
+      "chapterEnd": 7034.411886,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "78b3ee62779b29671660c980c51f88177f6e866caf55dcbf2547c1dac2064d58",
+      "chapterId": "d38a4a711aeff44bd465a48cf2daf50cbe80fc433d4bd4ae681c6d95f8940032",
+      "title": "不让江山 - 000（楔子）",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 0.0,
+      "chapterEnd": 220.74,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-promo-skit+studio-intro-with-bgm",
+      "range": {
+        "start": 0.0,
+        "end": 25.264
+      },
+      "start": 0.0,
+      "end": 25.264,
+      "coreRange": [
+        0.0,
+        25.264
+      ],
+      "fullRange": [
+        0.0,
+        25.264
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "ruleId": "rule-97937ab64324baf9f8f6"
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "78b3ee62779b29671660c980c51f88177f6e866caf55dcbf2547c1dac2064d58",
+      "chapterId": "d38a4a711aeff44bd465a48cf2daf50cbe80fc433d4bd4ae681c6d95f8940032",
+      "title": "不让江山 - 000（楔子）",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 0.0,
+      "chapterEnd": 220.74,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "eba38145c6a49e373452b373bbd0f83ed43b03f7033d71ac9c42dfad11228b93",
+      "chapterId": "33ea501792ff859858dc08b3dbbf88563f61b28cd18f371531945dcfb6239c20",
+      "title": "不让江山 - 001恰逢乱世",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 220.74,
+      "chapterEnd": 802.206,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 220.74,
+        "end": 237.91
+      },
+      "start": 220.74,
+      "end": 237.91,
+      "coreRange": [
+        220.74,
+        237.91
+      ],
+      "fullRange": [
+        220.74,
+        237.91
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9889
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "eba38145c6a49e373452b373bbd0f83ed43b03f7033d71ac9c42dfad11228b93",
+      "chapterId": "33ea501792ff859858dc08b3dbbf88563f61b28cd18f371531945dcfb6239c20",
+      "title": "不让江山 - 001恰逢乱世",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 220.74,
+      "chapterEnd": 802.206,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 793.407,
+        "end": 802.206
+      },
+      "start": 793.407,
+      "end": 802.206,
+      "coreRange": [
+        793.407,
+        802.206
+      ],
+      "fullRange": [
+        793.407,
+        802.206
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9841
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "5546c80f6b450d132a2767d5eb79b678a37cffe37848a9c1175c0ba30c2bcadc",
+      "chapterId": "8f70f731e7675ba33d10665d4a79b02581b17540b9342f330b5d1644fc105c32",
+      "title": "不让江山 - 002凡事皆有度",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 802.206,
+      "chapterEnd": 1338.408,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 802.206,
+        "end": 819.376
+      },
+      "start": 802.206,
+      "end": 819.376,
+      "coreRange": [
+        802.206,
+        819.376
+      ],
+      "fullRange": [
+        802.206,
+        819.376
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9892
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "5546c80f6b450d132a2767d5eb79b678a37cffe37848a9c1175c0ba30c2bcadc",
+      "chapterId": "8f70f731e7675ba33d10665d4a79b02581b17540b9342f330b5d1644fc105c32",
+      "title": "不让江山 - 002凡事皆有度",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 802.206,
+      "chapterEnd": 1338.408,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 1329.708,
+        "end": 1338.408
+      },
+      "start": 1329.708,
+      "end": 1338.408,
+      "coreRange": [
+        1329.708,
+        1338.408
+      ],
+      "fullRange": [
+        1329.708,
+        1338.408
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9299
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "312911100e85936e3887c138f206886ea89277186469b1674625c76e2dc04a41",
+      "chapterId": "798bc4fd77046369fde1d5f09a96d909395695b0a3e295cd55a1b10f9581bd6a",
+      "title": "不让江山 - 589管饭，有钱",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 1338.408,
+      "chapterEnd": 1923.112,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 1338.408,
+        "end": 1355.178
+      },
+      "start": 1338.408,
+      "end": 1355.178,
+      "coreRange": [
+        1338.408,
+        1355.178
+      ],
+      "fullRange": [
+        1338.408,
+        1355.178
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9919
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "312911100e85936e3887c138f206886ea89277186469b1674625c76e2dc04a41",
+      "chapterId": "798bc4fd77046369fde1d5f09a96d909395695b0a3e295cd55a1b10f9581bd6a",
+      "title": "不让江山 - 589管饭，有钱",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 1338.408,
+      "chapterEnd": 1923.112,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 1914.312,
+        "end": 1923.112
+      },
+      "start": 1914.312,
+      "end": 1923.112,
+      "coreRange": [
+        1914.312,
+        1923.112
+      ],
+      "fullRange": [
+        1914.312,
+        1923.112
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9863
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "cb76c00ae701965d95481b41268610fffe8f77af3ca7849d8bf43a663eea931a",
+      "chapterId": "f8fa955b413031fd117d808d2cae1527c7cf8a9375acb820d753bd5d5d6b4464",
+      "title": "不让江山 - 943开战",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 1923.112,
+      "chapterEnd": 2469.076,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 1923.112,
+        "end": 1939.382
+      },
+      "start": 1923.112,
+      "end": 1939.382,
+      "coreRange": [
+        1923.112,
+        1939.382
+      ],
+      "fullRange": [
+        1923.112,
+        1939.382
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9967
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "cb76c00ae701965d95481b41268610fffe8f77af3ca7849d8bf43a663eea931a",
+      "chapterId": "f8fa955b413031fd117d808d2cae1527c7cf8a9375acb820d753bd5d5d6b4464",
+      "title": "不让江山 - 943开战",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 1923.112,
+      "chapterEnd": 2469.076,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 2460.276,
+        "end": 2469.076
+      },
+      "start": 2460.276,
+      "end": 2469.076,
+      "coreRange": [
+        2460.276,
+        2469.076
+      ],
+      "fullRange": [
+        2460.276,
+        2469.076
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9764
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "8b248dca2b53cd7168ef91a733e1bfe8058992434b07d01023fd94fd6ac0b034",
+      "chapterId": "e93417cf2f0849194d0c279e63a74a8bce94f71d5217a481ebc9038eaf262eb1",
+      "title": "不让江山 - 1179想一块去了",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 2469.076,
+      "chapterEnd": 2983.589,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 2469.076,
+        "end": 2485.546
+      },
+      "start": 2469.076,
+      "end": 2485.546,
+      "coreRange": [
+        2469.076,
+        2485.546
+      ],
+      "fullRange": [
+        2469.076,
+        2485.546
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9969
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "8b248dca2b53cd7168ef91a733e1bfe8058992434b07d01023fd94fd6ac0b034",
+      "chapterId": "e93417cf2f0849194d0c279e63a74a8bce94f71d5217a481ebc9038eaf262eb1",
+      "title": "不让江山 - 1179想一块去了",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 2469.076,
+      "chapterEnd": 2983.589,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 2974.789,
+        "end": 2983.589
+      },
+      "start": 2974.789,
+      "end": 2983.589,
+      "coreRange": [
+        2974.789,
+        2983.589
+      ],
+      "fullRange": [
+        2974.789,
+        2983.589
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9941
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "4989d697137e146aa66fc21d17f5c47aed960d49f085e421612c225c7f6398a4",
+      "chapterId": "7f3365af73f0af67f3f331a8a13f68ca3f618dc54ae4df5f8cb6b22386e62b14",
+      "title": "不让江山 - 1180我不能走",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 2983.589,
+      "chapterEnd": 3548.413,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 2983.589,
+        "end": 2999.959
+      },
+      "start": 2983.589,
+      "end": 2999.959,
+      "coreRange": [
+        2983.589,
+        2999.959
+      ],
+      "fullRange": [
+        2983.589,
+        2999.959
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9969
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "4989d697137e146aa66fc21d17f5c47aed960d49f085e421612c225c7f6398a4",
+      "chapterId": "7f3365af73f0af67f3f331a8a13f68ca3f618dc54ae4df5f8cb6b22386e62b14",
+      "title": "不让江山 - 1180我不能走",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 2983.589,
+      "chapterEnd": 3548.413,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 3539.613,
+        "end": 3548.413
+      },
+      "start": 3539.613,
+      "end": 3548.413,
+      "coreRange": [
+        3539.613,
+        3548.413
+      ],
+      "fullRange": [
+        3539.613,
+        3548.413
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9926
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "096ff011a8f2821004bc73d160762f606b2d5f485a35a997b562b5bebe5263f8",
+      "chapterId": "87665229043a4b8140914ea7754a97e1c821dd11f46f3979a4b39c2d1dff5e91",
+      "title": "不让江山 - 1768火腿和狼烟",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 3548.413,
+      "chapterEnd": 4083.453,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 3548.413,
+        "end": 3565.483
+      },
+      "start": 3548.413,
+      "end": 3565.483,
+      "coreRange": [
+        3548.413,
+        3565.483
+      ],
+      "fullRange": [
+        3548.413,
+        3565.483
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9922
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "096ff011a8f2821004bc73d160762f606b2d5f485a35a997b562b5bebe5263f8",
+      "chapterId": "87665229043a4b8140914ea7754a97e1c821dd11f46f3979a4b39c2d1dff5e91",
+      "title": "不让江山 - 1768火腿和狼烟",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 3548.413,
+      "chapterEnd": 4083.453,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 4074.853,
+        "end": 4083.453
+      },
+      "start": 4074.853,
+      "end": 4083.453,
+      "coreRange": [
+        4074.853,
+        4083.453
+      ],
+      "fullRange": [
+        4074.853,
+        4083.453
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.8964
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "0e367cb69a3847236dd06a05ec3ae7dca9ecbb814eae4deef5d7ac71ac0731a5",
+      "chapterId": "f81255302f60c731fb60e4a112289bf4aac8b83ab9d113538d6cb9299373fb7d",
+      "title": "不让江山 - 2356兄弟，喝酒！",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 4083.453,
+      "chapterEnd": 4475.608,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 4083.453,
+        "end": 4100.223
+      },
+      "start": 4083.453,
+      "end": 4100.223,
+      "coreRange": [
+        4083.453,
+        4100.223
+      ],
+      "fullRange": [
+        4083.453,
+        4100.223
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9954
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "0e367cb69a3847236dd06a05ec3ae7dca9ecbb814eae4deef5d7ac71ac0731a5",
+      "chapterId": "f81255302f60c731fb60e4a112289bf4aac8b83ab9d113538d6cb9299373fb7d",
+      "title": "不让江山 - 2356兄弟，喝酒！",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 4083.453,
+      "chapterEnd": 4475.608,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 4466.808,
+        "end": 4475.608
+      },
+      "start": 4466.808,
+      "end": 4475.608,
+      "coreRange": [
+        4466.808,
+        4475.608
+      ],
+      "fullRange": [
+        4466.808,
+        4475.608
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9946
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "b5d1216f7c64350417c030b3809c6bf061bce183d720ea278b2f4277c28c63fc",
+      "chapterId": "0b91f705c58ed89ee5ed470405555cf94fd3e5bbf5c568c6a0980022fe6a148a",
+      "title": "不让江山 - 2357后记",
+      "kind": "intro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 4475.608,
+      "chapterEnd": 4679.76,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 4475.608,
+        "end": 4492.478
+      },
+      "start": 4475.608,
+      "end": 4492.478,
+      "coreRange": [
+        4475.608,
+        4492.478
+      ],
+      "fullRange": [
+        4475.608,
+        4492.478
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-f9ce0ed98662",
+        "l1Similarity": 0.9954
+      }
+    },
+    {
+      "bookId": "95e629d5-f505-49fa-ba89-2fe350985981",
+      "unitId": "b5d1216f7c64350417c030b3809c6bf061bce183d720ea278b2f4277c28c63fc",
+      "chapterId": "0b91f705c58ed89ee5ed470405555cf94fd3e5bbf5c568c6a0980022fe6a148a",
+      "title": "不让江山 - 2357后记",
+      "kind": "outro",
+      "assetRevision": "cffe4a0ee9bcbffb8fbbeab9eaf3b0df8d2ea52af016f65c01b70a3d4c622138",
+      "chapterStart": 4475.608,
+      "chapterEnd": 4679.76,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 4670.96,
+        "end": 4679.76
+      },
+      "start": 4670.96,
+      "end": 4679.76,
+      "coreRange": [
+        4670.96,
+        4679.76
+      ],
+      "fullRange": [
+        4670.96,
+        4679.76
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-7a262280e4be",
+        "l1Similarity": 0.9911
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "96b48b65670e7faaa902056b13fe485a4a54f2858f68112907c9bf638d3017b4",
+      "chapterId": "2e56eb7651e9b3c2518c07849303e4f6f54764d01011c6cc185c32121e422381",
+      "title": "0001-异常生物见闻录-第0001集：一个好人",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 0.0,
+      "chapterEnd": 436.084,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 0.0,
+        "end": 23.17
+      },
+      "start": 0.0,
+      "end": 23.17,
+      "coreRange": [
+        0.0,
+        23.17
+      ],
+      "fullRange": [
+        0.0,
+        23.17
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9992
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "96b48b65670e7faaa902056b13fe485a4a54f2858f68112907c9bf638d3017b4",
+      "chapterId": "2e56eb7651e9b3c2518c07849303e4f6f54764d01011c6cc185c32121e422381",
+      "title": "0001-异常生物见闻录-第0001集：一个好人",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 0.0,
+      "chapterEnd": 436.084,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 423.584,
+        "end": 436.084
+      },
+      "start": 423.584,
+      "end": 436.084,
+      "coreRange": [
+        423.584,
+        436.084
+      ],
+      "fullRange": [
+        423.584,
+        436.084
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9331
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "b22976e9e0f81901749532ed35ed6bad2c360430b29c4a02e92ba5453d63dbd3",
+      "chapterId": "14b5442cdf58e46a0b6818c977e487ebb3811457ecb9256b19385a4362c92bed",
+      "title": "0002-异常生物见闻录-第0002集：这不我家么！",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 436.084,
+      "chapterEnd": 814.067,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 436.084,
+        "end": 458.354
+      },
+      "start": 436.084,
+      "end": 458.354,
+      "coreRange": [
+        436.084,
+        458.354
+      ],
+      "fullRange": [
+        436.084,
+        458.354
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9991
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "b22976e9e0f81901749532ed35ed6bad2c360430b29c4a02e92ba5453d63dbd3",
+      "chapterId": "14b5442cdf58e46a0b6818c977e487ebb3811457ecb9256b19385a4362c92bed",
+      "title": "0002-异常生物见闻录-第0002集：这不我家么！",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 436.084,
+      "chapterEnd": 814.067,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 801.767,
+        "end": 814.067
+      },
+      "start": 801.767,
+      "end": 814.067,
+      "coreRange": [
+        801.767,
+        814.067
+      ],
+      "fullRange": [
+        801.767,
+        814.067
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9893
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "67c424eecdfdba71ccc004f8108bbbd568176917af6a72a00f0a8f7bece45d4a",
+      "chapterId": "85a16136a055005dd5a55618646bcc6d9bb84d918d71fc7bcb3966f6b90ca12b",
+      "title": "0003-异常生物见闻录-第0003集：人贩子？",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 814.067,
+      "chapterEnd": 1183.011,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 814.067,
+        "end": 836.837
+      },
+      "start": 814.067,
+      "end": 836.837,
+      "coreRange": [
+        814.067,
+        836.837
+      ],
+      "fullRange": [
+        814.067,
+        836.837
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9991
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "67c424eecdfdba71ccc004f8108bbbd568176917af6a72a00f0a8f7bece45d4a",
+      "chapterId": "85a16136a055005dd5a55618646bcc6d9bb84d918d71fc7bcb3966f6b90ca12b",
+      "title": "0003-异常生物见闻录-第0003集：人贩子？",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 814.067,
+      "chapterEnd": 1183.011,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 1170.711,
+        "end": 1183.011
+      },
+      "start": 1170.711,
+      "end": 1183.011,
+      "coreRange": [
+        1170.711,
+        1183.011
+      ],
+      "fullRange": [
+        1170.711,
+        1183.011
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.995
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "f54817eb089adb10066f6d02ca9a5585cb6b75a0f9c48f12190b72e0be917cfa",
+      "chapterId": "8967379c198a88300cb047ef7c92c278cd0a26cd7f62f1e9b5821d6ac5b3056e",
+      "title": "0433-异常生物见闻录-第0433集：世界之门",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 1183.011,
+      "chapterEnd": 1538.537,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 1183.011,
+        "end": 1205.981
+      },
+      "start": 1183.011,
+      "end": 1205.981,
+      "coreRange": [
+        1183.011,
+        1205.981
+      ],
+      "fullRange": [
+        1183.011,
+        1205.981
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9601
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "f54817eb089adb10066f6d02ca9a5585cb6b75a0f9c48f12190b72e0be917cfa",
+      "chapterId": "8967379c198a88300cb047ef7c92c278cd0a26cd7f62f1e9b5821d6ac5b3056e",
+      "title": "0433-异常生物见闻录-第0433集：世界之门",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 1183.011,
+      "chapterEnd": 1538.537,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 1526.438,
+        "end": 1538.537
+      },
+      "start": 1526.438,
+      "end": 1538.537,
+      "coreRange": [
+        1526.438,
+        1538.537
+      ],
+      "fullRange": [
+        1526.438,
+        1538.537
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.8722
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "fb3f70bfdba2ac5341bdac5fdd152fa4976b5b0db092d029d65c3cc8c527b427",
+      "chapterId": "0bb41f5bd1cccd7497d3b3dc5d42573954357482c96661ad15c93d527f7084b9",
+      "title": "0692-异常生物见闻录-第0692集：搅混水",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 1538.537,
+      "chapterEnd": 1882.482,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 1538.537,
+        "end": 1561.407
+      },
+      "start": 1538.537,
+      "end": 1561.407,
+      "coreRange": [
+        1538.537,
+        1561.407
+      ],
+      "fullRange": [
+        1538.537,
+        1561.407
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9993
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "fb3f70bfdba2ac5341bdac5fdd152fa4976b5b0db092d029d65c3cc8c527b427",
+      "chapterId": "0bb41f5bd1cccd7497d3b3dc5d42573954357482c96661ad15c93d527f7084b9",
+      "title": "0692-异常生物见闻录-第0692集：搅混水",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 1538.537,
+      "chapterEnd": 1882.482,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 1870.182,
+        "end": 1882.482
+      },
+      "start": 1870.182,
+      "end": 1882.482,
+      "coreRange": [
+        1870.182,
+        1882.482
+      ],
+      "fullRange": [
+        1870.182,
+        1882.482
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9842
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "10274464bc1e71c9170d6ed34e1ae5e34d396a409a83079e31f2768c21540b37",
+      "chapterId": "56399b4a9649b29c6a1b046ae539e086361bb0a5e698bafad3c5a4e3b585ada7",
+      "title": "0865-异常生物见闻录-第0865集：天生就是个惹事儿的料",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 1882.482,
+      "chapterEnd": 2224.337,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 1882.482,
+        "end": 1905.252
+      },
+      "start": 1882.482,
+      "end": 1905.252,
+      "coreRange": [
+        1882.482,
+        1905.252
+      ],
+      "fullRange": [
+        1882.482,
+        1905.252
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9993
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "10274464bc1e71c9170d6ed34e1ae5e34d396a409a83079e31f2768c21540b37",
+      "chapterId": "56399b4a9649b29c6a1b046ae539e086361bb0a5e698bafad3c5a4e3b585ada7",
+      "title": "0865-异常生物见闻录-第0865集：天生就是个惹事儿的料",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 1882.482,
+      "chapterEnd": 2224.337,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 2212.037,
+        "end": 2224.337
+      },
+      "start": 2212.037,
+      "end": 2224.337,
+      "coreRange": [
+        2212.037,
+        2224.337
+      ],
+      "fullRange": [
+        2212.037,
+        2224.337
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9847
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "bd3167f864e0ad9406fa8331526924754fc5a4a81f2e31d7ae0909b880b692a4",
+      "chapterId": "030f2177764df515710ccddeb088563b3494f53460b93eef6a210f457d9ac7c1",
+      "title": "0866-异常生物见闻录-第0866集：打包",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 2224.337,
+      "chapterEnd": 2546.0,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 2224.337,
+        "end": 2246.407
+      },
+      "start": 2224.337,
+      "end": 2246.407,
+      "coreRange": [
+        2224.337,
+        2246.407
+      ],
+      "fullRange": [
+        2224.337,
+        2246.407
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9993
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "bd3167f864e0ad9406fa8331526924754fc5a4a81f2e31d7ae0909b880b692a4",
+      "chapterId": "030f2177764df515710ccddeb088563b3494f53460b93eef6a210f457d9ac7c1",
+      "title": "0866-异常生物见闻录-第0866集：打包",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 2224.337,
+      "chapterEnd": 2546.0,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 2533.7,
+        "end": 2546.0
+      },
+      "start": 2533.7,
+      "end": 2546.0,
+      "coreRange": [
+        2533.7,
+        2546.0
+      ],
+      "fullRange": [
+        2533.7,
+        2546.0
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9917
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "84f4297b1704b14c3cffc31ff762ab5d2f4a009c4a7cd282000ccc3fc7badcea",
+      "chapterId": "8d4e1a9157d1fa8fccf839e62ae0538d96f52335586331c192c89d72a2050150",
+      "title": "1297-异常生物见闻录-第1297集：古书",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 2546.0,
+      "chapterEnd": 2872.652,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 2546.0,
+        "end": 2568.87
+      },
+      "start": 2546.0,
+      "end": 2568.87,
+      "coreRange": [
+        2546.0,
+        2568.87
+      ],
+      "fullRange": [
+        2546.0,
+        2568.87
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9992
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "84f4297b1704b14c3cffc31ff762ab5d2f4a009c4a7cd282000ccc3fc7badcea",
+      "chapterId": "8d4e1a9157d1fa8fccf839e62ae0538d96f52335586331c192c89d72a2050150",
+      "title": "1297-异常生物见闻录-第1297集：古书",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 2546.0,
+      "chapterEnd": 2872.652,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 2860.352,
+        "end": 2872.652
+      },
+      "start": 2860.352,
+      "end": 2872.652,
+      "coreRange": [
+        2860.352,
+        2872.652
+      ],
+      "fullRange": [
+        2860.352,
+        2872.652
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9642
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "8baf49e8f561a5579954c4ae1f8bd84dfb0838cc125881ef49c1608127a29752",
+      "chapterId": "8d9da540ef2a11f19027a6bd53875c7f4234c62c8f7659e63515bbdb877bd0f4",
+      "title": "1727-异常生物见闻录-第1727集：创始之星的现状推测",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 2872.652,
+      "chapterEnd": 3242.014,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 2872.652,
+        "end": 2895.422
+      },
+      "start": 2872.652,
+      "end": 2895.422,
+      "coreRange": [
+        2872.652,
+        2895.422
+      ],
+      "fullRange": [
+        2872.652,
+        2895.422
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9992
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "8baf49e8f561a5579954c4ae1f8bd84dfb0838cc125881ef49c1608127a29752",
+      "chapterId": "8d9da540ef2a11f19027a6bd53875c7f4234c62c8f7659e63515bbdb877bd0f4",
+      "title": "1727-异常生物见闻录-第1727集：创始之星的现状推测",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 2872.652,
+      "chapterEnd": 3242.014,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 3229.714,
+        "end": 3242.014
+      },
+      "start": 3229.714,
+      "end": 3242.014,
+      "coreRange": [
+        3229.714,
+        3242.014
+      ],
+      "fullRange": [
+        3229.714,
+        3242.014
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9951
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "3064adeb60a484bca04381c8631b8a032176191f06442277f0162b79c65894f7",
+      "chapterId": "e4a13c17bcf42c079d20f9e8021ce659a5054e1fa1e3e6f36c2b4bf7186f44e6",
+      "title": "1728-异常生物见闻录-第1728集：太难模仿",
+      "kind": "intro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 3242.014,
+      "chapterEnd": 3564.774,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-acoustic-template",
+      "range": {
+        "start": 3242.014,
+        "end": 3265.084
+      },
+      "start": 3242.014,
+      "end": 3265.084,
+      "coreRange": [
+        3242.014,
+        3265.084
+      ],
+      "fullRange": [
+        3242.014,
+        3265.084
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-650c4606cdfb",
+        "l1Similarity": 0.9992
+      }
+    },
+    {
+      "bookId": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+      "unitId": "3064adeb60a484bca04381c8631b8a032176191f06442277f0162b79c65894f7",
+      "chapterId": "e4a13c17bcf42c079d20f9e8021ce659a5054e1fa1e3e6f36c2b4bf7186f44e6",
+      "title": "1728-异常生物见闻录-第1728集：太难模仿",
+      "kind": "outro",
+      "assetRevision": "b4210d34cc4fe1375c564153607c0589165a2555188fa873c32448ed07e8c658",
+      "chapterStart": 3242.014,
+      "chapterEnd": 3564.774,
+      "status": "present",
+      "tier": "L1-acoustic",
+      "reason": "l1-full-outro-template",
+      "range": {
+        "start": 3552.474,
+        "end": 3564.774
+      },
+      "start": 3552.474,
+      "end": 3564.774,
+      "coreRange": [
+        3552.474,
+        3564.774
+      ],
+      "fullRange": [
+        3552.474,
+        3564.774
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-out-96bfe20c5d33",
+        "l1Similarity": 0.9951
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "55890329f2de575a7e3a2fd46af015620756deb7e07bf5cc69f3ec77b009af2f",
+      "chapterId": "8a09253a071d352feba80301333221094af18fea280d66bf7f4672cd13f933d8",
+      "title": "诡秘之主0001-绯红",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 0.0,
+      "chapterEnd": 672.987,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 0.0,
+        "end": 21.614
+      },
+      "start": 0.0,
+      "end": 21.614,
+      "coreRange": [
+        0.0,
+        12.334
+      ],
+      "fullRange": [
+        0.0,
+        21.614
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一集",
+          "onset": 21.794
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "55890329f2de575a7e3a2fd46af015620756deb7e07bf5cc69f3ec77b009af2f",
+      "chapterId": "8a09253a071d352feba80301333221094af18fea280d66bf7f4672cd13f933d8",
+      "title": "诡秘之主0001-绯红",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 0.0,
+      "chapterEnd": 672.987,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "344d7a94cf87d3cc78ddd445d7dbbb1239092548699d5141b89ff172005c58d3",
+      "chapterId": "9931bf911a146590f8498c1492af97da048acf7423a156a6331ea465f67cbea0",
+      "title": "诡秘之主0052-有趣的技巧（上）",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 33809.259,
+      "chapterEnd": 34345.713,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 33809.259,
+        "end": 33833.865
+      },
+      "start": 33809.259,
+      "end": 33833.865,
+      "coreRange": [
+        33809.259,
+        33826.155
+      ],
+      "fullRange": [
+        33809.259,
+        33833.865
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第五十二集",
+          "onset": 33834.045
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "344d7a94cf87d3cc78ddd445d7dbbb1239092548699d5141b89ff172005c58d3",
+      "chapterId": "9931bf911a146590f8498c1492af97da048acf7423a156a6331ea465f67cbea0",
+      "title": "诡秘之主0052-有趣的技巧（上）",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 33809.259,
+      "chapterEnd": 34345.713,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "fde28450baff53dacfe898e9f2382f82a9c8048e582160017e078519375e4800",
+      "chapterId": "aff28f97ec3a6a83792c59c766687fbfbff69cbfc9c74daaaa45f340437c05fa",
+      "title": "诡秘之主0104-最好的选择",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 64514.737,
+      "chapterEnd": 65044.596,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 64514.737,
+        "end": 64535.089
+      },
+      "start": 64514.737,
+      "end": 64535.089,
+      "coreRange": [
+        64514.737,
+        64521.433
+      ],
+      "fullRange": [
+        64514.737,
+        64535.089
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一百零四集",
+          "onset": 64535.239
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "fde28450baff53dacfe898e9f2382f82a9c8048e582160017e078519375e4800",
+      "chapterId": "aff28f97ec3a6a83792c59c766687fbfbff69cbfc9c74daaaa45f340437c05fa",
+      "title": "诡秘之主0104-最好的选择",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 64514.737,
+      "chapterEnd": 65044.596,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "ee68e543a897b57fc13d5ef413607539c35132c23cd63b6d754159a6c1d10fc0",
+      "chapterId": "ea10727200fddc36facd6c300e9396f783d5790472c6e3245083140cdcb721d9",
+      "title": "诡秘之主0156-令人震惊的苏茜",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 94004.182,
+      "chapterEnd": 94609.227,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-greeting+studio-intro-with-bgm",
+      "range": {
+        "start": 94004.182,
+        "end": 94018.87
+      },
+      "start": 94004.182,
+      "end": 94018.87,
+      "coreRange": [
+        94004.182,
+        94018.87
+      ],
+      "fullRange": [
+        94004.182,
+        94018.87
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一百五十六集",
+          "onset": 94019.02
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "ee68e543a897b57fc13d5ef413607539c35132c23cd63b6d754159a6c1d10fc0",
+      "chapterId": "ea10727200fddc36facd6c300e9396f783d5790472c6e3245083140cdcb721d9",
+      "title": "诡秘之主0156-令人震惊的苏茜",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 94004.182,
+      "chapterEnd": 94609.227,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "c8d4e25755099590ef8607629827274f9a8f4160d0baff418926a378d4d98b45",
+      "chapterId": "0758b3fef4cae0198be5aaed0840f03aca0eb2052e247923d4d0f28413352755",
+      "title": "诡秘之主0207-恶魔家族",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 121294.211,
+      "chapterEnd": 121792.536,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-intro-with-bgm",
+      "range": {
+        "start": 121294.211,
+        "end": 121316.739
+      },
+      "start": 121294.211,
+      "end": 121316.739,
+      "coreRange": [
+        121294.211,
+        121316.739
+      ],
+      "fullRange": [
+        121294.211,
+        121316.739
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第二百零七集",
+          "onset": 121316.889
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "c8d4e25755099590ef8607629827274f9a8f4160d0baff418926a378d4d98b45",
+      "chapterId": "0758b3fef4cae0198be5aaed0840f03aca0eb2052e247923d4d0f28413352755",
+      "title": "诡秘之主0207-恶魔家族",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 121294.211,
+      "chapterEnd": 121792.536,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "a2e11c3689ed90024616dc7ae506818d48f7a248ddaf3ba8dc15106ebbbdbb8b",
+      "chapterId": "524dc9ae67ebc6847e03dfd2fb73cd26cdf018fbac6245974a930585e6c6a744",
+      "title": "诡秘之主1864-光（下）",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 121792.536,
+      "chapterEnd": 122414.532,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 121792.536,
+        "end": 121815.592
+      },
+      "start": 121792.536,
+      "end": 121815.592,
+      "coreRange": [
+        121792.536,
+        121804.3
+      ],
+      "fullRange": [
+        121792.536,
+        121815.592
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一千八百六十四集",
+          "onset": 121815.742
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "a2e11c3689ed90024616dc7ae506818d48f7a248ddaf3ba8dc15106ebbbdbb8b",
+      "chapterId": "524dc9ae67ebc6847e03dfd2fb73cd26cdf018fbac6245974a930585e6c6a744",
+      "title": "诡秘之主1864-光（下）",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 121792.536,
+      "chapterEnd": 122414.532,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "7ab469a5460cd718633f52d3326bd18e75a9f263efe0a5b163dc95fcb4f18f05",
+      "chapterId": "f55cd1f81105ccc97813025a8bda27d5c57a840a065da1d45caead474f53946b",
+      "title": "诡秘之主1913-第四个人",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 147207.868,
+      "chapterEnd": 147723.516,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 147207.868,
+        "end": 147229.34
+      },
+      "start": 147207.868,
+      "end": 147229.34,
+      "coreRange": [
+        147207.868,
+        147220.474
+      ],
+      "fullRange": [
+        147207.868,
+        147229.34
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一千九百一十三集",
+          "onset": 147229.49
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "7ab469a5460cd718633f52d3326bd18e75a9f263efe0a5b163dc95fcb4f18f05",
+      "chapterId": "f55cd1f81105ccc97813025a8bda27d5c57a840a065da1d45caead474f53946b",
+      "title": "诡秘之主1913-第四个人",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 147207.868,
+      "chapterEnd": 147723.516,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "269edd70a9e3881eb31e70918c5aa919e80fa1564db0f89167c8aaf2e68c062b",
+      "chapterId": "6d6653bcbcce75227695bf9921b9e94be3814616f2527741924caed867de421a",
+      "title": "诡秘之主1963-“神启”",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 173319.459,
+      "chapterEnd": 173967.926,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-intro-with-bgm",
+      "range": {
+        "start": 173319.459,
+        "end": 173341.347
+      },
+      "start": 173319.459,
+      "end": 173341.347,
+      "coreRange": [
+        173319.459,
+        173341.347
+      ],
+      "fullRange": [
+        173319.459,
+        173341.347
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一千九百六十三集",
+          "onset": 173341.497
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "269edd70a9e3881eb31e70918c5aa919e80fa1564db0f89167c8aaf2e68c062b",
+      "chapterId": "6d6653bcbcce75227695bf9921b9e94be3814616f2527741924caed867de421a",
+      "title": "诡秘之主1963-“神启”",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 173319.459,
+      "chapterEnd": 173967.926,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "cccee6ea7505bff5b7735939ef741f900fcf69ba418c6e6d41578724d0826a36",
+      "chapterId": "8270f56530193984e8e4ea6fc3a341441907353178222201988bd97ba2e0ef86",
+      "title": "诡秘之主2012-死亡烙印",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 198464.605,
+      "chapterEnd": 198971.244,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "include-pre-intro-character-skit+studio-intro-with-bgm",
+      "range": {
+        "start": 198464.605,
+        "end": 198481.085
+      },
+      "start": 198464.605,
+      "end": 198481.085,
+      "coreRange": [
+        198464.605,
+        198481.085
+      ],
+      "fullRange": [
+        198464.605,
+        198481.085
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第两千二百一十二集",
+          "onset": 198481.235
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "cccee6ea7505bff5b7735939ef741f900fcf69ba418c6e6d41578724d0826a36",
+      "chapterId": "8270f56530193984e8e4ea6fc3a341441907353178222201988bd97ba2e0ef86",
+      "title": "诡秘之主2012-死亡烙印",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 198464.605,
+      "chapterEnd": 198971.244,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "20b3fe63f82f6632ea9ad1643ff08be2fe168a948bfe1254f4eaf6f3f8a31e56",
+      "chapterId": "02c6b98cf88f0c42efb217457da179ff12c015a963613e3c1e0f0be6d307e385",
+      "title": "诡秘之主0000-转运仪式主题音乐《灰雾之上》",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 221272.191,
+      "chapterEnd": 221365.536,
+      "status": "none",
+      "tier": "L3-music-track-guard",
+      "reason": "bonus-theme-music-track-preserved"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "20b3fe63f82f6632ea9ad1643ff08be2fe168a948bfe1254f4eaf6f3f8a31e56",
+      "chapterId": "02c6b98cf88f0c42efb217457da179ff12c015a963613e3c1e0f0be6d307e385",
+      "title": "诡秘之主0000-转运仪式主题音乐《灰雾之上》",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 221272.191,
+      "chapterEnd": 221365.536,
+      "status": "none",
+      "tier": "L3-music-track-guard",
+      "reason": "bonus-theme-music-track-preserved"
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "3c01210a0bc81b03a6d071346a155dc529c154a445d62ea6cabd8654c8e6ddf5",
+      "chapterId": "0fffc81b3f90f06f12a9e1cd9799c5a2616adc1008fb4d7550ce7d2e892ab2ed",
+      "title": "番外一百日",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 0.0,
+      "chapterEnd": 764.19,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "snap-to-chapter-start-bgm+studio-plus-bounded-promo-before-chapter",
+      "range": {
+        "start": 0.0,
+        "end": 128.878
+      },
+      "start": 0.0,
+      "end": 128.878,
+      "coreRange": [
+        0.0,
+        26.17
+      ],
+      "fullRange": [
+        0.0,
+        128.878
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "番外",
+          "onset": 129.058
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "3c01210a0bc81b03a6d071346a155dc529c154a445d62ea6cabd8654c8e6ddf5",
+      "chapterId": "0fffc81b3f90f06f12a9e1cd9799c5a2616adc1008fb4d7550ce7d2e892ab2ed",
+      "title": "番外一百日",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 0.0,
+      "chapterEnd": 764.19,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-outro-to-chapter-end",
+      "range": {
+        "start": 753.598,
+        "end": 764.19
+      },
+      "start": 753.598,
+      "end": 764.19,
+      "coreRange": [
+        753.598,
+        764.19
+      ],
+      "fullRange": [
+        753.598,
+        764.19
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "8593a1fd4c131e4cd0ef35527e3ba578fe9e0ee22ec0fdc7a764c350e1cedcd4",
+      "chapterId": "6d2857c5784d06801b47ec7d187703b91511f796a1de158c8050afaeffc92cb8",
+      "title": "第0049集 我是周泽",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 40617.918,
+      "chapterEnd": 41371.406,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 40617.918,
+        "end": 40633.95
+      },
+      "start": 40617.918,
+      "end": 40633.95,
+      "coreRange": [
+        40617.918,
+        40633.95
+      ],
+      "fullRange": [
+        40617.918,
+        40633.95
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第四十九集",
+          "onset": 40634.1
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "8593a1fd4c131e4cd0ef35527e3ba578fe9e0ee22ec0fdc7a764c350e1cedcd4",
+      "chapterId": "6d2857c5784d06801b47ec7d187703b91511f796a1de158c8050afaeffc92cb8",
+      "title": "第0049集 我是周泽",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 40617.918,
+      "chapterEnd": 41371.406,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 41352.654,
+        "end": 41371.406
+      },
+      "start": 41352.654,
+      "end": 41371.406,
+      "coreRange": [
+        41352.654,
+        41371.406
+      ],
+      "fullRange": [
+        41352.654,
+        41371.406
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "18c09f78c6144e97096967cc8dc62087dc9106e68a48ad131fe2e483b431b4fb",
+      "chapterId": "f8a82065bb202f0cafb3ad89ae12ecb0ea52f5019d97a292bfb35000d5b56e72",
+      "title": "第0099集 追",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 78857.699,
+      "chapterEnd": 79632.27,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 78857.699,
+        "end": 78865.763
+      },
+      "start": 78857.699,
+      "end": 78865.763,
+      "coreRange": [
+        78857.699,
+        78865.763
+      ],
+      "fullRange": [
+        78857.699,
+        78865.763
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第九十九集",
+          "onset": 78865.913
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "18c09f78c6144e97096967cc8dc62087dc9106e68a48ad131fe2e483b431b4fb",
+      "chapterId": "f8a82065bb202f0cafb3ad89ae12ecb0ea52f5019d97a292bfb35000d5b56e72",
+      "title": "第0099集 追",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 78857.699,
+      "chapterEnd": 79632.27,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 79605.47,
+        "end": 79632.27
+      },
+      "start": 79605.47,
+      "end": 79632.27,
+      "coreRange": [
+        79605.47,
+        79632.27
+      ],
+      "fullRange": [
+        79605.47,
+        79632.27
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "747dd5081360ccae514e6e9506b6546df79cfcdb92ebcf7f7640ce04290b38d0",
+      "chapterId": "56fd31fadc205af8f8bab32b5915394046625601cd9c7efba91d3d0b7eebd98c",
+      "title": "第0149集 舍利子",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 116595.698,
+      "chapterEnd": 117466.168,
+      "status": "none",
+      "tier": "L2+L3-m4b-drift-none",
+      "reason": "m4b-intro-finished-before-chapter-start"
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "747dd5081360ccae514e6e9506b6546df79cfcdb92ebcf7f7640ce04290b38d0",
+      "chapterId": "56fd31fadc205af8f8bab32b5915394046625601cd9c7efba91d3d0b7eebd98c",
+      "title": "第0149集 舍利子",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 116595.698,
+      "chapterEnd": 117466.168,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 117431.272,
+        "end": 117466.168
+      },
+      "start": 117431.272,
+      "end": 117466.168,
+      "coreRange": [
+        117431.272,
+        117466.168
+      ],
+      "fullRange": [
+        117431.272,
+        117466.168
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "66b5dd3cea7eb984c871af178cd18168cb48bb43852a18394cb8c856fee7d85b",
+      "chapterId": "e1349f310add5bbb80503180ae8fa6e1e6d13b975fdc06a0eccf714f1ac31ae3",
+      "title": "第0198集 多了个儿子",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 156712.073,
+      "chapterEnd": 157607.195374,
+      "status": "none",
+      "tier": "L2+L3-m4b-drift-none",
+      "reason": "m4b-intro-finished-before-chapter-start"
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "66b5dd3cea7eb984c871af178cd18168cb48bb43852a18394cb8c856fee7d85b",
+      "chapterId": "e1349f310add5bbb80503180ae8fa6e1e6d13b975fdc06a0eccf714f1ac31ae3",
+      "title": "第0198集 多了个儿子",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 156712.073,
+      "chapterEnd": 157607.195374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-outro-to-chapter-end",
+      "range": {
+        "start": 157596.477,
+        "end": 157607.195
+      },
+      "start": 157596.477,
+      "end": 157607.195,
+      "coreRange": [
+        157596.477,
+        157607.195
+      ],
+      "fullRange": [
+        157596.477,
+        157607.195
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "6b4a3fd0c36d8383aa43771a2cb94266d7e08dc496880bedcf79caa4d10951b1",
+      "chapterId": "e78b6696bf83a552a369f72c92bd1d5e6beaab95cdf6cf36a68abcdeb9f7f72f",
+      "title": "第1399集 规则",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 157607.195374,
+      "chapterEnd": 158364.769374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 157607.1954,
+        "end": 157631.947
+      },
+      "start": 157607.1954,
+      "end": 157631.947,
+      "coreRange": [
+        157607.1954,
+        157631.947
+      ],
+      "fullRange": [
+        157607.1954,
+        157631.947
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第千三百九十九集",
+          "onset": 157632.097
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "6b4a3fd0c36d8383aa43771a2cb94266d7e08dc496880bedcf79caa4d10951b1",
+      "chapterId": "e78b6696bf83a552a369f72c92bd1d5e6beaab95cdf6cf36a68abcdeb9f7f72f",
+      "title": "第1399集 规则",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 157607.195374,
+      "chapterEnd": 158364.769374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-outro-to-chapter-end",
+      "range": {
+        "start": 158354.113,
+        "end": 158364.769
+      },
+      "start": 158354.113,
+      "end": 158364.769,
+      "coreRange": [
+        158354.113,
+        158364.769
+      ],
+      "fullRange": [
+        158354.113,
+        158364.769
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "70fa900aa499679afa3937d74f7312e4b779ae1e4bbdc7f7c3ba258c4397e4ab",
+      "chapterId": "ab50c598d7fa62edd2ec56304ebdec4aace84c3fb84285d14c5a7338accd3793",
+      "title": "第1440集 人间闲逛",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 185433.758374,
+      "chapterEnd": 185972.275374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 185433.7584,
+        "end": 185451.87
+      },
+      "start": 185433.7584,
+      "end": 185451.87,
+      "coreRange": [
+        185433.7584,
+        185451.87
+      ],
+      "fullRange": [
+        185433.7584,
+        185451.87
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一千四百四十集",
+          "onset": 185452.048
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "70fa900aa499679afa3937d74f7312e4b779ae1e4bbdc7f7c3ba258c4397e4ab",
+      "chapterId": "ab50c598d7fa62edd2ec56304ebdec4aace84c3fb84285d14c5a7338accd3793",
+      "title": "第1440集 人间闲逛",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 185433.758374,
+      "chapterEnd": 185972.275374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 185955.059,
+        "end": 185972.275
+      },
+      "start": 185955.059,
+      "end": 185972.275,
+      "coreRange": [
+        185955.059,
+        185972.275
+      ],
+      "fullRange": [
+        185955.059,
+        185972.275
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "0da11dfa839f54adfb54972eb4caefc5f7ced9467bb887baa8e38fa38d78ec9f",
+      "chapterId": "933ce91b24a6999cb0b5d1bfd641e2996723e07192d17ed7694f487cda7c5bb3",
+      "title": "第1482集 旺财",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 212194.753374,
+      "chapterEnd": 212702.341374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 212194.7534,
+        "end": 212206.17
+      },
+      "start": 212194.7534,
+      "end": 212206.17,
+      "coreRange": [
+        212194.7534,
+        212206.17
+      ],
+      "fullRange": [
+        212194.7534,
+        212206.17
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一千四百八十二计",
+          "onset": 212206.291
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "0da11dfa839f54adfb54972eb4caefc5f7ced9467bb887baa8e38fa38d78ec9f",
+      "chapterId": "933ce91b24a6999cb0b5d1bfd641e2996723e07192d17ed7694f487cda7c5bb3",
+      "title": "第1482集 旺财",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 212194.753374,
+      "chapterEnd": 212702.341374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 212678.773,
+        "end": 212702.341
+      },
+      "start": 212678.773,
+      "end": 212702.341,
+      "coreRange": [
+        212678.773,
+        212702.341
+      ],
+      "fullRange": [
+        212678.773,
+        212702.341
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "4963c4941fd3f60515b7fedb5266f19b0633c9b0a54779dadee065e3c3438705",
+      "chapterId": "86e476bb1127d34854f4cb625bafffe8475369c62e15b017f173789b7c52c27f",
+      "title": "第1523集 我到底算是什么",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 237285.588374,
+      "chapterEnd": 237727.417374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 237285.5884,
+        "end": 237289.268
+      },
+      "start": 237285.5884,
+      "end": 237289.268,
+      "coreRange": [
+        237285.5884,
+        237289.268
+      ],
+      "fullRange": [
+        237285.5884,
+        237289.268
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一千五百二十三集",
+          "onset": 237289.418
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "4963c4941fd3f60515b7fedb5266f19b0633c9b0a54779dadee065e3c3438705",
+      "chapterId": "86e476bb1127d34854f4cb625bafffe8475369c62e15b017f173789b7c52c27f",
+      "title": "第1523集 我到底算是什么",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 237285.588374,
+      "chapterEnd": 237727.417374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 237696.745,
+        "end": 237727.417
+      },
+      "start": 237696.745,
+      "end": 237727.417,
+      "coreRange": [
+        237696.745,
+        237727.417
+      ],
+      "fullRange": [
+        237696.745,
+        237727.417
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "4c157b52937a091f71313c8d0db4d5e39de18eb5c87c2efeb1431283e266788a",
+      "chapterId": "692ced610cffbbd404086124e523ae5fb08ad35ed48fdcc18fcf72d2e9125cc4",
+      "title": "第1564集 最终章",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 262938.205374,
+      "chapterEnd": 264076.498707,
+      "status": "none",
+      "tier": "L2+L3-m4b-drift-none",
+      "reason": "m4b-intro-finished-before-chapter-start"
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "4c157b52937a091f71313c8d0db4d5e39de18eb5c87c2efeb1431283e266788a",
+      "chapterId": "692ced610cffbbd404086124e523ae5fb08ad35ed48fdcc18fcf72d2e9125cc4",
+      "title": "第1564集 最终章",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 262938.205374,
+      "chapterEnd": 264076.498707,
+      "status": "present",
+      "tier": "L2+L3-tail-promo",
+      "reason": "standalone-tail-book-promo-to-chapter-end",
+      "range": {
+        "start": 263973.667,
+        "end": 264076.4987
+      },
+      "start": 263973.667,
+      "end": 264076.4987,
+      "coreRange": [
+        263973.667,
+        264076.4987
+      ],
+      "fullRange": [
+        263973.667,
+        264076.4987
+      ]
+    }
+  ]
+}

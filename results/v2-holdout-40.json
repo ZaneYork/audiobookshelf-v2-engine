@@ -1,0 +1,1067 @@
+{
+  "version": 1,
+  "engineVersion": "v2.0.0",
+  "split": "holdout-40",
+  "coordinateSystem": "book-absolute",
+  "frozenAt": "2026-11-24T18:06:07.384982+00:00",
+  "engineWallSeconds": 1.0604,
+  "summary": {
+    "totalEdges": 40,
+    "trueZeroAsrL1Edges": 0,
+    "l2TranscribedEdges": 40,
+    "measuredL2WallSecondsOnUnresolvedByL1": 240.47,
+    "statusCounts": {
+      "present": 27,
+      "none": 13
+    },
+    "tierCounts": {
+      "L2+L3-anchor": 8,
+      "L3-none-detector": 9,
+      "L1+L2+L3-m4b": 18,
+      "L3-music-track-guard": 2,
+      "L2+L3-m4b-drift-none": 2,
+      "L1+L3-m4b-fallback": 1
+    },
+    "externalLlmCalls": 0
+  },
+  "rows": [
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "9749e801ff5598c716636d467dbb02030bb06532438ce283fa331f7807ca388a",
+      "chapterId": "f46b0a53fb0db38cdba06a402d050d8c5ba34b2746f11529a57309e1d596fd74",
+      "title": "诡秘之主0016-再次上门",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 10138.967,
+      "chapterEnd": 10841.35,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 10138.967,
+        "end": 10160.373
+      },
+      "start": 10138.967,
+      "end": 10160.373,
+      "coreRange": [
+        10138.967,
+        10151.445
+      ],
+      "fullRange": [
+        10138.967,
+        10160.373
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第十六集",
+          "onset": 10160.553
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "9749e801ff5598c716636d467dbb02030bb06532438ce283fa331f7807ca388a",
+      "chapterId": "f46b0a53fb0db38cdba06a402d050d8c5ba34b2746f11529a57309e1d596fd74",
+      "title": "诡秘之主0016-再次上门",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 10138.967,
+      "chapterEnd": 10841.35,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "1f3d45319c2c59d798cf3254061a68288ebc179a85fcb333614b57966933c739",
+      "chapterId": "181078487a6010f12d9ebb920460cc36b001dc576eaa3352df75d4232dd9f6c9",
+      "title": "诡秘之主0036-终于出手了？",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 23607.62,
+      "chapterEnd": 24167.061,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 23607.62,
+        "end": 23628.386
+      },
+      "start": 23607.62,
+      "end": 23628.386,
+      "coreRange": [
+        23607.62,
+        23619.436
+      ],
+      "fullRange": [
+        23607.62,
+        23628.386
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第三十六集",
+          "onset": 23628.566
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "1f3d45319c2c59d798cf3254061a68288ebc179a85fcb333614b57966933c739",
+      "chapterId": "181078487a6010f12d9ebb920460cc36b001dc576eaa3352df75d4232dd9f6c9",
+      "title": "诡秘之主0036-终于出手了？",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 23607.62,
+      "chapterEnd": 24167.061,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "6189f2176b02388eaf24a472dcf5c43be1c82091a9f493f6d7fb8cd92fef0e8c",
+      "chapterId": "18ce64d5aabe1cbc9607b52b13c7a5f2304d16a368c69292b57c7b505ef7373c",
+      "title": "诡秘之主0081-亵渎石板",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 50948.573,
+      "chapterEnd": 51527.844,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 50948.573,
+        "end": 50969.563
+      },
+      "start": 50948.573,
+      "end": 50969.563,
+      "coreRange": [
+        50948.573,
+        50960.891
+      ],
+      "fullRange": [
+        50948.573,
+        50969.563
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第八十一集",
+          "onset": 50969.743
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "6189f2176b02388eaf24a472dcf5c43be1c82091a9f493f6d7fb8cd92fef0e8c",
+      "chapterId": "18ce64d5aabe1cbc9607b52b13c7a5f2304d16a368c69292b57c7b505ef7373c",
+      "title": "诡秘之主0081-亵渎石板",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 50948.573,
+      "chapterEnd": 51527.844,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "a566d47112ef6509e88a3663eb6425f609e1087492a6aa76e56fc2d6c789fd42",
+      "chapterId": "4ed43879a71d8610c4b1583bb62cdd2a08fc5083c642c30bbf0ff00680587e81",
+      "title": "诡秘之主0131-赞叹",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 80158.167,
+      "chapterEnd": 80693.924,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "include-pre-intro-character-skit+studio-intro-with-bgm",
+      "range": {
+        "start": 80158.167,
+        "end": 80175.287
+      },
+      "start": 80158.167,
+      "end": 80175.287,
+      "coreRange": [
+        80158.167,
+        80175.287
+      ],
+      "fullRange": [
+        80158.167,
+        80175.287
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一百三十一集",
+          "onset": 80175.437
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "a566d47112ef6509e88a3663eb6425f609e1087492a6aa76e56fc2d6c789fd42",
+      "chapterId": "4ed43879a71d8610c4b1583bb62cdd2a08fc5083c642c30bbf0ff00680587e81",
+      "title": "诡秘之主0131-赞叹",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 80158.167,
+      "chapterEnd": 80693.924,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "de28df580daf9d3164a198199ab6945f1a52975524160ff6f92c10db989f123e",
+      "chapterId": "7affc2b093cf288c6dbfa4123107832751056fd1d7fe1c9423cda4438c5a1e36",
+      "title": "诡秘之主0181-失控者（二）",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 107285.49,
+      "chapterEnd": 107765.473,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 107285.49,
+        "end": 107304.498
+      },
+      "start": 107285.49,
+      "end": 107304.498,
+      "coreRange": [
+        107285.49,
+        107297.68
+      ],
+      "fullRange": [
+        107285.49,
+        107304.498
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一百八十一集",
+          "onset": 107304.648
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "de28df580daf9d3164a198199ab6945f1a52975524160ff6f92c10db989f123e",
+      "chapterId": "7affc2b093cf288c6dbfa4123107832751056fd1d7fe1c9423cda4438c5a1e36",
+      "title": "诡秘之主0181-失控者（二）",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 107285.49,
+      "chapterEnd": 107765.473,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "a22f7802b5077b7558e65b0cb46d5edd1a8da62a112d71cec837b6307eee4f2a",
+      "chapterId": "0001f9b9b02889b57b1655ba7798b1e0ff5131f31daae197d229f511a8a71e93",
+      "title": "诡秘之主1882-迫切感",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 131279.892,
+      "chapterEnd": 131848.25,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 131279.892,
+        "end": 131318.546
+      },
+      "start": 131279.892,
+      "end": 131318.546,
+      "coreRange": [
+        131279.892,
+        131301.426
+      ],
+      "fullRange": [
+        131279.892,
+        131318.546
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一千八百八十二集",
+          "onset": 131318.726
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "a22f7802b5077b7558e65b0cb46d5edd1a8da62a112d71cec837b6307eee4f2a",
+      "chapterId": "0001f9b9b02889b57b1655ba7798b1e0ff5131f31daae197d229f511a8a71e93",
+      "title": "诡秘之主1882-迫切感",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 131279.892,
+      "chapterEnd": 131848.25,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "affa47a47684bb8bda57d76296210e3b52a49d79ca26bbdc2ed5483157b56ab6",
+      "chapterId": "31d4cb0803ff7c4c7e4f875269d6a29f265229d318dab124541d00343e9d2770",
+      "title": "诡秘之主1927-使者",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 154578.711,
+      "chapterEnd": 155056.0,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 154578.711,
+        "end": 154598.711
+      },
+      "start": 154578.711,
+      "end": 154598.711,
+      "coreRange": [
+        154578.711,
+        154591.863
+      ],
+      "fullRange": [
+        154578.711,
+        154598.711
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一千九百二十七集",
+          "onset": 154598.861
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "affa47a47684bb8bda57d76296210e3b52a49d79ca26bbdc2ed5483157b56ab6",
+      "chapterId": "31d4cb0803ff7c4c7e4f875269d6a29f265229d318dab124541d00343e9d2770",
+      "title": "诡秘之主1927-使者",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 154578.711,
+      "chapterEnd": 155056.0,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "8d2a1be1662893bb509000a9128bcb2d6f3fd2b46a45501fdf783ca3ee301904",
+      "chapterId": "c3c8a2445fea5801cedb5bf558e8fd91502bdb14493338c5952b377d99a92e75",
+      "title": "诡秘之主1972-梦中",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 178083.823,
+      "chapterEnd": 178571.886,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-plus-bounded-tagline-before-chapter",
+      "range": {
+        "start": 178083.823,
+        "end": 178122.127
+      },
+      "start": 178083.823,
+      "end": 178122.127,
+      "coreRange": [
+        178083.823,
+        178105.199
+      ],
+      "fullRange": [
+        178083.823,
+        178122.127
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": true,
+        "chapterMarkerProtected": {
+          "text": "第一千九百七十二集",
+          "onset": 178122.277
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "8d2a1be1662893bb509000a9128bcb2d6f3fd2b46a45501fdf783ca3ee301904",
+      "chapterId": "c3c8a2445fea5801cedb5bf558e8fd91502bdb14493338c5952b377d99a92e75",
+      "title": "诡秘之主1972-梦中",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 178083.823,
+      "chapterEnd": 178571.886,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "319b207360923be89c2be57b61875393b430a1d9ddbae0f34f1ce9fcd31dd012",
+      "chapterId": "9dde8ad677395bfb91ff74b3e4e8379170e2d79033e769ebb2673dc873a93809",
+      "title": "诡秘之主2047-去面对",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 216112.68,
+      "chapterEnd": 216651.038,
+      "status": "present",
+      "tier": "L2+L3-anchor",
+      "reason": "include-pre-intro-character-skit+studio-intro-with-bgm",
+      "range": {
+        "start": 216112.68,
+        "end": 216136.072
+      },
+      "start": 216112.68,
+      "end": 216136.072,
+      "coreRange": [
+        216112.68,
+        216136.072
+      ],
+      "fullRange": [
+        216112.68,
+        216136.072
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第两千零四十七集",
+          "onset": 216136.222
+        }
+      }
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "319b207360923be89c2be57b61875393b430a1d9ddbae0f34f1ce9fcd31dd012",
+      "chapterId": "9dde8ad677395bfb91ff74b3e4e8379170e2d79033e769ebb2673dc873a93809",
+      "title": "诡秘之主2047-去面对",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 216112.68,
+      "chapterEnd": 216651.038,
+      "status": "none",
+      "tier": "L3-none-detector",
+      "reason": "coherent-closing-story-body"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "60729f16e01b0ecd293b8548ffa96d2b79adb519518823dcaa7d9d334e75ca3c",
+      "chapterId": "46285323e800a0bf0d077879bbc8259c55c93111766926dd4a4e79d36141436e",
+      "title": "诡秘之主0000-世界观主题音乐《神战遗迹》",
+      "kind": "intro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 219608.019,
+      "chapterEnd": 219718.803,
+      "status": "none",
+      "tier": "L3-music-track-guard",
+      "reason": "bonus-theme-music-track-preserved"
+    },
+    {
+      "bookId": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+      "unitId": "60729f16e01b0ecd293b8548ffa96d2b79adb519518823dcaa7d9d334e75ca3c",
+      "chapterId": "46285323e800a0bf0d077879bbc8259c55c93111766926dd4a4e79d36141436e",
+      "title": "诡秘之主0000-世界观主题音乐《神战遗迹》",
+      "kind": "outro",
+      "assetRevision": "caef5f10b40f7964b35d52d655d1b879d89be2e7fc2165ca835f731dc95faf66",
+      "chapterStart": 219608.019,
+      "chapterEnd": 219718.803,
+      "status": "none",
+      "tier": "L3-music-track-guard",
+      "reason": "bonus-theme-music-track-preserved"
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "4a980c3798d09e2872c55da73cf0a00047bb4865449006f9bee5e8c2cdc2e1ff",
+      "chapterId": "4df333fdd6740270f5d711a86b17b434859f0ac29494378e592d48662bb4e8e8",
+      "title": "第0024集 见鬼的醉汉",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 19751.771,
+      "chapterEnd": 20386.279,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 19751.771,
+        "end": 19772.091
+      },
+      "start": 19751.771,
+      "end": 19772.091,
+      "coreRange": [
+        19751.771,
+        19772.091
+      ],
+      "fullRange": [
+        19751.771,
+        19772.091
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第二十四集",
+          "onset": 19772.241
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "4a980c3798d09e2872c55da73cf0a00047bb4865449006f9bee5e8c2cdc2e1ff",
+      "chapterId": "4df333fdd6740270f5d711a86b17b434859f0ac29494378e592d48662bb4e8e8",
+      "title": "第0024集 见鬼的醉汉",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 19751.771,
+      "chapterEnd": 20386.279,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 20371.527,
+        "end": 20386.279
+      },
+      "start": 20371.527,
+      "end": 20386.279,
+      "coreRange": [
+        20371.527,
+        20386.279
+      ],
+      "fullRange": [
+        20371.527,
+        20386.279
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "3d07bf9c0c2bb0a0c3761515aa2e843009d6eaaa67297306e2a11cb0df7b7202",
+      "chapterId": "d1f958ab5c4da5c609787502221759af54f0a1b81e8ecabf19fa6963ddf4cebc",
+      "title": "第0025集 谁在操控我",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 20386.279,
+      "chapterEnd": 21504.877,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 20386.279,
+        "end": 20406.535
+      },
+      "start": 20386.279,
+      "end": 20406.535,
+      "coreRange": [
+        20386.279,
+        20406.535
+      ],
+      "fullRange": [
+        20386.279,
+        20406.535
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第二十五集",
+          "onset": 20406.685
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "3d07bf9c0c2bb0a0c3761515aa2e843009d6eaaa67297306e2a11cb0df7b7202",
+      "chapterId": "d1f958ab5c4da5c609787502221759af54f0a1b81e8ecabf19fa6963ddf4cebc",
+      "title": "第0025集 谁在操控我",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 20386.279,
+      "chapterEnd": 21504.877,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 21490.031,
+        "end": 21504.877
+      },
+      "start": 21490.031,
+      "end": 21504.877,
+      "coreRange": [
+        21490.031,
+        21504.877
+      ],
+      "fullRange": [
+        21490.031,
+        21504.877
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "5e677f3e9b17571be8c889ed1f3bd71e9d0c44e50a078094e8c85213690a1bcb",
+      "chapterId": "dfcef0a2ba213c320908e9a89666d44ddf0d34d78c6f3ee2e68482c2e0785899",
+      "title": "第0074集 女孩怎么了",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 60184.308,
+      "chapterEnd": 60927.393,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 60184.308,
+        "end": 60196.32
+      },
+      "start": 60184.308,
+      "end": 60196.32,
+      "coreRange": [
+        60184.308,
+        60196.32
+      ],
+      "fullRange": [
+        60184.308,
+        60196.32
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第七十四集",
+          "onset": 60196.458
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "5e677f3e9b17571be8c889ed1f3bd71e9d0c44e50a078094e8c85213690a1bcb",
+      "chapterId": "dfcef0a2ba213c320908e9a89666d44ddf0d34d78c6f3ee2e68482c2e0785899",
+      "title": "第0074集 女孩怎么了",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 60184.308,
+      "chapterEnd": 60927.393,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 60904.593,
+        "end": 60927.393
+      },
+      "start": 60904.593,
+      "end": 60927.393,
+      "coreRange": [
+        60904.593,
+        60927.393
+      ],
+      "fullRange": [
+        60904.593,
+        60927.393
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "a529f9273d87fd8d4e44b33bd28ef41caf7bed4b32b27895b3a61afeeae71556",
+      "chapterId": "3fea7ac970845dd07391a274153667445a8b229ed559fa2dbb327bee591f8801",
+      "title": "第0124集 不属于活人的杀戮",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 97219.898,
+      "chapterEnd": 98090.228,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 97219.898,
+        "end": 97224.058
+      },
+      "start": 97219.898,
+      "end": 97224.058,
+      "coreRange": [
+        97219.898,
+        97224.058
+      ],
+      "fullRange": [
+        97219.898,
+        97224.058
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一百二十四集",
+          "onset": 97224.208
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "a529f9273d87fd8d4e44b33bd28ef41caf7bed4b32b27895b3a61afeeae71556",
+      "chapterId": "3fea7ac970845dd07391a274153667445a8b229ed559fa2dbb327bee591f8801",
+      "title": "第0124集 不属于活人的杀戮",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 97219.898,
+      "chapterEnd": 98090.228,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 98059.364,
+        "end": 98090.228
+      },
+      "start": 98059.364,
+      "end": 98090.228,
+      "coreRange": [
+        98059.364,
+        98090.228
+      ],
+      "fullRange": [
+        98059.364,
+        98090.228
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "645b6552f39a411746ce8ab675dc278dd0cc9993df3646fcc1dd686b194024fa",
+      "chapterId": "c7d44ecf35367f98d68718ebd6b06de84f9784ff1d6fddd8135fd2f9bf9b3404",
+      "title": "第0174集 体贴的老板",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 136920.962,
+      "chapterEnd": 137525.842,
+      "status": "none",
+      "tier": "L2+L3-m4b-drift-none",
+      "reason": "m4b-intro-finished-before-chapter-start"
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "645b6552f39a411746ce8ab675dc278dd0cc9993df3646fcc1dd686b194024fa",
+      "chapterId": "c7d44ecf35367f98d68718ebd6b06de84f9784ff1d6fddd8135fd2f9bf9b3404",
+      "title": "第0174集 体贴的老板",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 136920.962,
+      "chapterEnd": 137525.842,
+      "status": "present",
+      "tier": "L1+L3-m4b-fallback",
+      "reason": "l1-outro-template-verified",
+      "range": {
+        "start": 137486.992,
+        "end": 137521.714
+      },
+      "start": 137486.992,
+      "end": 137521.714,
+      "coreRange": [
+        137486.992,
+        137521.714
+      ],
+      "fullRange": [
+        137486.992,
+        137521.714
+      ],
+      "evidence": {
+        "l1ClusterId": "tmpl-int-d0ca80bec7ff",
+        "l1Similarity": 0.9518
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "9ec1360684ee114b8d00b08b322f79489fff7fa5c1142b255908182ed11d550d",
+      "chapterId": "7c1ab95d25e3aeb7e2bea211db10b60d2136f055d64e646614966d86dec4494e",
+      "title": "第1419集 老带报告",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 170784.706374,
+      "chapterEnd": 171423.766374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 170784.7064,
+        "end": 170806.32
+      },
+      "start": 170784.7064,
+      "end": 170806.32,
+      "coreRange": [
+        170784.7064,
+        170806.32
+      ],
+      "fullRange": [
+        170784.7064,
+        170806.32
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一千四百一十九集",
+          "onset": 170806.456
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "9ec1360684ee114b8d00b08b322f79489fff7fa5c1142b255908182ed11d550d",
+      "chapterId": "7c1ab95d25e3aeb7e2bea211db10b60d2136f055d64e646614966d86dec4494e",
+      "title": "第1419集 老带报告",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 170784.706374,
+      "chapterEnd": 171423.766374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 171409.91,
+        "end": 171423.766
+      },
+      "start": 171409.91,
+      "end": 171423.766,
+      "coreRange": [
+        171409.91,
+        171423.766
+      ],
+      "fullRange": [
+        171409.91,
+        171423.766
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "5ee925cede5390131f18e5a44c43db65140943a188237bffcdeeafde543f42f2",
+      "chapterId": "bac369f77ef1c3651262f63d75efac617f1bc490ece60f99d2e46df1e0e2c7df",
+      "title": "第1420集 窥见",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 171423.766374,
+      "chapterEnd": 171955.689374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 171423.7664,
+        "end": 171445.044
+      },
+      "start": 171423.7664,
+      "end": 171445.044,
+      "coreRange": [
+        171423.7664,
+        171445.044
+      ],
+      "fullRange": [
+        171423.7664,
+        171445.044
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "一千四百二十集",
+          "onset": 171445.284
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "5ee925cede5390131f18e5a44c43db65140943a188237bffcdeeafde543f42f2",
+      "chapterId": "bac369f77ef1c3651262f63d75efac617f1bc490ece60f99d2e46df1e0e2c7df",
+      "title": "第1420集 窥见",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 171423.766374,
+      "chapterEnd": 171955.689374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 171941.641,
+        "end": 171955.689
+      },
+      "start": 171941.641,
+      "end": 171955.689,
+      "coreRange": [
+        171941.641,
+        171955.689
+      ],
+      "fullRange": [
+        171941.641,
+        171955.689
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "a7e1c24a58eca6993eb12816a055deb0ae4c05afede21ddd7a6a6253c56d8a87",
+      "chapterId": "93aeec60effb434b0b921ab26f8f5d524df7ec14e6638b5d545806983731a490",
+      "title": "第1461集 被发现了吗",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 198970.853374,
+      "chapterEnd": 199638.380374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 198970.8534,
+        "end": 198985.413
+      },
+      "start": 198970.8534,
+      "end": 198985.413,
+      "coreRange": [
+        198970.8534,
+        198985.413
+      ],
+      "fullRange": [
+        198970.8534,
+        198985.413
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一千四百六十一集",
+          "onset": 198985.563
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "a7e1c24a58eca6993eb12816a055deb0ae4c05afede21ddd7a6a6253c56d8a87",
+      "chapterId": "93aeec60effb434b0b921ab26f8f5d524df7ec14e6638b5d545806983731a490",
+      "title": "第1461集 被发现了吗",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 198970.853374,
+      "chapterEnd": 199638.380374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 199617.756,
+        "end": 199638.38
+      },
+      "start": 199617.756,
+      "end": 199638.38,
+      "coreRange": [
+        199617.756,
+        199638.38
+      ],
+      "fullRange": [
+        199617.756,
+        199638.38
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "fc34f328f2e9bf94284cd8f646d7b2aba82de3529a97288d4601f93edfac4158",
+      "chapterId": "0d146703de04821932e90caf3a679104107ca2de1c471c5ffb8c101aa6f35856",
+      "title": "第1503集 三选一",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 224667.305374,
+      "chapterEnd": 225318.811374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-cross-chapter-split+snap-to-chapter-start-bgm+studio-intro-with-bgm",
+      "range": {
+        "start": 224667.3054,
+        "end": 224675.625
+      },
+      "start": 224667.3054,
+      "end": 224675.625,
+      "coreRange": [
+        224667.3054,
+        224675.625
+      ],
+      "fullRange": [
+        224667.3054,
+        224675.625
+      ],
+      "evidence": {
+        "preservedColdOpen": false,
+        "usedFullPostIntroBlock": false,
+        "chapterMarkerProtected": {
+          "text": "第一千五百零三集",
+          "onset": 224675.775
+        }
+      }
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "fc34f328f2e9bf94284cd8f646d7b2aba82de3529a97288d4601f93edfac4158",
+      "chapterId": "0d146703de04821932e90caf3a679104107ca2de1c471c5ffb8c101aa6f35856",
+      "title": "第1503集 三选一",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 224667.305374,
+      "chapterEnd": 225318.811374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 225291.371,
+        "end": 225318.811
+      },
+      "start": 225291.371,
+      "end": 225318.811,
+      "coreRange": [
+        225291.371,
+        225318.811
+      ],
+      "fullRange": [
+        225291.371,
+        225318.811
+      ]
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "529e12e81e8e8528fb25c43998a3a2d2a169aee97eaa5b132dae490bebcab2bd",
+      "chapterId": "aec0fc24356625f4ae02a12f7a6cf00eaa0a167bfe777130191e6a16ae2b5096",
+      "title": "第1544集 一溃千里",
+      "kind": "intro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 250505.268374,
+      "chapterEnd": 250910.874374,
+      "status": "none",
+      "tier": "L2+L3-m4b-drift-none",
+      "reason": "m4b-intro-finished-before-chapter-start"
+    },
+    {
+      "bookId": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+      "unitId": "529e12e81e8e8528fb25c43998a3a2d2a169aee97eaa5b132dae490bebcab2bd",
+      "chapterId": "aec0fc24356625f4ae02a12f7a6cf00eaa0a167bfe777130191e6a16ae2b5096",
+      "title": "第1544集 一溃千里",
+      "kind": "outro",
+      "assetRevision": "961b6093a489062b79c55eea690ce85dca617d0712bdffb9986f7e29d1a35d14",
+      "chapterStart": 250505.268374,
+      "chapterEnd": 250910.874374,
+      "status": "present",
+      "tier": "L1+L2+L3-m4b",
+      "reason": "m4b-drifted-transition-split-at-chapter-end",
+      "range": {
+        "start": 250876.812,
+        "end": 250910.874
+      },
+      "start": 250876.812,
+      "end": 250910.874,
+      "coreRange": [
+        250876.812,
+        250910.874
+      ],
+      "fullRange": [
+        250876.812,
+        250910.874
+      ]
+    }
+  ]
+}

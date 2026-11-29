@@ -1,0 +1,495 @@
+{
+  "auditPhase": "Phase 3 — Minimalist UI/UX Redesign, App Sync & APK Rebuild, and Live :58956 Visual/Functional Audit",
+  "verifiedAt": "2026-11-25T01:06:59.025669+00:00",
+  "verdict": "PASS",
+  "zeroDefectsRemaining": true,
+  "fixLoopsResolvedDuringPhase3": [
+    {
+      "boardSeq": "47 -> 48",
+      "defect": "server/server/boundaries/preview.js:6 gated /boundary-preview on req.user.isAdminOrUp, returning HTTP 403 when non-admin editor abs-ui-editor (canUpdate: true, isAdminOrUp: false) clicked inline ▶ quick audition.",
+      "resolution": "Fixed in server commit c68d8ff6405d73d678acba026041328ce6a516e3 (if (!req.user?.canUpdate) return res.sendStatus(403)) with Mocha regression test covering non-admin editor RIFF WAV streaming + 403 non-editor rejection; verified live via Playwright (<audio> blob loaded, readyState=4, duration=9.0s)."
+    }
+  ],
+  "visualInspection": {
+    "screenshotsInspectedDirectly": {
+      "chapters": {
+        "path": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-chapters.png",
+        "bytes": 580519,
+        "sha256": "33a3496b69a5b7e112520fa526f453ba1a61066c004746737aca78f54a2c7d31"
+      },
+      "inlineEdit": {
+        "path": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-inline-edit.png",
+        "bytes": 494646,
+        "sha256": "a81e277b601906b7c832d3fec93bb7bdf6c24909deb8f658049c1e576f6080f3"
+      },
+      "rules": {
+        "path": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-rules.png",
+        "bytes": 480448,
+        "sha256": "e0818dcb408342bdd246537769567fc970a9471c001568574eef639a6d84edd2"
+      },
+      "mobile375": {
+        "path": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-mobile-375.png",
+        "bytes": 151389,
+        "sha256": "f94354cc2853f1bbc1b7ff45011294f9d2ff938fa7ce781cfdee9778a000cbe3"
+      }
+    },
+    "zeroRuleWallOnFirstOpen": true,
+    "zeroRawInternalHashesAcrossAll6Books": true,
+    "zeroDuplicateConfirmedLabelsAcrossAll6Books": true,
+    "summaryBarWithEmbeddedPersonalSkipToggle": true,
+    "segmentedSubTabsDefaultToChapterResults": true,
+    "inlineQuickAuditionStickyBarVerified": true,
+    "symmetricalTwoRowInlineEditorVerified": true,
+    "collapsedRuleCardsWithHitBadgesAndCollapsedAdvancedDetails": true,
+    "mobile375ZeroHorizontalOverflow": {
+      "viewportWidth": 375,
+      "viewportHeight": 812,
+      "docScrollWidth": 375,
+      "docClientWidth": 375,
+      "bodyScrollWidth": 375,
+      "bodyClientWidth": 375,
+      "bv2RootScrollWidth": 349,
+      "bv2RootClientWidth": 349,
+      "reviewScrollWidth": 349,
+      "reviewClientWidth": 349,
+      "firstRowScrollWidth": 349,
+      "firstRowClientWidth": 349,
+      "zeroHorizontalOverflow": true
+    }
+  },
+  "repositoriesAndTests": {
+    "server": {
+      "git": {
+        "branch": "feat/recognition-v2-20261124",
+        "headSha": "c68d8ff6405d73d678acba026041328ce6a516e3",
+        "clean": true,
+        "statusPorcelain": "",
+        "externalSymlinks": []
+      },
+      "mochaSuite": {
+        "exitCode": 0,
+        "passingLine": "607 passing (12s)",
+        "failingLines": []
+      },
+      "clientDist": {
+        "fileCount": 281,
+        "staleWorktreeLeaks": [],
+        "phase3MarkersCompiled": {
+          "BoundaryPersonalSkipToggle": true,
+          "BoundaryTabChapters": true,
+          "BoundaryTabRules": true,
+          "BoundaryBtnFineTune": true,
+          "BoundarySourceAcoustic": true,
+          "BoundarySaveAndSync": true,
+          "bv2-subtabs": true,
+          "bv2-inline-editor": true,
+          "ar2-card": true,
+          "showEditModalOnTab": true
+        },
+        "allPhase3MarkersPresent": true,
+        "gitCleanAfterMocha": true
+      }
+    },
+    "appAndApk": {
+      "git": {
+        "branch": "feat/recognition-v2-20261124",
+        "headSha": "846a71dbe0355d2521930729a39c8a5057e06c76",
+        "clean": true,
+        "statusPorcelain": "",
+        "externalSymlinks": []
+      },
+      "uiSyncParity": {
+        "components": {
+          "components/boundaries/Review.vue": {
+            "serverClientSha256": "8f9c24adf27c73a84ea55de81c3f4e6276e484178a26a0916381292520f249c6",
+            "appSha256": "8f9c24adf27c73a84ea55de81c3f4e6276e484178a26a0916381292520f249c6",
+            "byteIdentical": true
+          },
+          "components/boundaries/AlbumRules.vue": {
+            "serverClientSha256": "e04255d56fb778b2b5fafc2f5d8112a8e0244880c3f1f493439c3dcc5b3babfc",
+            "appSha256": "e04255d56fb778b2b5fafc2f5d8112a8e0244880c3f1f493439c3dcc5b3babfc",
+            "byteIdentical": true
+          }
+        },
+        "i18n": {
+          "zh-cn.json": {
+            "serverBoundaryKeyCount": 267,
+            "appTotalKeyCount": 655,
+            "mismatchedOrMissingBoundaryKeys": [],
+            "allServerBoundaryKeysIdenticalInApp": true
+          },
+          "en-us.json": {
+            "serverBoundaryKeyCount": 267,
+            "appTotalKeyCount": 655,
+            "mismatchedOrMissingBoundaryKeys": [],
+            "allServerBoundaryKeysIdenticalInApp": true
+          }
+        }
+      },
+      "crossPlatformTests": {
+        "js": {
+          "exitCode": 0,
+          "output": "PASS: 26 shared boundary scenarios in JS (COALESCE_EPSILON=0.08s); malformed envelope is inert"
+        },
+        "swift": {
+          "exitCode": 0,
+          "output": "PASS: 26 shared boundary scenarios in Swift (COALESCE_EPSILON=0.08s)"
+        },
+        "kotlin": {
+          "exitCode": 0,
+          "gitCleanAfterRun": true
+        }
+      },
+      "apkSigning": {
+        "apkPath": "/Users/apple/Documents/abk/artifacts/audiobookshelf/recognition-v2-20261124-debug.apk",
+        "apkBytes": 18322340,
+        "apkSha256": "aa4a6381fcfe178df3c969368ce93439452ce806c948fecb726a8d620b26b14b",
+        "apksignerExitCode": 0,
+        "apksignerOutput": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: C=US, O=Android, CN=Android Debug\nSigner #1 certificate SHA-256 digest: 6bdf20457a76f00d970086290a2d866e9e632339d72ed7da1ae9940893db8bab\nSigner #1 certificate SHA-1 digest: 59ed4651d0f1bce1c072efc58bd162b81703384f\nSigner #1 certificate MD5 digest: 4039060283c05eeeaaf079dad25b487c\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 8fdc15faabc2c31f25f86fb38322fb94f408613b116e8fa272e1b77eeeab8f64\nSigner #1 public key SHA-1 digest: d3ec7aef327ef60a1724896480dce2bf86257d28\nSigner #1 public key MD5 digest: 6e323d9ff628aa021f5ca29a41b46d4e",
+        "matchesPersistentUserDebugKeystore": true
+      },
+      "apkBundledWebAssets": {
+        "distAssetCount": 195,
+        "apkPublicAssetCount": 198,
+        "mismatchedDistVsApk": [],
+        "mismatchedDistVsAndroidAssets": [],
+        "mismatchedDistVsIosPublic": [],
+        "capacitorRuntimeExtrasOnly": [
+          "cordova.js",
+          "cordova_plugins.js",
+          "plugins/cordova-plugin-screen-orientation/www/screenorientation.js"
+        ],
+        "staleWorktreeLeaks": [],
+        "phase3MarkersCompiledInApk": {
+          "BoundaryPersonalSkipToggle": true,
+          "BoundaryTabChapters": true,
+          "BoundaryTabRules": true,
+          "BoundaryBtnFineTune": true,
+          "BoundarySourceAcoustic": true,
+          "BoundarySaveAndSync": true,
+          "bv2-subtabs": true,
+          "bv2-inline-editor": true,
+          "ar2-card": true
+        },
+        "allPhase3MarkersPresent": true,
+        "nativeBoundaryPolicyInDex": true,
+        "envApkVerificationMatches": true
+      }
+    }
+  },
+  "liveService58956": {
+    "processAndHealth": {
+      "healthcheckStatus": 200,
+      "listenerPid": 29602,
+      "processCommand": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/env/bin/node /Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/start-v2-abs-server.cjs --workspace /Users/apple/Documents/abk/worktrees/v2-recon-20261124 --env-root /Users/apple/Documents/abk/worktrees/v2-recon-20261124/env --private-data /Users/apple/Documents/abk/private-formal-abs --port 58956 --with-local-asr",
+      "processCwd": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124",
+      "runningFromV2Worktree": true,
+      "controlServiceStatus": {
+        "pid": 29602,
+        "url": "http://127.0.0.1:58956/audiobookshelf",
+        "workspace": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124",
+        "privateData": "/Users/apple/Documents/abk/private-formal-abs",
+        "launcher": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/start-v2-abs-server.cjs",
+        "mode": "v2",
+        "startedAt": 1795568268.266071,
+        "running": true,
+        "health": 200
+      }
+    },
+    "backupAndSlimming": {
+      "backupDir": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/pre-v2-backup",
+      "backupPermissions": "0o700",
+      "llmConfigPreserved": {
+        "liveExists": true,
+        "backupExists": true,
+        "cmpByteIdentical": true,
+        "sizeUnchangedVsPrePhase2": true,
+        "inodeUnchangedVsPrePhase2": true,
+        "secretReadOrLogged": false
+      },
+      "userPreferencesIdenticalToPreUpgrade": {
+        "auto-user-03aa7b345cb6442155fcd8fdfded296fc4b9c35f3ee74b082a78468d6dfd4005.json": true,
+        "auto-user-58fb01199e32692d9f8f9819acbbf85ec5e5f3e7b47d1dee69934a5c139e882c.json": true,
+        "auto-user-93b780278d0f570c367825521a8057aa9b5f01f1e2975fe06748ced072d7de39.json": true,
+        "auto-user-9acba5cc002824ce015523bc88ecc3d7ac08639943d2a76f57dfd3029a63da8c.json": true
+      },
+      "boundariesFileCountBefore": 4701,
+      "boundariesFileCountAfter": 45,
+      "reductionPct": 99.04
+    },
+    "gold120LiveReadbackOverall": {
+      "totalEdges": 120,
+      "goldPresentCount": 93,
+      "goldNoneCount": 27,
+      "automaticResolved": 120,
+      "unresolvedCount": 0,
+      "automaticCoverage": 1.0,
+      "automaticCoveragePct": 100.0,
+      "confusion": {
+        "tpPresent": 93,
+        "fpPresent_falseSkip": 0,
+        "fnPresent_missedSkip": 0,
+        "tnNone": 27,
+        "unresolvedOnPresent": 0,
+        "unresolvedOnNone": 0
+      },
+      "precision": 1.0,
+      "strictSafePrecision": 1.0,
+      "recallResolved": 1.0,
+      "recallEndToEnd": 1.0,
+      "strictSafeRecallEndToEnd": 1.0,
+      "resolvedStatusAccuracy": 1.0,
+      "strictSafeResolvedAccuracy": 1.0,
+      "strictEndToEndAccuracy": 1.0,
+      "safelyExactPresentCount": 93,
+      "boundaryErrorEndpointSeconds": {
+        "count": 186,
+        "mean": 0.0334,
+        "p50": 0.0004,
+        "p95": 0.116,
+        "max": 0.251
+      },
+      "boundaryErrorEdgeMaxSeconds": {
+        "count": 93,
+        "mean": 0.0669,
+        "p50": 0.054,
+        "p95": 0.15,
+        "max": 0.251
+      },
+      "safety": {
+        "bodyTruncationCount": 0,
+        "bodyTruncationSeconds": 0,
+        "chapterAnnouncementTruncationCount": 0,
+        "chapterAnnouncementTruncationSeconds": 0,
+        "midSentenceCutCount": 0
+      },
+      "bgmEnvelope": {
+        "residualUnskippedBgmSecondsOnResolvedPresent": 3.8452,
+        "meanResidualUnskippedBgmPerResolvedPresent": 0.0413,
+        "introLeadingLeftoverSeconds": 0.0022,
+        "introTrailingLeftoverSeconds": 3.078,
+        "outroLeadingLeftoverSeconds": 0.765,
+        "outroTrailingLeftoverSeconds": 0.0,
+        "totalUnskippedCoreSecondsAcrossAllGoldPresent": 2.7622
+      }
+    },
+    "deployPlaywrightCheck": {
+      "at": "2026-11-25T00:58:02.219Z",
+      "origin": "http://127.0.0.1:58956/audiobookshelf",
+      "browserExecutable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+      "browserVersion": "158.0.8127.38",
+      "screenshots": {
+        "chapters": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-chapters.png",
+        "inlineEdit": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-inline-edit.png",
+        "rules": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-rules.png",
+        "mobile375": "/Users/apple/Documents/abk/worktrees/v2-recon-20261124/deploy/ui-v2-mobile-375.png"
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "putChapterRequestsSent": 0,
+      "desktopChaptersView": {
+        "modalWidthPx": 960,
+        "activeSubTabText": "章节结果 (10)",
+        "subTabTexts": [
+          "章节结果 (10)",
+          "识别规则 (5)"
+        ],
+        "rulesHiddenOnOpen": true,
+        "summaryChips": [
+          "已就绪 10/10 章",
+          "片头 10",
+          "片尾 10",
+          "待处理 0"
+        ],
+        "filterPills": [
+          "全部 (10)",
+          "待处理 (0)",
+          "已人工修正 (0)"
+        ],
+        "renderedRows": 10,
+        "hasRawTemplateHash": false,
+        "hasDuplicateConfirmedLabels": false,
+        "firstRowSampleText": "#1 第1集 14:02 片头 0:00 → 0:21 (21.2s) 声学模板 ▶ 片尾 13:52 → 14:02 (尾 10.1s) 声学模板 ▶ 微调 详情"
+      },
+      "quickAudition": {
+        "label": "正在试听：第1集 · 片头切点 (0:21) ✕",
+        "blobSrcLoaded": true,
+        "readyState": 4,
+        "durationSeconds": 9
+      },
+      "inlineFineTuneEditor": {
+        "segmentedModeButtons": [
+          "跳过区间",
+          "确认无",
+          "交回自动",
+          "跳过区间",
+          "确认无",
+          "交回自动"
+        ],
+        "initialTimeInputs": [
+          "0:00.0",
+          "0:21.17",
+          "13:52.09",
+          "14:02.19"
+        ],
+        "nudgeButtonsCount": 4
+      },
+      "rulesView": {
+        "cardCount": 5,
+        "expandedEditorsInitially": 0,
+        "hitBadges": [
+          "命中 2 章",
+          "命中 0 章",
+          "命中 0 章",
+          "命中 0 章",
+          "命中 0 章"
+        ],
+        "acousticChip": "声学模板已直接锁定 19 处片头/片尾",
+        "expandedEditorsCount": 1,
+        "advancedDetailsPresent": true,
+        "advancedDetailsCollapsed": true,
+        "advancedSummaryText": "高级选项（间隙上限、转写窗口、语法说明）"
+      },
+      "mobile375Viewport": {
+        "viewportWidth": 375,
+        "viewportHeight": 812,
+        "docScrollWidth": 375,
+        "docClientWidth": 375,
+        "bodyScrollWidth": 375,
+        "bodyClientWidth": 375,
+        "bv2RootScrollWidth": 349,
+        "bv2RootClientWidth": 349,
+        "reviewScrollWidth": 349,
+        "reviewClientWidth": 349,
+        "firstRowScrollWidth": 349,
+        "firstRowClientWidth": 349,
+        "zeroHorizontalOverflow": true
+      }
+    },
+    "independentVerifier6BookPlaywrightCheck": {
+      "verifiedAt": "2026-11-25T01:05:51.029Z",
+      "booksAuditedCount": 6,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "mutatingRequests": [],
+      "detailsModalResult": {
+        "opened": true,
+        "hasTranscriptOrEvidence": true
+      },
+      "diffPreviewResult": {
+        "summaryText": "共命中 20 · 较当前 +新增 0 / -移除 0 · 未命中 0 · 冲突 0 预览结果与当前生效区间一致，无新增或移除章节。 第1集 · 片头 · 规则命中 0:00.0 → 0:21.2 第1集 · 片尾 · 规则命中 13:52.1 → 14:02.2 第2集 · 片头 · 规则命中 14:02.2 → 14:22.2 第2集 · 片尾 · 规则命",
+        "diffFirstVerified": true
+      },
+      "docChecks": {
+        "hasServerSha": true,
+        "hasAppSha": true,
+        "hasApkSha256": true,
+        "hasApkSize": true,
+        "hasPersistentCertSha256": true,
+        "hasAll4Screenshots": true
+      },
+      "v1BaselineUntouched": true,
+      "books": [
+        {
+          "id": "9a736cbd-b7a0-472e-8283-dbf7bf04c04c",
+          "title": "大魏读书人【仅10轨验收样本】",
+          "visibleRows": 10,
+          "subTabs": [
+            "章节结果 (10)",
+            "识别规则 (5)"
+          ],
+          "rulesHiddenOnOpen": true,
+          "sourceTags": [
+            "声学模板",
+            "智能识别"
+          ],
+          "nonePillsCount": 0,
+          "hasRawTemplateHash": false,
+          "hasDuplicateConfirmedLabels": false
+        },
+        {
+          "id": "00945f36-f17c-433e-8ed0-9e19e25438af",
+          "title": "宿命之环【仅10轨验收样本】",
+          "visibleRows": 10,
+          "subTabs": [
+            "章节结果 (10)",
+            "识别规则 (1)"
+          ],
+          "rulesHiddenOnOpen": true,
+          "sourceTags": [
+            "规则匹配",
+            "声学模板"
+          ],
+          "nonePillsCount": 12,
+          "hasRawTemplateHash": false,
+          "hasDuplicateConfirmedLabels": false
+        },
+        {
+          "id": "95e629d5-f505-49fa-ba89-2fe350985981",
+          "title": "不让江山【仅10轨验收样本】",
+          "visibleRows": 10,
+          "subTabs": [
+            "章节结果 (10)",
+            "识别规则 (6)"
+          ],
+          "rulesHiddenOnOpen": true,
+          "sourceTags": [
+            "规则匹配",
+            "声学模板"
+          ],
+          "nonePillsCount": 1,
+          "hasRawTemplateHash": false,
+          "hasDuplicateConfirmedLabels": false
+        },
+        {
+          "id": "bebc0274-23b1-4333-b2e7-ab4ca996299a",
+          "title": "异常生物见闻录【仅10轨验收样本】",
+          "visibleRows": 10,
+          "subTabs": [
+            "章节结果 (10)",
+            "识别规则 (6)"
+          ],
+          "rulesHiddenOnOpen": true,
+          "sourceTags": [
+            "声学模板"
+          ],
+          "nonePillsCount": 0,
+          "hasRawTemplateHash": false,
+          "hasDuplicateConfirmedLabels": false
+        },
+        {
+          "id": "81ec8b47-1a1c-479f-918c-ab6876d5c1d9",
+          "title": "诡秘之主【原始完整M4B首尾两卷】",
+          "visibleRows": 20,
+          "subTabs": [
+            "章节结果 (405)",
+            "识别规则 (2)"
+          ],
+          "rulesHiddenOnOpen": true,
+          "sourceTags": [
+            "智能识别"
+          ],
+          "nonePillsCount": 1,
+          "hasRawTemplateHash": false,
+          "hasDuplicateConfirmedLabels": false
+        },
+        {
+          "id": "c39d8fef-e7e8-4b4a-a2c6-d01f6e90042a",
+          "title": "深夜书屋【原始完整M4B首尾两卷】",
+          "visibleRows": 20,
+          "subTabs": [
+            "章节结果 (366)",
+            "识别规则 (6)"
+          ],
+          "rulesHiddenOnOpen": true,
+          "sourceTags": [
+            "声学模板"
+          ],
+          "nonePillsCount": 0,
+          "hasRawTemplateHash": false,
+          "hasDuplicateConfirmedLabels": false
+        }
+      ]
+    }
+  }
+}
